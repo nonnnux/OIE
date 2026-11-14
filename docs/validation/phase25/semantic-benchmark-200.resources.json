@@ -1,0 +1,83 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 7.288823428098112,
+  "sample_errors": [],
+  "samples": 3,
+  "server_cpu_seconds": {
+    "oie_postgres_1": 1.672626,
+    "oie_neo4j_1": 14.663673
+  },
+  "server_average_cpu_percent_one_core": {
+    "oie_postgres_1": 22.94781889697171,
+    "oie_neo4j_1": 201.1802473286998
+  },
+  "server_sampled_memory_max_bytes": {
+    "oie_postgres_1": 497188864,
+    "oie_neo4j_1": 1391980544
+  },
+  "memory_scope": "whole retained containers, including pre-existing graphs, allocator/cache and earlier workloads; not per-workload memory",
+  "before": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 1141727485,
+        "user_usec": 626422434,
+        "system_usec": 515305051,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 460197888
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 40073653591,
+        "user_usec": 36049082597,
+        "system_usec": 4024570993,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 1301766144
+    }
+  },
+  "after": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 1143400111,
+        "user_usec": 627559301,
+        "system_usec": 515840809,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 484933632
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 40088317264,
+        "user_usec": 36063275148,
+        "system_usec": 4025042115,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 1351909376
+    }
+  }
+}

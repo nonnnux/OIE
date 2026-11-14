@@ -1,0 +1,13 @@
+{
+  "public_metadata_sanitized": true,
+  "anonymous_material": 401,
+  "reader_material": 200,
+  "authenticated_detail": 200,
+  "reader_metrics_denied": 403,
+  "admin_metrics": 200,
+  "raw_download_absent_for_all_roles": true,
+  "write_rejected": 405,
+  "port": 33819,
+  "loopback_only": true,
+  "private_tokens_persisted": false
+}

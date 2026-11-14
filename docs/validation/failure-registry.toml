@@ -1,0 +1,42 @@
+# Synthetic, authorized local fixtures only. Review real sources before replacing URLs.
+user_agent = "OIE/0.1 (local fixture evaluation)"
+
+[http]
+timeout_ms = 15000
+max_response_bytes = 4194304
+max_attempts = 3
+retry_base_ms = 500
+max_retry_wait_secs = 60
+
+[[sources]]
+id = "fixture-rss"
+name = "Synthetic RSS fixture"
+url = "http://127.0.0.1:8090/intentionally-missing.xml"
+enabled = true
+min_interval_ms = 1000
+[sources.policy]
+public_access = true
+license = "CC0-1.0 synthetic test data"
+access_review = "Locally served OIE fixture; no personal information or authentication."
+[sources.collector]
+kind = "rss"
+
+[[sources]]
+id = "fixture-json"
+name = "Synthetic public JSON API fixture"
+url = "http://127.0.0.1:8090/api.json"
+enabled = true
+min_interval_ms = 1000
+[sources.policy]
+public_access = true
+license = "CC0-1.0 synthetic test data"
+access_review = "Locally served OIE fixture; no personal information or authentication."
+[sources.collector]
+kind = "json"
+items_pointer = "/items"
+title_pointer = "/title"
+body_pointer = "/body"
+id_pointer = "/id"
+url_pointer = "/url"
+published_at_pointer = "/published_at"
+modified_at_pointer = "/modified_at"

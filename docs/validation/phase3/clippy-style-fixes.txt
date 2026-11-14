@@ -1,0 +1,5 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+       Fixed crates/oie/src/discovery/worker.rs (2 fixes)
+       Fixed crates/oie/src/semantic_general.rs (1 fix)
+       Fixed crates/oie/src/discovery/parse.rs (4 fixes)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 13.24s

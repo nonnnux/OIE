@@ -1,0 +1,21 @@
+{
+  "revision": "synthetic-catalog-v1",
+  "allow_public_persons": false,
+  "person_review_basis": "",
+  "entities": [
+    {"identifier":{"namespace":"fixture","value":"atlas-org"},"category":"organization","aliases":[{"text":"Atlas","language":"en"},{"text":"아틀라스","language":"ko"},{"text":"A.T.L.A.S.","language":"en"}],"context":["charity","organization","research"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"atlas-tool"},"category":"technology","aliases":[{"text":"Atlas","language":"en"}],"context":["software","version","tool"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"beryl"},"category":"company","aliases":[{"text":"Beryl","language":"en"},{"text":"베릴","language":"ko"}],"context":["company"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"apple-company"},"category":"company","aliases":[{"text":"Apple","language":"en"}],"context":["company","computer","corporation"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"apple-fruit"},"category":"food","aliases":[{"text":"Apple","language":"en"}],"context":["fruit","orchard","food"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"georgia-country"},"category":"location","aliases":[{"text":"Georgia","language":"en"},{"text":"조지아","language":"ko"}],"context":["country","Tbilisi"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"georgia-state"},"category":"location","aliases":[{"text":"Georgia","language":"en"}],"context":["state","Atlanta"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"gazette"},"category":"organization","aliases":[{"text":"Gazette","language":"en"}],"context":["newspaper","reports"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"harbor-council"},"category":"government_institution","aliases":[{"text":"Harbor Council","language":"en"},{"text":"항구 위원회","language":"ko"}],"context":["council","city"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"maple-project"},"category":"named_project","aliases":[{"text":"Maple Project","language":"en"},{"text":"단풍 프로젝트","language":"ko"}],"context":["project"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"solarphone"},"category":"product","aliases":[{"text":"SolarPhone","language":"en"}],"context":["product","phone"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"forum-summit"},"category":"public_event","aliases":[{"text":"Forum Summit","language":"en"}],"context":["event","summit"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"harbor-institute"},"category":"organization","aliases":[{"text":"Old Harbor Institute","language":"en","valid_from":"2000-01-01T00:00:00Z","valid_to":"2020-01-01T00:00:00Z"},{"text":"New Harbor Institute","language":"en","valid_from":"2020-01-01T00:00:00Z"}],"context":["institute"],"sources":[]},
+    {"identifier":{"namespace":"fixture","value":"mira-vale"},"category":"public_person","aliases":[{"text":"Mira Vale","language":"en"}],"context":["public speaker"],"sources":[],"public_person":true}
+  ]
+}

@@ -1,0 +1,58 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_b89338a4d9e14d83bbc22942210a91f5
+preserved integration schema: oie_test_7b01b8e664124242be53a321f9538203
+preserved integration schema: oie_test_91e16ec1a4064d3a8fb17627c96ae322
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.53s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 9 tests
+preserved integration schema: oie_test_bc4bb054ecf7417c8e164dadd869200c
+preserved integration schema: oie_test_9423d9f6ae914310ba859b691d4527a1
+preserved integration schema: oie_test_31071c87412d4068befa13b13153681b
+preserved integration schema: oie_test_cb03fe56219545fa8e70fe4597234ea7
+preserved integration schema: oie_test_0ee7a630fc1a47f180822d7e6e1123b6
+preserved integration schema: oie_test_0d5611a3c7554e27a7096a72920c6fd0
+preserved integration schema: oie_test_166de83698e24a57a0d86f27f130878c
+preserved integration schema: oie_test_89f0c372d6a546c589e7f70a6213daf3
+preserved worker log: /tmp/oie-worker-decf70c4-8181-4159-a09e-2c03e7f58134.stderr
+preserved worker log: /tmp/oie-worker-1a0da7df-84fd-45a9-bea6-bbcd789bc131.stderr
+preserved worker log: /tmp/oie-worker-d38cc36b-e0d0-4ca3-a9fe-bba91537de40.stderr
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ok
+test scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run ... ok
+preserved worker log: /tmp/oie-worker-6ee27d4b-4d3a-414c-af3a-733952054242.stderr
+preserved migrated Phase 1 schema: oie_legacy_8047adaf9f894fc79e3a9e6eee091b28
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ok
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ok
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ok
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ok
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ok
+actual crash recovery seconds: 6.102
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ok
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 6.74s
+
+     Running tests/resilience.rs (target/debug/deps/resilience-eedff49fcaa2bf8d)
+
+running 5 tests
+preserved integration schema: oie_test_98b5ba9376cf4752a8dad584f3e962a6
+preserved integration schema: oie_test_bde626cf018b4dc49823828a6577e9cb
+preserved integration schema: oie_test_44ff376044e74c07b4ada49a86a8681a
+preserved integration schema: oie_test_206ad19a21a5489fba446e9a3d8c4220
+test database_reader_role_can_read_metadata_but_cannot_read_raw_or_modify_evidence ... ok
+test diagnostics_detect_corruption_without_repairing_or_hiding_it ... ok
+test access_controls_gate_material_metrics_and_raw_and_audit_sensitive_reads ... ok
+test retention_dry_run_holds_and_shared_content_preserve_all_historical_bytes ... ok
+preserved backup/restore experiment: oie_backup_test_3c66a931795249eaa507aaf86785d20f -> oie_restore_e927f328044e445c800d0f149d5c39fc; backup=/tmp/oie-backup-test-eae118ee-7c92-4ecb-ab49-fcd17f4eb0cd, RTO=0.640726514
+test consistent_backup_restores_isolated_database_with_concurrent_audit_writes ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.50s
+

@@ -1,0 +1,47 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+warning: unused import: `self`
+ --> crates/oie/src/semantic_general.rs:3:5
+  |
+3 |     self, Alias, CatalogEntity, Claim, Config, Interpretation, Mention, SemanticExtractor, Span,
+  |     ^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0282]: type annotations needed for `BTreeSet<(_, _, _)>`
+   --> crates/oie/src/semantic_general.rs:81:9
+    |
+ 81 |     let mut result = BTreeSet::new();
+    |         ^^^^^^^^^^
+...
+184 |         .filter(|(s, _, _)| s.len() <= 128)
+    |                             - type must be known at this point
+    |
+help: consider giving `result` an explicit type, where the placeholders `_` are specified
+    |
+ 81 |     let mut result: BTreeSet<(_, _, _)> = BTreeSet::new();
+    |                   +++++++++++++++++++++
+
+error[E0597]: `choices` does not live long enough
+   --> crates/oie/src/semantic_general.rs:353:25
+    |
+306 |             let within = ms
+    |                 ------ variable `within` declared here
+...
+340 |                     let choices = [
+    |                         ------- binding `choices` declared here
+...
+353 |                         choices.iter().find(|(suffix, _)| after.starts_with(suffix))
+    |                         ^^^^^^^ borrowed value does not live long enough
+...
+358 |                     canonical
+    |                     --------- borrow later used here
+359 |                 }
+    |                 - `choices` dropped here while still borrowed
+    |
+    = note: `within` is a collection that stores borrowed references, but `choices` does not live long enough to be stored in it
+    = help: buffer reuse with borrowed references requires unsafe code or restructuring
+
+Some errors have detailed explanations: E0282, E0597.
+For more information about an error, try `rustc --explain E0282`.
+warning: `oie` (lib) generated 1 warning
+error: could not compile `oie` (lib) due to 2 previous errors; 1 warning emitted

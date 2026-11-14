@@ -1,0 +1,1317 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 86.90694543183781,
+  "before": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 671514682,
+        "user_usec": 369541483,
+        "system_usec": 301973198,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 484802560
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 26592440654,
+        "user_usec": 23919554457,
+        "system_usec": 2672886196,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 1034522624
+    }
+  },
+  "after": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 695614788,
+        "user_usec": 390922128,
+        "system_usec": 304692660,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 773885952
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 26677248027,
+        "user_usec": 24000359481,
+        "system_usec": 2676888545,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 1485438976
+    }
+  },
+  "server_cpu_seconds": {
+    "oie_postgres_1": 24.100106,
+    "oie_neo4j_1": 84.807373
+  },
+  "sampled_memory_max_bytes": {
+    "oie_postgres_1": 799010816,
+    "oie_neo4j_1": 1588678656
+  },
+  "neo4j_disk_before": {
+    "/data/databases/neo4j": 2514944,
+    "/data/transactions/neo4j": 269484032
+  },
+  "neo4j_disk_after": {
+    "/data/databases/neo4j": 169377792,
+    "/data/transactions/neo4j": 269484032
+  },
+  "neo4j_disk_delta_bytes": {
+    "/data/databases/neo4j": 166862848,
+    "/data/transactions/neo4j": 0
+  },
+  "sample_errors": [],
+  "samples": [
+    {
+      "monotonic": 1568218.334451871,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 671557527,
+            "user_usec": 369560507,
+            "system_usec": 301997019,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 496844800
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26592453501,
+            "user_usec": 23919557326,
+            "system_usec": 2672896174,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1035579392
+        }
+      }
+    },
+    {
+      "monotonic": 1568220.79227722,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 673455061,
+            "user_usec": 371214782,
+            "system_usec": 302240279,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 507736064
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26592467242,
+            "user_usec": 23919564970,
+            "system_usec": 2672902272,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034948608
+        }
+      }
+    },
+    {
+      "monotonic": 1568223.256856834,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 675508428,
+            "user_usec": 373113062,
+            "system_usec": 302395365,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 538673152
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26595828921,
+            "user_usec": 23922624150,
+            "system_usec": 2673204771,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1035218944
+        }
+      }
+    },
+    {
+      "monotonic": 1568225.731606133,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 677139334,
+            "user_usec": 374578994,
+            "system_usec": 302560339,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 545923072
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26595843890,
+            "user_usec": 23922631441,
+            "system_usec": 2673212449,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034252288
+        }
+      }
+    },
+    {
+      "monotonic": 1568228.197649726,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 678836856,
+            "user_usec": 376116404,
+            "system_usec": 302720452,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 567607296
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26595857600,
+            "user_usec": 23922638179,
+            "system_usec": 2673219420,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034461184
+        }
+      }
+    },
+    {
+      "monotonic": 1568230.664037923,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 680415759,
+            "user_usec": 377525914,
+            "system_usec": 302889845,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 571936768
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26595871903,
+            "user_usec": 23922644679,
+            "system_usec": 2673227223,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034133504
+        }
+      }
+    },
+    {
+      "monotonic": 1568233.207510417,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 682051124,
+            "user_usec": 379016667,
+            "system_usec": 303034456,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 576569344
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26596213219,
+            "user_usec": 23922931059,
+            "system_usec": 2673282160,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1115897856
+        }
+      }
+    },
+    {
+      "monotonic": 1568235.729668346,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 683820179,
+            "user_usec": 380629759,
+            "system_usec": 303190420,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 595533824
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26598870418,
+            "user_usec": 23925340087,
+            "system_usec": 2673530330,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034231808
+        }
+      }
+    },
+    {
+      "monotonic": 1568238.278980555,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 685569059,
+            "user_usec": 382250654,
+            "system_usec": 303318405,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 600244224
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26598885802,
+            "user_usec": 23925344659,
+            "system_usec": 2673541142,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034235904
+        }
+      }
+    },
+    {
+      "monotonic": 1568240.782791752,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 687278534,
+            "user_usec": 383783845,
+            "system_usec": 303494688,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 603312128
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26598898712,
+            "user_usec": 23925351003,
+            "system_usec": 2673547708,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1034121216
+        }
+      }
+    },
+    {
+      "monotonic": 1568243.241709775,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 688115444,
+            "user_usec": 384505702,
+            "system_usec": 303609742,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 622514176
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26601276907,
+            "user_usec": 23927653713,
+            "system_usec": 2673623194,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1054646272
+        }
+      }
+    },
+    {
+      "monotonic": 1568245.703050529,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 688451035,
+            "user_usec": 384771742,
+            "system_usec": 303679293,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 626536448
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26605605418,
+            "user_usec": 23931675010,
+            "system_usec": 2673930407,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1323454464
+        }
+      }
+    },
+    {
+      "monotonic": 1568248.1696702,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 688798688,
+            "user_usec": 385062747,
+            "system_usec": 303735940,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 647491584
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26606992356,
+            "user_usec": 23932977898,
+            "system_usec": 2674014458,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1097814016
+        }
+      }
+    },
+    {
+      "monotonic": 1568250.649341787,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 689073866,
+            "user_usec": 385289402,
+            "system_usec": 303784463,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 651169792
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26608205635,
+            "user_usec": 23934155530,
+            "system_usec": 2674050104,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1119346688
+        }
+      }
+    },
+    {
+      "monotonic": 1568253.17513672,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 689322908,
+            "user_usec": 385499929,
+            "system_usec": 303822979,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 655167488
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26609406508,
+            "user_usec": 23935311476,
+            "system_usec": 2674095032,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1143103488
+        }
+      }
+    },
+    {
+      "monotonic": 1568255.697195626,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 689565944,
+            "user_usec": 385711396,
+            "system_usec": 303854547,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 675442688
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26610604637,
+            "user_usec": 23936474312,
+            "system_usec": 2674130325,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1162903552
+        }
+      }
+    },
+    {
+      "monotonic": 1568258.229437626,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 689845757,
+            "user_usec": 385950164,
+            "system_usec": 303895592,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 677933056
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26615157497,
+            "user_usec": 23940727861,
+            "system_usec": 2674429636,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1182326784
+        }
+      }
+    },
+    {
+      "monotonic": 1568260.712700202,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 690117184,
+            "user_usec": 386185681,
+            "system_usec": 303931503,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 681627648
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26616718385,
+            "user_usec": 23942236152,
+            "system_usec": 2674482232,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1217372160
+        }
+      }
+    },
+    {
+      "monotonic": 1568263.189046866,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 690405947,
+            "user_usec": 386430804,
+            "system_usec": 303975143,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 701521920
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26619169099,
+            "user_usec": 23944624294,
+            "system_usec": 2674544805,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1241026560
+        }
+      }
+    },
+    {
+      "monotonic": 1568265.649614288,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 691109404,
+            "user_usec": 387063720,
+            "system_usec": 304045683,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 706080768
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26620513018,
+            "user_usec": 23945936256,
+            "system_usec": 2674576761,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1263874048
+        }
+      }
+    },
+    {
+      "monotonic": 1568268.111249931,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 691391260,
+            "user_usec": 387298716,
+            "system_usec": 304092544,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 708628480
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26626516037,
+            "user_usec": 23951653456,
+            "system_usec": 2674862581,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1452621824
+        }
+      }
+    },
+    {
+      "monotonic": 1568270.604904563,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 691451522,
+            "user_usec": 387338418,
+            "system_usec": 304113104,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 710025216
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26633576841,
+            "user_usec": 23958452294,
+            "system_usec": 2675124546,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1271472128
+        }
+      }
+    },
+    {
+      "monotonic": 1568273.078636257,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 691776595,
+            "user_usec": 387587489,
+            "system_usec": 304189105,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 714665984
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26639885165,
+            "user_usec": 23964677677,
+            "system_usec": 2675207488,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1308938240
+        }
+      }
+    },
+    {
+      "monotonic": 1568275.549125403,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 692134994,
+            "user_usec": 387896786,
+            "system_usec": 304238207,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 734724096
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26643409837,
+            "user_usec": 23968152169,
+            "system_usec": 2675257667,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1329922048
+        }
+      }
+    },
+    {
+      "monotonic": 1568278.003760467,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 692433889,
+            "user_usec": 388135124,
+            "system_usec": 304298765,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 739291136
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26645026588,
+            "user_usec": 23969718971,
+            "system_usec": 2675307616,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1337131008
+        }
+      }
+    },
+    {
+      "monotonic": 1568280.491218054,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 692660284,
+            "user_usec": 388332739,
+            "system_usec": 304327545,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 743481344
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26648478937,
+            "user_usec": 23972942261,
+            "system_usec": 2675536675,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1588678656
+        }
+      }
+    },
+    {
+      "monotonic": 1568283.006920116,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 692909573,
+            "user_usec": 388542887,
+            "system_usec": 304366685,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 763133952
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26650100523,
+            "user_usec": 23974471798,
+            "system_usec": 2675628725,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1377091584
+        }
+      }
+    },
+    {
+      "monotonic": 1568285.527173959,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 693179881,
+            "user_usec": 388765034,
+            "system_usec": 304414846,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 766160896
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26651212187,
+            "user_usec": 23975537321,
+            "system_usec": 2675674866,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1398824960
+        }
+      }
+    },
+    {
+      "monotonic": 1568288.043266563,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 693432219,
+            "user_usec": 388983329,
+            "system_usec": 304448890,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 769478656
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26652435768,
+            "user_usec": 23976722734,
+            "system_usec": 2675713034,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1418727424
+        }
+      }
+    },
+    {
+      "monotonic": 1568290.538399125,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 693751321,
+            "user_usec": 389250917,
+            "system_usec": 304500404,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 789483520
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26653683538,
+            "user_usec": 23977932922,
+            "system_usec": 2675750615,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1443774464
+        }
+      }
+    },
+    {
+      "monotonic": 1568292.993047974,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 694021369,
+            "user_usec": 389486818,
+            "system_usec": 304534551,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 793870336
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26657894474,
+            "user_usec": 23981859976,
+            "system_usec": 2676034497,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1469345792
+        }
+      }
+    },
+    {
+      "monotonic": 1568295.458037494,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 694318581,
+            "user_usec": 389736041,
+            "system_usec": 304582539,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 798400512
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26659119001,
+            "user_usec": 23983056728,
+            "system_usec": 2676062273,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1482829824
+        }
+      }
+    },
+    {
+      "monotonic": 1568297.91927946,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 694493833,
+            "user_usec": 389887033,
+            "system_usec": 304606800,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 799010816
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26663539395,
+            "user_usec": 23987298046,
+            "system_usec": 2676241349,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1484791808
+        }
+      }
+    },
+    {
+      "monotonic": 1568300.395353102,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 694549818,
+            "user_usec": 389919530,
+            "system_usec": 304630288,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 798429184
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26667761710,
+            "user_usec": 23991333683,
+            "system_usec": 2676428027,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1485656064
+        }
+      }
+    },
+    {
+      "monotonic": 1568302.870679815,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 694681572,
+            "user_usec": 390042054,
+            "system_usec": 304639517,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 798920704
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26672225072,
+            "user_usec": 23995659718,
+            "system_usec": 2676565353,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1485967360
+        }
+      }
+    }
+  ],
+  "limits": "Client peak RSS/CPU is in time.txt. Server CPU is cgroup delta including background/sample overhead. Server memory is sampled, not a measured run peak. Neo4j disk is whole database including retained namespaces and transaction logs, not exclusive per-record allocation."
+}

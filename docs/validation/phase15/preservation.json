@@ -1,0 +1,8 @@
+{
+  "baseline_archive": "/tmp/oie-phase1-baseline-20261028.tar",
+  "baseline_files_checked": 49,
+  "missing_files": [],
+  "phase1_validation_files_unchanged": 18,
+  "initial_migration_sha256": "d095d25664b6ee0373be013287b6f31c58b2ecdb5c23cba507cbd740d797d55b",
+  "initial_migration_unchanged": true
+}

@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-10-29T11:18:29.439088+00:00",
+  "status": "PASS",
+  "phase175_gate_report_sha256": "4c945837a8e8e5b9e83d108521af02d76c6af76d81d558734ccb6e29a3c43e93",
+  "ordinary_passed": 25,
+  "integration_passed": 21,
+  "distinct_automated_tests_passed": 46,
+  "final_failures": 0,
+  "http_checks": 17,
+  "real_rebuilds_match": true,
+  "synthetic_sizes": [
+    500,
+    5000
+  ],
+  "synthetic_final_outputs": "final/",
+  "historical_preservation": "preservation.json",
+  "report_sha256": "643e37280d087115c8ad83abf3208eafe832fc36e47c7770e71bff6563059453",
+  "auxiliary_graphify_completed": true,
+  "limits_documented": true,
+  "failed_sandbox_attempt_retained": "tests.txt"
+}

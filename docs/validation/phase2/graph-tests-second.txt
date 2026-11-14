@@ -1,0 +1,16 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.31s
+     Running tests/temporal_graph.rs (target/debug/deps/temporal_graph-9dae84b1be18b901)
+
+running 4 tests
+preserved integration schema: oie_test_de37d7450e9743e5b54232d641ae2f3c
+preserved integration schema: oie_test_2f6546ba00944fd8ae9b4ec6debe1831
+preserved integration schema: oie_test_09b0f36a40bf4142a3d09808fd2417cf
+preserved integration schema: oie_test_cd728365484445198eee7dc287997e4e
+test evidence_anchored_claims_preserve_corrections_ambiguity_and_independent_times ... ok
+test outbox_receipts_handle_late_commits_and_transaction_rollback ... ok
+test graph_rebuild_replay_constraints_and_authorization_preserve_provenance ... ok
+test projector_crash_leases_concurrency_and_outage_recover_without_losing_ingestion ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.78s
+

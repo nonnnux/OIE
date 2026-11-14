@@ -1,0 +1,2 @@
+{"timestamp":"2026-10-28T10:46:13.828630Z","level":"INFO","fields":{"message":"collection started","run_id":"230af10a-9ced-415a-b417-fe36b00a907e","source_id":"fixture-json"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T10:46:14.844308Z","level":"INFO","fields":{"message":"collection succeeded","run_id":"230af10a-9ced-415a-b417-fe36b00a907e","source_id":"fixture-json","seen":2,"inserted":0,"duplicates":2},"target":"oie::pipeline"}

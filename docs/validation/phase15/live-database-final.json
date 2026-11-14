@@ -1,0 +1,136 @@
+{
+    "runs": [
+        {
+            "id": "4d6d5a3e-c336-4a72-bd87-24bcdb2d198e",
+            "state": "succeeded",
+            "trigger": "manual",
+            "source_id": "usgs-earthquakes-day",
+            "error_code": null,
+            "started_at": "2026-10-28T13:57:13.004744+00:00",
+            "finished_at": "2026-10-28T13:57:19.632612+00:00",
+            "documents_seen": 201,
+            "documents_inserted": 191,
+            "source_revision_id": "c276a597-df3f-4b0d-8b85-fb781ba77e2d",
+            "duplicate_observations": 10
+        },
+        {
+            "id": "7af26bb0-2045-41ce-b3fa-4cc7691c11cd",
+            "state": "succeeded",
+            "trigger": "manual",
+            "source_id": "nist-news",
+            "error_code": null,
+            "started_at": "2026-10-28T13:57:19.641048+00:00",
+            "finished_at": "2026-10-28T13:57:24.266854+00:00",
+            "documents_seen": 40,
+            "documents_inserted": 40,
+            "source_revision_id": "cd227afa-968d-4e9b-b626-f62db0e9e79a",
+            "duplicate_observations": 0
+        },
+        {
+            "id": "13e2ef31-a0b4-4193-a847-ae0cee7f5ed2",
+            "state": "succeeded",
+            "trigger": "manual",
+            "source_id": "federal-reserve-press",
+            "error_code": null,
+            "started_at": "2026-10-28T13:57:24.276382+00:00",
+            "finished_at": "2026-10-28T13:57:27.874331+00:00",
+            "documents_seen": 20,
+            "documents_inserted": 20,
+            "source_revision_id": "c14f27d5-bb44-4b0b-8ce8-0adf828c5e88",
+            "duplicate_observations": 0
+        }
+    ],
+    "counts": {
+        "fetches": 6,
+        "evidence": 261,
+        "documents": 251,
+        "armed_schedules": 0,
+        "usgs_reported_publication_values": 0
+    },
+    "fetches": [
+        {
+            "bytes": 281,
+            "status": 404,
+            "purpose": "robots",
+            "source_id": "usgs-earthquakes-day",
+            "error_code": null,
+            "body_sha256": "9476edbce614be0391422c3fa3934513954a94104c07ce5637a47464071b18e0",
+            "received_at": "2026-10-28T13:57:14.341706+00:00",
+            "remote_addr": "108.138.94.39:443",
+            "reserved_at": "2026-10-28T13:57:13.012167+00:00",
+            "requested_at": "2026-10-28T13:57:13.01522+00:00",
+            "body_complete": true
+        },
+        {
+            "bytes": 143958,
+            "status": 200,
+            "purpose": "content",
+            "source_id": "usgs-earthquakes-day",
+            "error_code": null,
+            "body_sha256": "c90a7a3e2a39ba96b4baa83db963d0158c4adee157cb08fa91e05e5fa545778b",
+            "received_at": "2026-10-28T13:57:19.481256+00:00",
+            "remote_addr": "13.33.235.85:443",
+            "reserved_at": "2026-10-28T13:57:17.353326+00:00",
+            "requested_at": "2026-10-28T13:57:17.359562+00:00",
+            "body_complete": true
+        },
+        {
+            "bytes": 2425,
+            "status": 200,
+            "purpose": "robots",
+            "source_id": "nist-news",
+            "error_code": null,
+            "body_sha256": "0fed8806709b6ff2716921723b5077d1c19d152f760db983af60988cae0031dd",
+            "received_at": "2026-10-28T13:57:20.479232+00:00",
+            "remote_addr": "172.65.90.25:443",
+            "reserved_at": "2026-10-28T13:57:19.644917+00:00",
+            "requested_at": "2026-10-28T13:57:19.646951+00:00",
+            "body_complete": true
+        },
+        {
+            "bytes": 24296,
+            "status": 200,
+            "purpose": "content",
+            "source_id": "nist-news",
+            "error_code": null,
+            "body_sha256": "2cab52f7d5556c7bd7739318b411c90cff636fa960d84f0b5c742e8cdea2e552",
+            "received_at": "2026-10-28T13:57:24.232695+00:00",
+            "remote_addr": "172.65.90.27:443",
+            "reserved_at": "2026-10-28T13:57:23.488706+00:00",
+            "requested_at": "2026-10-28T13:57:23.494741+00:00",
+            "body_complete": true
+        },
+        {
+            "bytes": 81196,
+            "status": 404,
+            "purpose": "robots",
+            "source_id": "federal-reserve-press",
+            "error_code": null,
+            "body_sha256": "0efee485ab8dcb6278fd529e500abc3b6db3688feb844141fc2337f8b65741fd",
+            "received_at": "2026-10-28T13:57:24.746984+00:00",
+            "remote_addr": "104.18.33.249:443",
+            "reserved_at": "2026-10-28T13:57:24.279933+00:00",
+            "requested_at": "2026-10-28T13:57:24.282094+00:00",
+            "body_complete": true
+        },
+        {
+            "bytes": 14813,
+            "status": 200,
+            "purpose": "content",
+            "source_id": "federal-reserve-press",
+            "error_code": null,
+            "body_sha256": "529e889a916423a3979c1bebdd94c2b8d402889700d8c85cc4d125b7f538d327",
+            "received_at": "2026-10-28T13:57:27.85477+00:00",
+            "remote_addr": "172.64.154.7:443",
+            "reserved_at": "2026-10-28T13:57:27.758831+00:00",
+            "requested_at": "2026-10-28T13:57:27.764071+00:00",
+            "body_complete": true
+        }
+    ],
+    "migrations": [
+        1,
+        2,
+        3
+    ],
+    "observed_at": "2026-10-28T13:59:20.457852+00:00"
+}

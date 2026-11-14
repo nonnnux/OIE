@@ -1,0 +1,13 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+warning: unused imports: `ResolutionReview` and `RunReview`
+  --> crates/oie/tests/semantics.rs:24:69
+   |
+24 |             self, CorrelationReview, IdentityReview, LineageReview, ResolutionReview, RunReview,
+   |                                                                     ^^^^^^^^^^^^^^^^  ^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `oie` (test "semantics") generated 1 warning (run `cargo fix --test "semantics" -p oie` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.97s
+  Executable tests/semantic_unit.rs (target/debug/deps/semantic_unit-1dc7073c182f3732)
+  Executable tests/semantics.rs (target/debug/deps/semantics-82c8c73318f08b4a)

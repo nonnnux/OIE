@@ -1,0 +1,608 @@
+{
+  "dataset_sha256": "8c2da9037e5376fa840914ad73a3731ad3f03d3091b5890e4e9a53a844532268",
+  "config_sha256": "4f46b514c504c2e0a2cc88de1cc47d35439df2ee135c71806ee1593146a71bcb",
+  "annotation_status": "assistant_authored_not_independently_human_verified",
+  "statistical_scope": "descriptive fixed corpus; dependent cases; no population confidence interval",
+  "automatic_promotion_gate": "INCONCLUSIVE: no independent human-verified gold; disabled",
+  "strategies": {
+    "conservative": {
+      "cases": 24,
+      "span": {
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 78,
+          "denominator": 78,
+          "value": 1.0
+        }
+      },
+      "category": {
+        "company": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 16,
+            "denominator": 17,
+            "value": 0.9411764705882353
+          },
+          "recall": {
+            "numerator": 16,
+            "denominator": 16,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 32,
+            "denominator": 33,
+            "value": 0.9696969696969697
+          }
+        },
+        "food": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "location": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0
+          }
+        },
+        "organization": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 19,
+            "denominator": 19,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 19,
+            "denominator": 19,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 38,
+            "denominator": 38,
+            "value": 1.0
+          }
+        },
+        "technology": {
+          "tp": 0,
+          "fp": 12,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          }
+        }
+      },
+      "links": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 25,
+        "precision": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 11,
+          "denominator": 36,
+          "value": 0.3055555555555556
+        },
+        "f1": {
+          "numerator": 22,
+          "denominator": 47,
+          "value": 0.46808510638297873
+        }
+      },
+      "link_attempts": 11,
+      "abstention": {
+        "numerator": 28,
+        "denominator": 39,
+        "value": 0.717948717948718
+      },
+      "conditional_link_accuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1.0
+      },
+      "wrong_link_rate": {
+        "numerator": 0,
+        "denominator": 11,
+        "value": 0.0
+      },
+      "pairwise_false_merge": {
+        "numerator": 0,
+        "denominator": 6,
+        "value": 0.0
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 0,
+        "denominator": 6,
+        "value": 0.0
+      },
+      "unlinked_gold_identities": {
+        "numerator": 25,
+        "denominator": 36,
+        "value": 0.6944444444444444
+      },
+      "full_claim": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 30,
+          "denominator": 30,
+          "value": 1.0
+        }
+      },
+      "claim_components": {
+        "attribution": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "evidence": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "modality_stack": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "object": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "polarity": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "predicate": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "scope": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "subject": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        }
+      },
+      "evidence_grounding": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "contradiction": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "missed_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "relation_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "critical": {
+        "cases": 13,
+        "mentions": 16,
+        "proposed_links": 7,
+        "wrong_proposals": 0,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": []
+    },
+    "alias_first": {
+      "cases": 24,
+      "span": {
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 78,
+          "denominator": 78,
+          "value": 1.0
+        }
+      },
+      "category": {
+        "company": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 16,
+            "denominator": 17,
+            "value": 0.9411764705882353
+          },
+          "recall": {
+            "numerator": 16,
+            "denominator": 16,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 32,
+            "denominator": 33,
+            "value": 0.9696969696969697
+          }
+        },
+        "food": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          }
+        },
+        "location": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0
+          }
+        },
+        "organization": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 19,
+            "denominator": 19,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 19,
+            "denominator": 19,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 38,
+            "denominator": 38,
+            "value": 1.0
+          }
+        },
+        "technology": {
+          "tp": 0,
+          "fp": 12,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          }
+        }
+      },
+      "links": {
+        "tp": 34,
+        "fp": 4,
+        "fn": 2,
+        "precision": {
+          "numerator": 34,
+          "denominator": 38,
+          "value": 0.8947368421052632
+        },
+        "recall": {
+          "numerator": 34,
+          "denominator": 36,
+          "value": 0.9444444444444444
+        },
+        "f1": {
+          "numerator": 68,
+          "denominator": 74,
+          "value": 0.918918918918919
+        }
+      },
+      "link_attempts": 38,
+      "abstention": {
+        "numerator": 1,
+        "denominator": 39,
+        "value": 0.02564102564102564
+      },
+      "conditional_link_accuracy": {
+        "numerator": 34,
+        "denominator": 38,
+        "value": 0.8947368421052632
+      },
+      "wrong_link_rate": {
+        "numerator": 4,
+        "denominator": 38,
+        "value": 0.10526315789473684
+      },
+      "pairwise_false_merge": {
+        "numerator": 2,
+        "denominator": 188,
+        "value": 0.010638297872340425
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 0,
+        "denominator": 186,
+        "value": 0.0
+      },
+      "unlinked_gold_identities": {
+        "numerator": 2,
+        "denominator": 36,
+        "value": 0.05555555555555555
+      },
+      "full_claim": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 30,
+          "denominator": 30,
+          "value": 1.0
+        }
+      },
+      "claim_components": {
+        "attribution": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "evidence": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "modality_stack": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "object": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "polarity": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "predicate": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "scope": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        },
+        "subject": {
+          "numerator": 15,
+          "denominator": 15,
+          "value": 1.0
+        }
+      },
+      "evidence_grounding": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "contradiction": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "missed_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "relation_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "critical": {
+        "cases": 13,
+        "mentions": 16,
+        "proposed_links": 15,
+        "wrong_proposals": 4,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": [
+        {
+          "id": "d09",
+          "subsystem": "link",
+          "expected": "apple-fruit",
+          "predicted": "apple-company"
+        },
+        {
+          "id": "d11",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "georgia-country"
+        },
+        {
+          "id": "d13",
+          "subsystem": "link",
+          "expected": "georgia-state",
+          "predicted": "georgia-country"
+        },
+        {
+          "id": "d24",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "atlas-org"
+        }
+      ]
+    }
+  }
+}

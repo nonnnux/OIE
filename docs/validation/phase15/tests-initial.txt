@@ -1,0 +1,47 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.71s
+     Running unittests src/lib.rs (target/debug/deps/oie-72ca9cfa67412e9b)
+
+running 14 tests
+test coordination::tests::jitter_is_bounded_reproducible_and_exponential ... ok
+test collector::tests::retry_after_supports_delta_and_dates_without_shortening_waits ... ok
+test graph::tests::relationships_need_evidence_and_consistent_times ... ok
+test policy::tests::rejects_special_use_ipv4_ipv6_and_mapped_addresses ... ok
+test config::tests::rejects_credentials_and_invalid_pointers ... ok
+test pipeline::tests::access_denials_do_not_retry_even_if_their_body_times_out ... ok
+test normalize::tests::normalization_is_stable_and_framed ... ok
+test normalize::tests::configurable_root_array_preserves_missing_times_and_numeric_ids ... ok
+test config::tests::example_is_valid_and_policy_is_required ... ok
+test policy::tests::every_resolution_is_checked_and_fixture_mode_cannot_allow_rebinding ... ok
+test normalize::tests::two_formats_share_content_identity_but_keep_attribution_fields ... ok
+test normalize::tests::malformed_and_partially_invalid_batches_fail_as_a_whole ... ok
+test normalize::tests::reviewed_integrations_validate_and_epoch_milliseconds_are_explicit ... ok
+test collector::tests::rate_limit_is_shared_by_origin_and_honors_cooldown ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/debug/deps/oie-572077db83557731)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 7 tests
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_robots_retries_rate_policies_and_http_failures ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test cli_validation_is_database_free_and_parse_errors_do_not_echo_secrets ... ok
+test encoded_entity_bytes_are_preserved_without_silent_decoding ... ok
+test http_bounds_bytes_and_does_not_follow_redirects ... ok
+test timeout_covers_the_response_body_not_just_headers ... ok
+
+test result: ok. 4 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+   Doc-tests oie
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

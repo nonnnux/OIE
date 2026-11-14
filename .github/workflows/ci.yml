@@ -1,0 +1,49 @@
+name: Rust
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: docker.io/library/postgres:17
+        env:
+          POSTGRES_DB: oie_test
+          POSTGRES_USER: oie
+          POSTGRES_PASSWORD: oie_ci_fixture
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U oie -d oie_test"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+      neo4j:
+        image: docker.io/library/neo4j:5.26-community
+        env:
+          NEO4J_AUTH: neo4j/oie_ci_graph_fixture
+          NEO4J_server_memory_heap_initial__size: 256m
+          NEO4J_server_memory_heap_max__size: 512m
+          NEO4J_server_memory_pagecache_size: 256m
+        ports: ["7474:7474"]
+        options: >-
+          --health-cmd "cypher-shell -u neo4j -p oie_ci_graph_fixture 'RETURN 1;'"
+          --health-interval 10s --health-timeout 5s --health-retries 24
+          --health-start-period 30s
+    env:
+      TEST_DATABASE_URL: postgres://oie:oie_ci_fixture@127.0.0.1:5432/oie_test
+      NEO4J_PASSWORD: oie_ci_graph_fixture
+      BACKUP_TEST_CONTAINER: ${{ job.services.postgres.id }}
+      BACKUP_CONTAINER_ENGINE: docker
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --locked
+      - run: cargo test --workspace --locked --test pipeline -- --ignored --nocapture
+      - run: cargo test --workspace --locked --test reliability -- --ignored --nocapture
+      - run: cargo test --workspace --locked --test resilience --test temporal_graph --test semantics -- --ignored --nocapture
+      - run: cargo build --workspace --locked

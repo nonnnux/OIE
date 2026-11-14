@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "previous_namespaces": [
+    "8f6713cf-3494-4d53-b62d-7bd1dad21869",
+    "a15f61e3-1552-4b8d-b94e-fe746da60675"
+  ],
+  "current_namespace": "4f228705-ca10-4fa8-a3eb-058cdce4416b",
+  "fingerprint": {
+    "edge_sha256": "35e33240f2bf4d76d2aefd3ec2c55fa4ac5bbb4d498c6068bf44979a65a88cf7",
+    "edges": 792,
+    "node_sha256": "f0f2a6df2feaa41f6248b2b52542ede00481cb5be3b6fce18b92e7088fa8c0f7",
+    "nodes": 524
+  },
+  "historical_rebuild_equal": true
+}

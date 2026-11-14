@@ -1,0 +1,2 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.61s

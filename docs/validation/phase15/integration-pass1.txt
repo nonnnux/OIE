@@ -1,0 +1,40 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_031458d3869b4e6fbf1ccad4bc9eb0a2
+preserved integration schema: oie_test_c4bf308c6a104b2f81d1de77061c3e33
+preserved integration schema: oie_test_6919baf7856a4b5e9517bd13879ba93f
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.45s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 8 tests
+preserved integration schema: oie_test_a6803580c9ca4d4fbc90a2545130532f
+preserved integration schema: oie_test_a7dec2ab87c142d7bed3bf188bce844a
+preserved integration schema: oie_test_8bac4db94ce24f909c1c0d29a7fbd098
+preserved integration schema: oie_test_5bc45915226843abac1f8fa77db51955
+preserved integration schema: oie_test_bfc944878cc0470db4528bfc9754a3e0
+preserved integration schema: oie_test_c6a06bffd6d14730be517ff48cfadc5b
+preserved integration schema: oie_test_2b4e201eff704f91b7fd222f0a629791
+preserved worker log: /tmp/oie-worker-9a80da45-c146-44fd-af3f-4e048a7d882c.stderr
+preserved worker log: /tmp/oie-worker-740b9fb9-ea1d-4f6a-9362-018e56ce67d2.stderr
+preserved worker log: /tmp/oie-worker-75166ea1-7b7b-4516-9898-9ff84a39996c.stderr
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ok
+preserved worker log: /tmp/oie-worker-c699293c-62a9-4574-941d-caba134ec81b.stderr
+preserved migrated Phase 1 schema: oie_legacy_d98499d1d67c4b5ea125285c59c8aadf
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ok
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ok
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ok
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ok
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ok
+actual crash recovery seconds: 6.064
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ok
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 6.71s
+

@@ -1,0 +1,42 @@
+    Checking oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: function `admin_token` is never used
+  --> crates/oie/tests/common/mod.rs:15:8
+   |
+15 | pub fn admin_token() -> &'static str {
+   |        ^^^^^^^^^^^
+   |
+   = note: `-D dead-code` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[expect(dead_code)]` or `#[allow(dead_code)]`
+
+error: function `app` is never used
+  --> crates/oie/tests/common/mod.rs:19:8
+   |
+19 | pub fn app(repository: std::sync::Arc<dyn oie::storage::Repository>) -> axum::Router {
+   |        ^^^
+
+error: fields `path` and `user_agent` are never read
+  --> crates/oie/tests/common/mod.rs:94:9
+   |
+93 | pub struct RequestRecord {
+   |            ------------- fields in this struct
+94 |     pub path: String,
+   |         ^^^^
+95 |     pub user_agent: String,
+   |         ^^^^^^^^^^
+   |
+   = note: `RequestRecord` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+error: methods `hits` and `requests` are never used
+   --> crates/oie/tests/common/mod.rs:187:12
+    |
+142 | impl FixtureServer {
+    | ------------------ methods in this implementation
+...
+187 |     pub fn hits(&self, path: &str) -> usize {
+    |            ^^^^
+...
+191 |     pub fn requests(&self) -> Vec<RequestRecord> {
+    |            ^^^^^^^^
+
+error: could not compile `oie` (test "resilience") due to 4 previous errors
+warning: build failed, waiting for other jobs to finish...

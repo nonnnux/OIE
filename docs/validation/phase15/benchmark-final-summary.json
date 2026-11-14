@@ -1,0 +1,32 @@
+{
+  "pipeline_new_docs_per_sec": {
+    "min": 3510.354200425597,
+    "median": 3898.0318829227053,
+    "max": 4095.639338393042
+  },
+  "pipeline_new_secs": {
+    "min": 0.122081062,
+    "median": 0.128269859,
+    "max": 0.142435769
+  },
+  "pipeline_duplicate_secs": {
+    "min": 0.14309791,
+    "median": 0.151975421,
+    "max": 0.153021513
+  },
+  "write_docs_per_sec": {
+    "min": 4918.84588017292,
+    "median": 5608.0820987327525,
+    "max": 5705.912499626405
+  },
+  "write_commit_secs": {
+    "min": 0.087628403,
+    "median": 0.08915704,
+    "max": 0.101649861
+  },
+  "duplicate_commit_secs": {
+    "min": 0.12014981,
+    "median": 0.12495412,
+    "max": 0.134042888
+  }
+}

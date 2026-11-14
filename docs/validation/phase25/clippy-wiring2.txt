@@ -1,0 +1,12 @@
+    Checking oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: expected `;`, found `Ok`
+   --> crates/oie/src/semantic/read.rs:205:6
+    |
+205 |     }
+    |      ^ help: add `;` here
+206 |     Ok(
+    |     -- unexpected token
+
+error: could not compile `oie` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `oie` (lib test) due to 1 previous error

@@ -1,0 +1,1491 @@
+{
+  "dataset_sha256": "70d6fc618a3004b372c1c25aaeca4adeed984baffe411714ce8ef369949ac946",
+  "config_sha256": "4f46b514c504c2e0a2cc88de1cc47d35439df2ee135c71806ee1593146a71bcb",
+  "annotation_status": "assistant_authored_not_independently_human_verified",
+  "statistical_scope": "descriptive fixed corpus; dependent cases; no population confidence interval",
+  "automatic_promotion_gate": "INCONCLUSIVE: no independent human-verified gold; disabled",
+  "strategies": {
+    "conservative": {
+      "cases": 200,
+      "span": {
+        "tp": 304,
+        "fp": 0,
+        "fn": 17,
+        "precision": {
+          "numerator": 304,
+          "denominator": 304,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 304,
+          "denominator": 321,
+          "value": 0.9470404984423676
+        },
+        "f1": {
+          "numerator": 608,
+          "denominator": 625,
+          "value": 0.9728
+        }
+      },
+      "category": {
+        "company": {
+          "tp": 98,
+          "fp": 3,
+          "fn": 3,
+          "precision": {
+            "numerator": 98,
+            "denominator": 101,
+            "value": 0.9702970297029703
+          },
+          "recall": {
+            "numerator": 98,
+            "denominator": 101,
+            "value": 0.9702970297029703
+          },
+          "f1": {
+            "numerator": 196,
+            "denominator": 202,
+            "value": 0.9702970297029703
+          }
+        },
+        "food": {
+          "tp": 3,
+          "fp": 7,
+          "fn": 0,
+          "precision": {
+            "numerator": 3,
+            "denominator": 10,
+            "value": 0.3
+          },
+          "recall": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 6,
+            "denominator": 13,
+            "value": 0.46153846153846156
+          }
+        },
+        "government_institution": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 22,
+            "denominator": 24,
+            "value": 0.9166666666666666
+          },
+          "f1": {
+            "numerator": 44,
+            "denominator": 46,
+            "value": 0.9565217391304348
+          }
+        },
+        "location": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 12,
+            "denominator": 14,
+            "value": 0.8571428571428571
+          },
+          "f1": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231
+          }
+        },
+        "named_project": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 3,
+          "precision": {
+            "numerator": 31,
+            "denominator": 31,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 31,
+            "denominator": 34,
+            "value": 0.9117647058823529
+          },
+          "f1": {
+            "numerator": 62,
+            "denominator": 65,
+            "value": 0.9538461538461539
+          }
+        },
+        "organization": {
+          "tp": 82,
+          "fp": 7,
+          "fn": 4,
+          "precision": {
+            "numerator": 82,
+            "denominator": 89,
+            "value": 0.9213483146067416
+          },
+          "recall": {
+            "numerator": 82,
+            "denominator": 86,
+            "value": 0.9534883720930233
+          },
+          "f1": {
+            "numerator": 164,
+            "denominator": 175,
+            "value": 0.9371428571428572
+          }
+        },
+        "product": {
+          "tp": 41,
+          "fp": 0,
+          "fn": 1,
+          "precision": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 41,
+            "denominator": 42,
+            "value": 0.9761904761904762
+          },
+          "f1": {
+            "numerator": 82,
+            "denominator": 83,
+            "value": 0.9879518072289156
+          }
+        },
+        "public_event": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 8,
+            "denominator": 10,
+            "value": 0.8
+          },
+          "f1": {
+            "numerator": 16,
+            "denominator": 18,
+            "value": 0.8888888888888888
+          }
+        },
+        "technology": {
+          "tp": 7,
+          "fp": 41,
+          "fn": 0,
+          "precision": {
+            "numerator": 7,
+            "denominator": 48,
+            "value": 0.14583333333333334
+          },
+          "recall": {
+            "numerator": 7,
+            "denominator": 7,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 14,
+            "denominator": 55,
+            "value": 0.2545454545454545
+          }
+        }
+      },
+      "links": {
+        "tp": 153,
+        "fp": 2,
+        "fn": 133,
+        "precision": {
+          "numerator": 153,
+          "denominator": 155,
+          "value": 0.9870967741935484
+        },
+        "recall": {
+          "numerator": 153,
+          "denominator": 286,
+          "value": 0.534965034965035
+        },
+        "f1": {
+          "numerator": 306,
+          "denominator": 441,
+          "value": 0.6938775510204082
+        }
+      },
+      "link_attempts": 155,
+      "abstention": {
+        "numerator": 166,
+        "denominator": 321,
+        "value": 0.5171339563862928
+      },
+      "conditional_link_accuracy": {
+        "numerator": 153,
+        "denominator": 155,
+        "value": 0.9870967741935484
+      },
+      "numerical_wilson95_lower_bound_if_iid": 0.9541791164767601,
+      "wrong_link_rate": {
+        "numerator": 2,
+        "denominator": 155,
+        "value": 0.012903225806451613
+      },
+      "pairwise_false_merge": {
+        "numerator": 0,
+        "denominator": 1548,
+        "value": 0.0
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 0,
+        "denominator": 1548,
+        "value": 0.0
+      },
+      "unlinked_gold_identities": {
+        "numerator": 133,
+        "denominator": 286,
+        "value": 0.46503496503496505
+      },
+      "full_claim": {
+        "tp": 96,
+        "fp": 1,
+        "fn": 39,
+        "precision": {
+          "numerator": 96,
+          "denominator": 97,
+          "value": 0.9896907216494846
+        },
+        "recall": {
+          "numerator": 96,
+          "denominator": 135,
+          "value": 0.7111111111111111
+        },
+        "f1": {
+          "numerator": 192,
+          "denominator": 232,
+          "value": 0.8275862068965517
+        }
+      },
+      "claim_components": {
+        "attribution": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "evidence": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "modality_stack": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "object": {
+          "numerator": 96,
+          "denominator": 135,
+          "value": 0.7111111111111111
+        },
+        "polarity": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "predicate": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "scope": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "subject": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        }
+      },
+      "evidence_grounding": {
+        "numerator": 97,
+        "denominator": 97,
+        "value": 1.0
+      },
+      "contradiction": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 4,
+        "precision": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 10,
+          "denominator": 14,
+          "value": 0.7142857142857143
+        },
+        "f1": {
+          "numerator": 20,
+          "denominator": 24,
+          "value": 0.8333333333333334
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 26,
+        "value": 0.0
+      },
+      "missed_contradiction_rate": {
+        "numerator": 4,
+        "denominator": 14,
+        "value": 0.2857142857142857
+      },
+      "relation_exact": {
+        "numerator": 36,
+        "denominator": 40,
+        "value": 0.9
+      },
+      "critical": {
+        "cases": 45,
+        "mentions": 48,
+        "proposed_links": 20,
+        "wrong_proposals": 0,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": [
+        {
+          "id": "h026",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              13
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h027",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              9
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h028",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              10
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h029",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              8
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h030",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              12
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h035",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "harbor-institute"
+        },
+        {
+          "id": "h081",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h082",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h083",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h084",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h085",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h086",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h087",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h087",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              12
+            ],
+            [
+              16,
+              22
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h088",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h088",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              16
+            ],
+            [
+              20,
+              39
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h089",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h089",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              6
+            ],
+            [
+              10,
+              29
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h090",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h091",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h092",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h093",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h094",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h095",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h096",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h097",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h098",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h099",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h100",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h101",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        }
+      ]
+    },
+    "alias_first": {
+      "cases": 200,
+      "span": {
+        "tp": 304,
+        "fp": 0,
+        "fn": 17,
+        "precision": {
+          "numerator": 304,
+          "denominator": 304,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 304,
+          "denominator": 321,
+          "value": 0.9470404984423676
+        },
+        "f1": {
+          "numerator": 608,
+          "denominator": 625,
+          "value": 0.9728
+        }
+      },
+      "category": {
+        "company": {
+          "tp": 98,
+          "fp": 3,
+          "fn": 3,
+          "precision": {
+            "numerator": 98,
+            "denominator": 101,
+            "value": 0.9702970297029703
+          },
+          "recall": {
+            "numerator": 98,
+            "denominator": 101,
+            "value": 0.9702970297029703
+          },
+          "f1": {
+            "numerator": 196,
+            "denominator": 202,
+            "value": 0.9702970297029703
+          }
+        },
+        "food": {
+          "tp": 3,
+          "fp": 7,
+          "fn": 0,
+          "precision": {
+            "numerator": 3,
+            "denominator": 10,
+            "value": 0.3
+          },
+          "recall": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 6,
+            "denominator": 13,
+            "value": 0.46153846153846156
+          }
+        },
+        "government_institution": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 22,
+            "denominator": 22,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 22,
+            "denominator": 24,
+            "value": 0.9166666666666666
+          },
+          "f1": {
+            "numerator": 44,
+            "denominator": 46,
+            "value": 0.9565217391304348
+          }
+        },
+        "location": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 12,
+            "denominator": 14,
+            "value": 0.8571428571428571
+          },
+          "f1": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231
+          }
+        },
+        "named_project": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 3,
+          "precision": {
+            "numerator": 31,
+            "denominator": 31,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 31,
+            "denominator": 34,
+            "value": 0.9117647058823529
+          },
+          "f1": {
+            "numerator": 62,
+            "denominator": 65,
+            "value": 0.9538461538461539
+          }
+        },
+        "organization": {
+          "tp": 82,
+          "fp": 7,
+          "fn": 4,
+          "precision": {
+            "numerator": 82,
+            "denominator": 89,
+            "value": 0.9213483146067416
+          },
+          "recall": {
+            "numerator": 82,
+            "denominator": 86,
+            "value": 0.9534883720930233
+          },
+          "f1": {
+            "numerator": 164,
+            "denominator": 175,
+            "value": 0.9371428571428572
+          }
+        },
+        "product": {
+          "tp": 41,
+          "fp": 0,
+          "fn": 1,
+          "precision": {
+            "numerator": 41,
+            "denominator": 41,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 41,
+            "denominator": 42,
+            "value": 0.9761904761904762
+          },
+          "f1": {
+            "numerator": 82,
+            "denominator": 83,
+            "value": 0.9879518072289156
+          }
+        },
+        "public_event": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 8,
+            "denominator": 10,
+            "value": 0.8
+          },
+          "f1": {
+            "numerator": 16,
+            "denominator": 18,
+            "value": 0.8888888888888888
+          }
+        },
+        "technology": {
+          "tp": 7,
+          "fp": 41,
+          "fn": 0,
+          "precision": {
+            "numerator": 7,
+            "denominator": 48,
+            "value": 0.14583333333333334
+          },
+          "recall": {
+            "numerator": 7,
+            "denominator": 7,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 14,
+            "denominator": 55,
+            "value": 0.2545454545454545
+          }
+        }
+      },
+      "links": {
+        "tp": 272,
+        "fp": 23,
+        "fn": 14,
+        "precision": {
+          "numerator": 272,
+          "denominator": 295,
+          "value": 0.9220338983050848
+        },
+        "recall": {
+          "numerator": 272,
+          "denominator": 286,
+          "value": 0.951048951048951
+        },
+        "f1": {
+          "numerator": 544,
+          "denominator": 581,
+          "value": 0.9363166953528399
+        }
+      },
+      "link_attempts": 295,
+      "abstention": {
+        "numerator": 26,
+        "denominator": 321,
+        "value": 0.08099688473520249
+      },
+      "conditional_link_accuracy": {
+        "numerator": 272,
+        "denominator": 295,
+        "value": 0.9220338983050848
+      },
+      "numerical_wilson95_lower_bound_if_iid": 0.8857299406215168,
+      "wrong_link_rate": {
+        "numerator": 23,
+        "denominator": 295,
+        "value": 0.07796610169491526
+      },
+      "pairwise_false_merge": {
+        "numerator": 128,
+        "denominator": 6511,
+        "value": 0.019659038550145908
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 16,
+        "denominator": 6399,
+        "value": 0.0025003906860446945
+      },
+      "unlinked_gold_identities": {
+        "numerator": 14,
+        "denominator": 286,
+        "value": 0.04895104895104895
+      },
+      "full_claim": {
+        "tp": 96,
+        "fp": 1,
+        "fn": 39,
+        "precision": {
+          "numerator": 96,
+          "denominator": 97,
+          "value": 0.9896907216494846
+        },
+        "recall": {
+          "numerator": 96,
+          "denominator": 135,
+          "value": 0.7111111111111111
+        },
+        "f1": {
+          "numerator": 192,
+          "denominator": 232,
+          "value": 0.8275862068965517
+        }
+      },
+      "claim_components": {
+        "attribution": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "evidence": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "modality_stack": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "object": {
+          "numerator": 96,
+          "denominator": 135,
+          "value": 0.7111111111111111
+        },
+        "polarity": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "predicate": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "scope": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        },
+        "subject": {
+          "numerator": 97,
+          "denominator": 135,
+          "value": 0.7185185185185186
+        }
+      },
+      "evidence_grounding": {
+        "numerator": 97,
+        "denominator": 97,
+        "value": 1.0
+      },
+      "contradiction": {
+        "tp": 10,
+        "fp": 2,
+        "fn": 4,
+        "precision": {
+          "numerator": 10,
+          "denominator": 12,
+          "value": 0.8333333333333334
+        },
+        "recall": {
+          "numerator": 10,
+          "denominator": 14,
+          "value": 0.7142857142857143
+        },
+        "f1": {
+          "numerator": 20,
+          "denominator": 26,
+          "value": 0.7692307692307693
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 2,
+        "denominator": 26,
+        "value": 0.07692307692307693
+      },
+      "missed_contradiction_rate": {
+        "numerator": 4,
+        "denominator": 14,
+        "value": 0.2857142857142857
+      },
+      "relation_exact": {
+        "numerator": 34,
+        "denominator": 40,
+        "value": 0.85
+      },
+      "critical": {
+        "cases": 45,
+        "mentions": 48,
+        "proposed_links": 40,
+        "wrong_proposals": 16,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": [
+        {
+          "id": "h002",
+          "subsystem": "link",
+          "expected": "apple-fruit",
+          "predicted": "apple-company"
+        },
+        {
+          "id": "h003",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "apple-company"
+        },
+        {
+          "id": "h004",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "atlas-org"
+        },
+        {
+          "id": "h006",
+          "subsystem": "link",
+          "expected": "georgia-state",
+          "predicted": "georgia-country"
+        },
+        {
+          "id": "h007",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "georgia-country"
+        },
+        {
+          "id": "h015",
+          "subsystem": "link",
+          "expected": "atlas-tool",
+          "predicted": "atlas-org"
+        },
+        {
+          "id": "h018",
+          "subsystem": "link",
+          "expected": "atlas-tool",
+          "predicted": "atlas-org"
+        },
+        {
+          "id": "h026",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              13
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h027",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              9
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h028",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              10
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h029",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              8
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h030",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              12
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h035",
+          "subsystem": "link",
+          "expected": null,
+          "predicted": "harbor-institute"
+        },
+        {
+          "id": "h081",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h082",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h083",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h084",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h085",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h086",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h087",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h087",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              12
+            ],
+            [
+              16,
+              22
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h088",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h088",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              16
+            ],
+            [
+              20,
+              39
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h089",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h089",
+          "subsystem": "span",
+          "missing": [
+            [
+              0,
+              6
+            ],
+            [
+              10,
+              29
+            ]
+          ],
+          "extra": []
+        },
+        {
+          "id": "h090",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h091",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h092",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h093",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        },
+        {
+          "id": "h094",
+          "subsystem": "claim",
+          "mismatches": [
+            "subject",
+            "predicate",
+            "object",
+            "polarity",
+            "modality_stack",
+            "attribution",
+            "scope",
+            "evidence"
+          ]
+        }
+      ]
+    }
+  }
+}

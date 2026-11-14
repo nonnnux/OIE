@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cecda64f765b",
+  "name": "oie_postgres_1",
+  "cpu_time": "1m28.612228s",
+  "cpu_percent": "0.74%",
+  "avg_cpu": "0.74%",
+  "mem_usage": "86.54MB / 20.62GB",
+  "mem_percent": "0.42%",
+  "net_io": "4.216kB / 1.398kB",
+  "block_io": "16.67MB / 266.4MB",
+  "pids": "6"
+ }
+]

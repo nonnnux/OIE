@@ -1,0 +1,22 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: enclosing `Ok` and `?` operator are unneeded
+   --> crates/oie/src/backup.rs:235:5
+    |
+235 | /     Ok(options
+236 | |         .open(path)
+237 | |         .context("artifact already exists or cannot be created")?)
+    | |__________________________________________________________________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#needless_question_mark
+    = note: `-D clippy::needless-question-mark` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::needless_question_mark)]`
+help: remove the enclosing `Ok` and `?` operator
+    |
+235 ~     options
+236 |         .open(path)
+237 ~         .context("artifact already exists or cannot be created")
+    |
+
+error: could not compile `oie` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `oie` (lib test) due to 1 previous error

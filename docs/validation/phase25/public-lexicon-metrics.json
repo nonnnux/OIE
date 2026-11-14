@@ -1,0 +1,341 @@
+{
+  "dataset_sha256": "47c0440408447e02fde6e983218262183468a910c4df4bad4ac504b8d2e6e473",
+  "config_sha256": "fe3b429c86ea16972650357b3c83568f308a6b780d06b5fd89ec670df2637cbb",
+  "annotation_status": "assistant_authored_not_independently_human_verified",
+  "statistical_scope": "descriptive fixed corpus; dependent cases; no population confidence interval",
+  "automatic_promotion_gate": "INCONCLUSIVE: no independent human-verified gold; disabled",
+  "strategies": {
+    "conservative": {
+      "cases": 8,
+      "span": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 16,
+          "denominator": 16,
+          "value": 1.0
+        }
+      },
+      "category": {
+        "location": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 16,
+            "denominator": 16,
+            "value": 1.0
+          }
+        }
+      },
+      "links": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "link_attempts": 0,
+      "abstention": {
+        "numerator": 8,
+        "denominator": 8,
+        "value": 1.0
+      },
+      "conditional_link_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "wrong_link_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "pairwise_false_merge": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unlinked_gold_identities": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "full_claim": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "claim_components": {},
+      "evidence_grounding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "missed_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "relation_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "critical": {
+        "cases": 0,
+        "mentions": 0,
+        "proposed_links": 0,
+        "wrong_proposals": 0,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": []
+    },
+    "alias_first": {
+      "cases": 8,
+      "span": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 8,
+          "denominator": 8,
+          "value": 1.0
+        },
+        "f1": {
+          "numerator": 16,
+          "denominator": 16,
+          "value": 1.0
+        }
+      },
+      "category": {
+        "location": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "recall": {
+            "numerator": 8,
+            "denominator": 8,
+            "value": 1.0
+          },
+          "f1": {
+            "numerator": 16,
+            "denominator": 16,
+            "value": 1.0
+          }
+        }
+      },
+      "links": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "link_attempts": 0,
+      "abstention": {
+        "numerator": 8,
+        "denominator": 8,
+        "value": 1.0
+      },
+      "conditional_link_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "wrong_link_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "pairwise_false_merge": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "pairwise_false_split_among_attempts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unlinked_gold_identities": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "full_claim": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "claim_components": {},
+      "evidence_grounding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "f1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "false_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "missed_contradiction_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "relation_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "critical": {
+        "cases": 0,
+        "mentions": 0,
+        "proposed_links": 0,
+        "wrong_proposals": 0,
+        "actual_automatic_promotions": 0,
+        "actual_physical_merges": 0
+      },
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "frozen_at_utc": "2026-10-30T08:43:47.586089+00:00",
+  "semantic_version": "0.1.0",
+  "baseline_version": "1.0.1",
+  "discovery_inspector_version": "0.1.0",
+  "fresh_heldout_authored": false,
+  "fresh_public_documents_sampled": false,
+  "independent_human_gold_available": false,
+  "sha256": {
+    "crates/oie/src/semantic_general.rs": "4695e39483c05b5bed7d98aa1dcb29f5b904c8bc8f4b663d530db5f32fc3a386",
+    "crates/oie/src/semantic/extract.rs": "0074b7fde8b0073a3efba7f35b8d4651f7fd878b72f02b9761a3fd4b4a9df71d",
+    "crates/oie/src/semantic/mod.rs": "1b5edf02cf862fa0fe55e3f0a27bfb23201aeb48cda3a77609c86b48644cf170",
+    "crates/oie/src/semantic/read.rs": "e214193d80c2dc6486b65d7640f05686177074ca40501b2830fbbea798831f7f",
+    "crates/oie/src/semantic/resolve.rs": "efa97e07dfbfff6e7f328e65f26e2dff4d0150f1fedb8fae8130f750eac05aab",
+    "crates/oie/src/semantic/store.rs": "3f3cb492fb5a51af99d4ee9d252a3e97dd4136d82d2b1b59604d5772db5a0e26",
+    "crates/oie/src/discovery/mod.rs": "a6e5bf1ccdcfa1d420ff29ccb30d4104e58868b08e6eedd3e854ede9639e35cd",
+    "crates/oie/src/discovery/parse.rs": "397277c3f9b6c2c846978a952e95ec4bc9d44387851c381a4b577541e635fd6a",
+    "crates/oie/src/discovery/store.rs": "734ef633a11250ed35995ad5eb9685b125ec0b569982713957296cb95b3b067a",
+    "crates/oie/src/discovery/worker.rs": "fb2b362d30f987c1157baefc2b9a3ea7f1b90a97c935d4d89d1774f59c41ca03",
+    "config/semantics.example.json": "4f46b514c504c2e0a2cc88de1cc47d35439df2ee135c71806ee1593146a71bcb",
+    "config/semantics.research.json": "235ee410d0e10a621b4cf5d57e0c8c5e05df5ec1330f11ea4cf978dafed20040",
+    "crates/oie/examples/research_probe.rs": "37aa610a3754f8a1599698f052e3d2255b6e29e6a1deb3e1d5d82c8d4c24171f",
+    "crates/oie/src/evaluation.rs": "9c98de57db3996cbb27224ffda87fb3a42a4827575080e7e2ddd5302980a5714",
+    "docs/validation/phase275/PROTOCOL.md": "4f09081d8079188809ffcf883c61f67ecae1011c9a953830b30699203dc33d3c"
+  },
+  "compiled_semantic_kernel": {
+    "config_sha256": "68853290744dde0a9ca70d7f77b747b29f2247e86a5a1b7d40c9f3b108a51a51",
+    "kernel_sha256": "d1edc0861c77d20a321925eac30c7dfe237fb41ea40b17d911569c6db233515c",
+    "version": "0.1.0"
+  },
+  "rule": "No primary evaluation informed kernel tuning. Later fixes require preserved primary result and a post-hoc record."
+}

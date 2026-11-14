@@ -1,0 +1,21 @@
+{
+  "categories": {
+    "backfill_leakage": {
+      "denominator": 2,
+      "numerator": 2
+    },
+    "event_time_filtering": {
+      "denominator": 4,
+      "numerator": 4
+    },
+    "knowledge_as_of": {
+      "denominator": 3,
+      "numerator": 3
+    },
+    "revision_reconstruction": {
+      "denominator": 4,
+      "numerator": 4
+    }
+  },
+  "scope": "fixed deterministic DB acceptance cases, not population accuracy"
+}

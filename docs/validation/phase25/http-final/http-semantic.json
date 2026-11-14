@@ -1,0 +1,330 @@
+{
+  "checks": [
+    {
+      "route": "/semantic/runs",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/runs",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/mentions",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/mentions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/candidates",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/candidates",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/entities",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/entities",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/correlations",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/correlations",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/resolutions",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/resolutions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/identity-history",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/identity-history",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/lineage",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/lineage",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/versions",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/versions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/verifications",
+      "role": "public",
+      "method": "GET",
+      "expected": 401,
+      "status": 401
+    },
+    {
+      "route": "/semantic/verifications",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/runs",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/runs/semantic-run:b0875e5503524a3f1ca31a6373ec4b12ef4464d5a63d0893137419b29969acf5",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/mentions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/mentions/semantic-object:371098ea3d9658c91a6e3734ec85b284232de0b33ec58b80b5dfc0a5b5ebf726",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims/semantic-object:924f006edf8007e24d333fb613611437ec9e19732994cc436a124b743fab0d39",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/graph/evidence/012daa5a-45c1-4d96-92ea-20b7d6f440d5",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/runs",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/mentions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/mentions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/revisions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/revisions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 400,
+      "status": 400
+    },
+    {
+      "route": "/semantic/revisions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/revisions",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/semantic/claims",
+      "role": "reader",
+      "method": "POST",
+      "expected": 405,
+      "status": 405
+    },
+    {
+      "route": "/projection/health",
+      "role": "reader",
+      "method": "GET",
+      "expected": 403,
+      "status": 403
+    },
+    {
+      "route": "/projection/health",
+      "role": "admin",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/raw",
+      "role": "admin",
+      "method": "GET",
+      "expected": 404,
+      "status": 404
+    },
+    {
+      "route": "/documents",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    },
+    {
+      "route": "/graph/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected": 200,
+      "status": 200
+    }
+  ],
+  "passed": 46,
+  "schema": "oie_test_90d50afa11fc479b8d12e8e9d7b66029",
+  "namespace": "63a254ef-a35f-418a-b4ed-27b99ee14964",
+  "tokens_persisted": false
+}

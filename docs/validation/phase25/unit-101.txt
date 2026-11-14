@@ -1,0 +1,14 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.75s
+     Running tests/semantic_unit.rs (target/debug/deps/semantic_unit-1dc7073c182f3732)
+
+running 6 tests
+test privacy_and_future_adapter_grounding_validation_fail_closed ... ok
+test utf8_mentions_exact_offsets_abbreviations_identifiers_and_boundaries ... ok
+test malformed_quantities_abstain_and_unknown_units_preserve_numeric_evidence ... ok
+test safety_adversarial_homonyms_aliases_historical_names_and_subsidiaries ... ok
+test correlation_requires_identity_compatible_scope_modality_and_units ... ok
+test supported_modality_negation_attribution_and_unsupported_syntax ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

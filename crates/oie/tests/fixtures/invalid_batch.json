@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"id": "must-not-be-inserted", "title": "Atomic batch sentinel", "body": "This valid item precedes an invalid item."},
+    {"id": "invalid-item", "title": "Invalid body", "body": {"unexpected": "object"}}
+  ]
+}

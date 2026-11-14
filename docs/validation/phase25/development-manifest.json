@@ -1,0 +1,5 @@
+{
+  "file": "crates/oie/tests/fixtures/semantic/development.jsonl",
+  "cases": 24,
+  "sha256": "8c2da9037e5376fa840914ad73a3731ad3f03d3091b5890e4e9a53a844532268"
+}

@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-29T09:43:52.216539987Z",
+  "checks": {
+    "document_hash_mismatch": 0,
+    "duplicate_document_content": 0,
+    "inconsistent_run_state": 0,
+    "invalid_current_revision": 0,
+    "invalid_run_revision": 0,
+    "migration_errors": 0,
+    "missing_document_evidence": 0,
+    "missing_observation_runs": 0,
+    "missing_required_times": 0,
+    "observation_time_mismatch": 0,
+    "orphaned_evidence": 0,
+    "raw_hash_mismatch": 0,
+    "revision_hash_mismatch": 0
+  },
+  "integrity_ok": true,
+  "notes": [
+    "Unknown publication/event dates are allowed; only required observation/ingestion timestamps are checked.",
+    "Incomplete/unobserved HTTP responses are preserved observations, not automatically corrupt records."
+  ],
+  "ok": true,
+  "repair_plan": [],
+  "schema_current": true
+}

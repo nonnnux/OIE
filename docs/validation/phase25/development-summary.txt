@@ -1,0 +1,178 @@
+{
+  "conservative": {
+    "cases": 24,
+    "span": {
+      "tp": 39,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      },
+      "f1": {
+        "numerator": 78,
+        "denominator": 78,
+        "value": 1.0
+      }
+    },
+    "links": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 25,
+      "precision": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 11,
+        "denominator": 36,
+        "value": 0.3055555555555556
+      },
+      "f1": {
+        "numerator": 22,
+        "denominator": 47,
+        "value": 0.46808510638297873
+      }
+    },
+    "abstention": {
+      "numerator": 28,
+      "denominator": 39,
+      "value": 0.717948717948718
+    },
+    "full_claim": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "f1": {
+        "numerator": 30,
+        "denominator": 30,
+        "value": 1.0
+      }
+    },
+    "contradiction": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "f1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    }
+  },
+  "alias_first": {
+    "cases": 24,
+    "span": {
+      "tp": 39,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      },
+      "f1": {
+        "numerator": 78,
+        "denominator": 78,
+        "value": 1.0
+      }
+    },
+    "links": {
+      "tp": 34,
+      "fp": 4,
+      "fn": 2,
+      "precision": {
+        "numerator": 34,
+        "denominator": 38,
+        "value": 0.8947368421052632
+      },
+      "recall": {
+        "numerator": 34,
+        "denominator": 36,
+        "value": 0.9444444444444444
+      },
+      "f1": {
+        "numerator": 68,
+        "denominator": 74,
+        "value": 0.918918918918919
+      }
+    },
+    "abstention": {
+      "numerator": 1,
+      "denominator": 39,
+      "value": 0.02564102564102564
+    },
+    "full_claim": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1.0
+      },
+      "f1": {
+        "numerator": 30,
+        "denominator": 30,
+        "value": 1.0
+      }
+    },
+    "contradiction": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "f1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    }
+  }
+}

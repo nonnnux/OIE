@@ -1,0 +1,15 @@
+{
+  "kernel": "Linux 7.2.9-200.fc44.x86_64",
+  "architecture": "x86_64",
+  "cpu_model": "AMD Ryzen 7 7435HS",
+  "logical_cpus": 16,
+  "host_memory": "20139164 kB",
+  "rust": "1.99.1 stable",
+  "profile": "release",
+  "database": "PostgreSQL 17.11, Compose container, local TCP",
+  "limitations": [
+    "shared laptop; no CPU pinning, power/frequency lock, cold-cache control or storage isolation",
+    "single application process with embedded synthetic HTTP server; PostgreSQL and existing services separate",
+    "three measured batches; no confidence interval or production capacity inference"
+  ]
+}

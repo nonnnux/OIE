@@ -1,0 +1,76 @@
+# Reviewed integrations, disabled by default. No automatic collection is started here.
+# Numeric quotas are not published on the reviewed feed pages; these are conservative operator limits.
+user_agent = "OIE/0.1 (reviewed public-feed reader; no recursive crawling)"
+[http]
+timeout_ms = 20000
+max_response_bytes = 8388608
+max_attempts = 2
+retry_base_ms = 1000
+max_retry_wait_secs = 60
+max_rate_wait_ms = 30000
+allow_loopback_fixtures = false
+
+[[sources]]
+id = "usgs-earthquakes-day"
+name = "USGS earthquake GeoJSON summary"
+url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson"
+enabled = false
+min_interval_ms = 3000
+category = "environment"
+expected_update = "USGS summary documentation says updated every minute; no uptime or completeness guarantee."
+[sources.schedule]
+interval_secs = 300
+freshness_secs = 900
+[sources.policy]
+public_access = true
+reviewed_at = "2026-10-28T13:22:36Z"
+license = "USGS-produced information: US public domain; credit USGS. Third-party content and identifiers retain restrictions: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+access_review = "Official programmatic summary feed; public event metadata, no authentication. Documentation: https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php . Robots checked per collection. Three-second request gap and five-minute polling are operator limits, not a claimed published quota."
+[sources.collector]
+kind = "json"
+items_pointer = "/features"
+id_pointer = "/id"
+title_pointer = "/properties/title"
+body_pointer = "/properties/place"
+url_pointer = "/properties/url"
+# Event origin time is not publication time; it remains in the raw response.
+modified_at_pointer = "/properties/updated"
+timestamp_format = "unix_milliseconds"
+
+[[sources]]
+id = "nist-news"
+name = "NIST news RSS"
+url = "https://www.nist.gov/news-events/news/rss.xml"
+enabled = false
+min_interval_ms = 3000
+category = "science-and-standards"
+expected_update = "Event-driven news releases; no fixed publication interval found in the reviewed RSS documentation."
+[sources.schedule]
+interval_secs = 3600
+freshness_secs = 10800
+[sources.policy]
+public_access = true
+reviewed_at = "2026-10-28T13:22:36Z"
+license = "NIST public information may be copied except material marked copyrighted; retain credits. https://www.nist.gov/copyrights-disclaimers"
+access_review = "Official subscription feed listed at https://www.nist.gov/coo/nist-rss-feeds . Normalize title/summary/link/date, not author profiles or linked images. Robots checked per collection. No numeric quota found; operator chooses three-second request gap and hourly polling."
+[sources.collector]
+kind = "rss"
+
+[[sources]]
+id = "federal-reserve-press"
+name = "Federal Reserve Board press releases"
+url = "https://www.federalreserve.gov/feeds/press_all.xml"
+enabled = false
+min_interval_ms = 3000
+category = "economics"
+expected_update = "Event-driven press releases; no fixed update SLA found on the feed listing."
+[sources.schedule]
+interval_secs = 3600
+freshness_secs = 10800
+[sources.policy]
+public_access = true
+reviewed_at = "2026-10-28T13:22:36Z"
+license = "Board information generally US public domain unless indicated otherwise; cite the Board. Non-Board materials and seals retain restrictions. https://www.federalreserve.gov/disclaimer.htm"
+access_review = "Official public subscription feed: https://www.federalreserve.gov/feeds/feeds.htm . No authentication, no linked pages followed. Robots checked per collection. No numeric quota found; operator chooses three-second request gap and hourly polling."
+[sources.collector]
+kind = "rss"

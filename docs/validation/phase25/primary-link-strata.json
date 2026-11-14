@@ -1,0 +1,12 @@
+{
+  "explicit_identifier_span": {
+    "numerator": 89,
+    "denominator": 89,
+    "value": 1.0
+  },
+  "without_explicit_identifier": {
+    "numerator": 64,
+    "denominator": 66,
+    "value": 0.9696969696969697
+  }
+}

@@ -1,0 +1,5 @@
+{"timestamp":"2026-10-28T10:39:14.296667Z","level":"INFO","fields":{"message":"collection started","run_id":"ce5a45ff-1b34-4f7d-8d30-54697d61aafd","source_id":"fixture-rss"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T10:39:15.307441Z","level":"ERROR","fields":{"message":"collection failed","run_id":"ce5a45ff-1b34-4f7d-8d30-54697d61aafd","source_id":"fixture-rss","error_code":"http_status"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T10:39:15.311998Z","level":"INFO","fields":{"message":"collection started","run_id":"771b4dc5-2b06-4287-8ecb-e86fe2707ace","source_id":"fixture-json"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T10:39:17.317320Z","level":"INFO","fields":{"message":"collection succeeded","run_id":"771b4dc5-2b06-4287-8ecb-e86fe2707ace","source_id":"fixture-json","seen":2,"inserted":0,"duplicates":2},"target":"oie::pipeline"}
+Error: 1 source(s) failed; inspect structured logs and ingestion_runs

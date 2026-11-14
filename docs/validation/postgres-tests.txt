@@ -1,0 +1,13 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_3fa07a6ea790452fb8f1f17bd29207ad
+preserved integration schema: oie_test_f544b4ccd2164dc589824f699aaa465e
+preserved integration schema: oie_test_9a1c66dabf96430e8495392b9d020bb5
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.77s
+

@@ -1,0 +1,11 @@
+Re-extracting code files in . (no LLM needed)...
+[graphify watch] 46 file(s) not classified (no supported extension or shebang), skipped: .env.example, .gitignore, LICENSE, benchmark-500.stderr, benchmark-5000.stderr, cli-failure.jsonl (+40 more)
+  warning: parallel extraction unavailable ([Errno 1] Operation not permitted); falling back to sequential.
+  AST extraction: 77/77 uncached files (100%)
+  warning: 15 .sql file(s) contributed nothing to the graph because a dependency is missing: tree_sitter_sql not installed. Install it with: pip install "graphifyy[sql]" (#1745)
+  warning: 3 code file(s) yielded no symbols (0.00 MB) — a data file, or source this extractor models no symbols for: crates/oie/Cargo.toml, crates/oie/src/lib.rs, crates/oie/tests/fixtures/README.md
+[graphify watch] community set changed since labeling (0 saved labels, 47 communities now; renamed 8 community(ies) by their hub). Run `graphify label` to refresh names with the LLM.
+[graphify watch] Rebuilt: 971 nodes, 2449 edges, 47 communities
+[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in graphify-out
+Code graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.
+Tip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.

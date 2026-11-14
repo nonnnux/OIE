@@ -1,0 +1,21 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: manual implementation of `.is_multiple_of()`
+  --> crates/oie/examples/graph_benchmark.rs:32:12
+   |
+32 |         if i % 5 == 0 {
+   |            ^^^^^^^^^^ help: replace with: `i.is_multiple_of(5)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#manual_is_multiple_of
+   = note: `-D clippy::manual-is-multiple-of` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::manual_is_multiple_of)]`
+
+error: manual implementation of `.is_multiple_of()`
+  --> crates/oie/examples/graph_benchmark.rs:56:12
+   |
+56 |         if i % 10 == 0 {
+   |            ^^^^^^^^^^^ help: replace with: `i.is_multiple_of(10)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#manual_is_multiple_of
+
+error: could not compile `oie` (example "graph_benchmark") due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

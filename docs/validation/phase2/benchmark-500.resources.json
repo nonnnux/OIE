@@ -1,0 +1,232 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 9.770601718919352,
+  "before": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 668594226,
+        "user_usec": 367287799,
+        "system_usec": 301306427,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 470994944
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 26556778379,
+        "user_usec": 23886032694,
+        "system_usec": 2670745684,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 939954176
+    }
+  },
+  "after": {
+    "oie_postgres_1": {
+      "cpu": {
+        "usage_usec": 670922420,
+        "user_usec": 369190287,
+        "system_usec": 301732132,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 486334464
+    },
+    "oie_neo4j_1": {
+      "cpu": {
+        "usage_usec": 26578151914,
+        "user_usec": 23906735539,
+        "system_usec": 2671416374,
+        "nice_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "memory_current_bytes": 1035214848
+    }
+  },
+  "server_cpu_seconds": {
+    "oie_postgres_1": 2.328194,
+    "oie_neo4j_1": 21.373535
+  },
+  "sampled_memory_max_bytes": {
+    "oie_postgres_1": 505331712,
+    "oie_neo4j_1": 1112379392
+  },
+  "neo4j_disk_before": {
+    "/data/databases/neo4j": 2514944,
+    "/data/transactions/neo4j": 269484032
+  },
+  "neo4j_disk_after": {
+    "/data/databases/neo4j": 2514944,
+    "/data/transactions/neo4j": 269484032
+  },
+  "neo4j_disk_delta_bytes": {
+    "/data/databases/neo4j": 0,
+    "/data/transactions/neo4j": 0
+  },
+  "sample_errors": [],
+  "samples": [
+    {
+      "monotonic": 1568154.098508323,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 668655426,
+            "user_usec": 367315663,
+            "system_usec": 301339762,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 481820672
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26556790595,
+            "user_usec": 23886035956,
+            "system_usec": 2670754639,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 940453888
+        }
+      }
+    },
+    {
+      "monotonic": 1568156.551684454,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 669955070,
+            "user_usec": 368398926,
+            "system_usec": 301556143,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 495366144
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26560746733,
+            "user_usec": 23889936732,
+            "system_usec": 2670810001,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 999514112
+        }
+      }
+    },
+    {
+      "monotonic": 1568159.054875641,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 670187644,
+            "user_usec": 368578066,
+            "system_usec": 301609577,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 499732480
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26567535621,
+            "user_usec": 23896613833,
+            "system_usec": 2670921787,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1019478016
+        }
+      }
+    },
+    {
+      "monotonic": 1568161.549444979,
+      "containers": {
+        "oie_postgres_1": {
+          "cpu": {
+            "usage_usec": 670466181,
+            "user_usec": 368787969,
+            "system_usec": 301678211,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 505331712
+        },
+        "oie_neo4j_1": {
+          "cpu": {
+            "usage_usec": 26571005990,
+            "user_usec": 23899959096,
+            "system_usec": 2671046893,
+            "nice_usec": 0,
+            "core_sched.force_idle_usec": 0,
+            "nr_periods": 0,
+            "nr_throttled": 0,
+            "throttled_usec": 0,
+            "nr_bursts": 0,
+            "burst_usec": 0
+          },
+          "memory_current_bytes": 1112379392
+        }
+      }
+    }
+  ],
+  "limits": "Client peak RSS/CPU is in time.txt. Server CPU is cgroup delta including background/sample overhead. Server memory is sampled, not a measured run peak. Neo4j disk is whole database including retained namespaces and transaction logs, not exclusive per-record allocation."
+}

@@ -1,0 +1,31 @@
+    Blocking waiting for file lock on build directory
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+warning: unused import: `self`
+ --> crates/oie/tests/discovery.rs:9:17
+  |
+9 |     discovery::{self, store, worker},
+  |                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Value`
+  --> crates/oie/tests/discovery.rs:13:18
+   |
+13 | use serde_json::{Value, json};
+   |                  ^^^^^
+
+warning: `oie` (test "discovery") generated 2 warnings (run `cargo fix --test "discovery" -p oie` to apply 2 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.62s
+     Running tests/discovery.rs (target/debug/deps/discovery-abf925c0b1ef5068)
+
+running 3 tests
+preserved integration schema: oie_test_f4f2e30367214ddd92ce6a1d805253a9
+preserved integration schema: oie_test_603d4d46455e4e6dbd8579b7a31f81d0
+preserved integration schema: oie_test_e236b8c36fb24bafb6432c6f6b7e767b
+test discovery_restart_concurrency_and_origin_budget_fencing ... ok
+test discovery_retries_respect_server_delay_and_persistent_bounds ... ok
+discovery_acceptance={"metrics":{"automatic_identity_promotion":false,"collection_activation":"explicit separate registry operation required","limit":20,"metrics":[{"automatic_activations":0,"candidates":14,"characterization_failures":1,"collection_approvals":1,"completed_jobs":10,"failed_jobs":2,"jobs":12,"requests":23,"scopes":1,"structurally_qualified_candidates":5}],"offset":0},"private_api_requests":0,"qualified":5,"requests":23,"robots_denied_requests":0,"scope":"discovery-scope:22fd19ade32ef20b0e2fa94f86d6eef5f094439d93de696b12491f88ef718082","sources_activated":0}
+test discovery_frontier_qualification_dedup_policy_and_track_independence ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.28s
+

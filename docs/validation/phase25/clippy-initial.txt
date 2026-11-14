@@ -1,0 +1,63 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: value assigned to `rows` is never read
+   --> crates/oie/src/semantic/read.rs:109:20
+    |
+109 |     let mut rows = Vec::<Value>::new();
+    |                    ^^^^^^^^^^^^^^^^^^^ this value is reassigned later and never used
+...
+117 |             rows=sqlx::query_scalar(r#"
+    |             ---- `rows` is overwritten here before the previous value is read
+    |
+    = note: `-D unused-assignments` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(unused_assignments)]`
+
+error: this block may be rewritten with the `?` operator
+   --> crates/oie/src/semantic/extract.rs:210:12
+    |
+210 |       } else if let Some(value) = tail.strip_prefix(" in ") {
+    |  ____________^
+211 | |         if value.len() != 4 || !value.bytes().all(|b| b.is_ascii_digit()) {
+212 | |             return None;
+...   |
+221 | |         return None;
+222 | |     }
+    | |_____^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#question_mark
+    = note: `-D clippy::question-mark` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::question_mark)]`
+help: replace it with
+    |
+210 ~     } else {
+211 +         let value = tail.strip_prefix(" in ")?;
+212 +         if value.len() != 4 || !value.bytes().all(|b| b.is_ascii_digit()) {
+213 +             return None;
+214 +         }
+215 +         let year = value.parse::<i32>().ok()?;
+216 +         if !(1..9999).contains(&year) {
+217 +             return None;
+218 +         }
+219 +         result.valid_from = date(&format!("{year:04}-01-01"));
+220 +         result.valid_to = date(&format!("{:04}-01-01", year + 1));
+221 +     }
+    |
+
+error: this function has too many arguments (8/7)
+   --> crates/oie/src/semantic/store.rs:222:1
+    |
+222 | / async fn insert_object(
+223 | |     tx: &mut Transaction<'_, Postgres>,
+224 | |     run: &str,
+225 | |     local: &str,
+...   |
+230 | |     payload: Value,
+231 | | ) -> Result<()> {
+    | |_______________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#too_many_arguments
+    = note: `-D clippy::too-many-arguments` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::too_many_arguments)]`
+
+error: could not compile `oie` (lib) due to 3 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `oie` (lib test) due to 3 previous errors

@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "loopback_port": 53483,
+  "schema": "oie_test_c932af3004714819af128c6b3b89825b",
+  "namespace": "f73cd66a-8241-4fb1-bc8f-a8c676c99ca9",
+  "checks": [
+    {
+      "route": "/sources",
+      "role": "public",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/claims",
+      "role": "public",
+      "method": "GET",
+      "expected_status": 401,
+      "actual_status": 401
+    },
+    {
+      "route": "/projection/health",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 403,
+      "actual_status": 403
+    },
+    {
+      "route": "/projection/health",
+      "role": "admin",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/claims/claim:9c33191f4f4721a0a9254aecbb3168a97476f9ac7a588ed30957b4bcc92e7c84",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/evidence/21cd262b-1efc-4cfc-8c38-4c0297c34a3d",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/observations/69daa322-4ade-4290-876b-443a8c4046c6",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/entities",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/neighborhood/entity:003cb48c0fdf47ed5548948128f25915ad311d8a54b9e360a8fb9db89327daff",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/neighborhood/x",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 400,
+      "actual_status": 400
+    },
+    {
+      "route": "/graph/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 400,
+      "actual_status": 400
+    },
+    {
+      "route": "/graph/claims",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/graph/claims",
+      "role": "reader",
+      "method": "POST",
+      "expected_status": 405,
+      "actual_status": 405
+    },
+    {
+      "route": "/raw",
+      "role": "admin",
+      "method": "GET",
+      "expected_status": 404,
+      "actual_status": 404
+    },
+    {
+      "route": "/documents",
+      "role": "reader",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "route": "/integrity",
+      "role": "admin",
+      "method": "GET",
+      "expected_status": 200,
+      "actual_status": 200
+    }
+  ],
+  "process_exit_code": 0,
+  "tokens": "random in-memory only, not recorded"
+}

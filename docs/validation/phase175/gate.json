@@ -1,0 +1,28 @@
+{
+  "phase": "1.75",
+  "status": "PASS",
+  "recorded_before_phase2": true,
+  "tests": {
+    "ordinary_passed": 23,
+    "postgres_process_restore_passed": 17,
+    "failed": 0
+  },
+  "backup_and_restore_verified": true,
+  "original_data_unchanged": true,
+  "deletion_executor": false,
+  "stage_report_sha256": "4c945837a8e8e5b9e83d108521af02d76c6af76d81d558734ccb6e29a3c43e93",
+  "evidence_files": [
+    "fmt.txt",
+    "clippy.txt",
+    "tests.txt",
+    "postgres-tests.txt",
+    "build.txt",
+    "live-backup.json",
+    "live-restore.json",
+    "live-api.json",
+    "live-integrity.json",
+    "live-retention.json",
+    "preservation.json",
+    "REPORT.md"
+  ]
+}

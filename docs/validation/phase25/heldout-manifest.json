@@ -1,0 +1,5 @@
+{
+  "file": "crates/oie/tests/fixtures/semantic/heldout.jsonl",
+  "cases": 200,
+  "sha256": "70d6fc618a3004b372c1c25aaeca4adeed984baffe411714ce8ef369949ac946"
+}

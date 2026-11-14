@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {"title": "Synthetic schema fixture, CC0; not an actual earthquake"},
+  "features": [{
+    "type": "Feature", "id": "synthetic-event-1",
+    "properties": {
+      "title": "Synthetic event bulletin", "place": "Synthetic test region",
+      "url": "https://example.org/events/synthetic-1",
+      "time": 1700000000000, "updated": 1700000001000
+    }
+  }]
+}

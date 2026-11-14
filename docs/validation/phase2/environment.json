@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-10-29T11:11:39.850109+00:00",
+  "os": "Linux-7.2.9-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "logical_cpus": 16,
+  "cpu_model": "AMD Ryzen 7 7435HS",
+  "mem_total_kib": 20139164,
+  "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "podman": "podman version 5.8.7",
+  "compose": "podman version 5.8.7\npodman-compose version 1.6.0",
+  "postgres": "17.11 (Debian 17.11-1.pgdg13+2)",
+  "neo4j": [
+    [
+      "Neo4j Kernel",
+      [
+        "5.26.32"
+      ],
+      "community"
+    ]
+  ],
+  "migrations_sha256": {
+    "0001_initial.sql": "d095d25664b6ee0373be013287b6f31c58b2ecdb5c23cba507cbd740d797d55b",
+    "0002_coordination.sql": "4d0bcc390196df59c145d1cf93d7938c2cb8d680a15ce88ba7026d9921be683d",
+    "0003_explicit_schedule_activation.sql": "6fdb6a2eb031dcb4963cef36090a7efd9d7fc61ae011ffdd91ccdc747b5cb302",
+    "0004_resilience.sql": "54082283332a4083cd719eac4888543da51b0725123b41e6f61e7840db4ca7cb",
+    "0005_temporal_graph.sql": "4f5119917de86bdd8bd24671f0f42c8c03ac8866edf6d4413d3929c7dea2c820"
+  }
+}

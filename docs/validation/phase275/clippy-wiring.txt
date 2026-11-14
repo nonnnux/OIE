@@ -1,0 +1,18 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: unused import: `self`
+ --> crates/oie/tests/discovery.rs:9:17
+  |
+9 |     discovery::{self, store, worker},
+  |                 ^^^^
+  |
+  = note: `-D unused-imports` implied by `-D warnings`
+  = help: to override `-D warnings` add `#[allow(unused_imports)]`
+
+error: unused import: `Value`
+  --> crates/oie/tests/discovery.rs:13:18
+   |
+13 | use serde_json::{Value, json};
+   |                  ^^^^^
+
+error: could not compile `oie` (test "discovery") due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

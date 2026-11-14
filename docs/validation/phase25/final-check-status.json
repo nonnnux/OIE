@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "key": "fmt",
+      "exit_code": 0,
+      "session_id": null,
+      "output": ""
+    },
+    {
+      "key": "clippy",
+      "exit_code": 0,
+      "session_id": null,
+      "output": "    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.17s\n"
+    },
+    {
+      "key": "build",
+      "exit_code": 0,
+      "session_id": null,
+      "output": "    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s\n"
+    },
+    {
+      "key": "python_evaluation_accounting",
+      "exit_code": 0,
+      "session_id": null,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "rust_tests": {
+    "ordinary": 32,
+    "integration": 26,
+    "distinct": 58,
+    "failed": 0,
+    "ordinary_log": "tests-reviewed-all.txt",
+    "integration_log": "integrations-final.txt",
+    "reviewed_semantic_regression_log": "integrations-reviewed-semantics.txt",
+    "latest_related_regressions_passed": 5
+  },
+  "real_http": {
+    "passed": 63,
+    "failed": 0,
+    "log": "http-final/http-semantic.json",
+    "semantic_suite_passed": 46,
+    "legacy_suite_passed": 17,
+    "legacy_log": "http-legacy/http-smoke.json"
+  },
+  "automatic_identity_promotion_enabled": false,
+  "broad_semantic_validation": "INCONCLUSIVE",
+  "graphify": {
+    "completed": true,
+    "nodes": 987,
+    "edges": 2476,
+    "communities": 46,
+    "sql_parser_available": false,
+    "parallel_extraction_available": false,
+    "log": "graphify-final.txt"
+  }
+}

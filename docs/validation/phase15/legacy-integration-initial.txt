@@ -1,0 +1,29 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_779ba23f0ab948dbb78b0304f32b5b78
+preserved integration schema: oie_test_0696d1fded684dfeaa7924257070d86f
+preserved integration schema: oie_test_387676d109fa4a8589493bd732dcf33c
+Error: source fixture-rss run 56cf414c-07d9-4114-87a9-33e557077cbe: lease_lost
+test postgres_failures_preserve_records_and_transactions_are_atomic ... FAILED
+
+thread 'postgres_robots_retries_rate_policies_and_http_failures' (1149963) panicked at crates/oie/tests/pipeline.rs:500:9:
+assertion `left == right` failed
+  left: 0
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: source fixture-json run 55c9244d-139f-47e0-b3f8-20f6297350d4: lease_lost
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... FAILED
+test postgres_robots_retries_rate_policies_and_http_failures ... FAILED
+
+failures:
+
+failures:
+    postgres_failures_preserve_records_and_transactions_are_atomic
+    postgres_pipeline_deduplication_provenance_revisions_and_search
+    postgres_robots_retries_rate_policies_and_http_failures
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 4 filtered out; finished in 25.30s
+
+error: test failed, to rerun pass `--test pipeline`

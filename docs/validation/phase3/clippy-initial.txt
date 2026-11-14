@@ -1,0 +1,153 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error: this `if` statement can be collapsed
+   --> crates/oie/src/discovery/parse.rs:202:5
+    |
+202 | /     if let Ok(joined) = base.join(value.trim()) {
+203 | |         if let Ok(url) = canonical(joined.as_str(), fixture) {
+204 | |             if !refs.iter().any(|r| r.url == url && r.relation == relation) {
+205 | |                 refs.push(Reference {
+...   |
+212 | |     }
+    | |_____^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+    = note: `-D clippy::collapsible-if` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+    |
+202 ~     if let Ok(joined) = base.join(value.trim())
+203 ~         && let Ok(url) = canonical(joined.as_str(), fixture) {
+204 |             if !refs.iter().any(|r| r.url == url && r.relation == relation) {
+...
+210 |             }
+211 ~         }
+    |
+
+error: this `if` statement can be collapsed
+   --> crates/oie/src/discovery/parse.rs:203:9
+    |
+203 | /         if let Ok(url) = canonical(joined.as_str(), fixture) {
+204 | |             if !refs.iter().any(|r| r.url == url && r.relation == relation) {
+205 | |                 refs.push(Reference {
+206 | |                     url,
+...   |
+211 | |         }
+    | |_________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+help: collapse nested if block
+    |
+203 ~         if let Ok(url) = canonical(joined.as_str(), fixture)
+204 ~             && !refs.iter().any(|r| r.url == url && r.relation == relation) {
+205 |                 refs.push(Reference {
+...
+209 |                 });
+210 ~             }
+    |
+
+error: unneeded late initialization
+   --> crates/oie/src/discovery/parse.rs:309:9
+    |
+309 |         let html_text;
+    |         ^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#needless_late_init
+    = note: `-D clippy::needless-late-init` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::needless_late_init)]`
+help: move the declaration `html_text` here and remove the assignments from the branches
+    |
+309 ~         
+310 ~         let html_text = if !xml {
+311 ~             text
+312 |                 .replace("<!doctype html>", "")
+313 ~                 .replace("<!DOCTYPE html>", "")
+314 |         } else {
+315 ~             String::new()
+316 ~         };
+    |
+
+error: this `if` statement can be collapsed
+   --> crates/oie/src/discovery/parse.rs:443:13
+    |
+443 | /             if tag.name == "a" {
+444 | |                 if let Some(href) = tag.attrs.get("href") {
+445 | |                     add(&mut refs, url, href, "directory_reference", false, fixture);
+446 | |                 }
+447 | |             }
+    | |_____________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+help: collapse nested if block
+    |
+443 ~             if tag.name == "a"
+444 ~                 && let Some(href) = tag.attrs.get("href") {
+445 |                     add(&mut refs, url, href, "directory_reference", false, fixture);
+446 ~                 }
+    |
+
+error: this `if` statement can be collapsed
+   --> crates/oie/src/discovery/worker.rs:143:13
+    |
+143 | /             if let Some((key, url)) = line.split_once(':') {
+144 | |                 if key.eq_ignore_ascii_case("sitemap") {
+145 | |                     if let Ok(url) = super::canonical(url.trim(), job.policy.fixture) {
+146 | |                         sitemaps.push(parse::Reference {
+...   |
+153 | |             }
+    | |_____________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+help: collapse nested if block
+    |
+143 ~             if let Some((key, url)) = line.split_once(':')
+144 ~                 && key.eq_ignore_ascii_case("sitemap") {
+145 |                     if let Ok(url) = super::canonical(url.trim(), job.policy.fixture) {
+...
+151 |                     }
+152 ~                 }
+    |
+
+error: this `if` statement can be collapsed
+   --> crates/oie/src/discovery/worker.rs:144:17
+    |
+144 | /                 if key.eq_ignore_ascii_case("sitemap") {
+145 | |                     if let Ok(url) = super::canonical(url.trim(), job.policy.fixture) {
+146 | |                         sitemaps.push(parse::Reference {
+147 | |                             url,
+...   |
+152 | |                 }
+    | |_________________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+help: collapse nested if block
+    |
+144 ~                 if key.eq_ignore_ascii_case("sitemap")
+145 ~                     && let Ok(url) = super::canonical(url.trim(), job.policy.fixture) {
+146 |                         sitemaps.push(parse::Reference {
+...
+150 |                         });
+151 ~                     }
+    |
+
+error: this `if` statement can be collapsed
+  --> crates/oie/src/semantic_general.rs:82:9
+   |
+82 | /         if let Some(name) = s.strip_suffix(p) {
+83 | |             if !name.is_empty() {
+84 | |                 return name;
+85 | |             }
+86 | |         }
+   | |_________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#collapsible_if
+help: collapse nested if block
+   |
+82 ~         if let Some(name) = s.strip_suffix(p)
+83 ~             && !name.is_empty() {
+84 |                 return name;
+85 ~             }
+   |
+
+error: could not compile `oie` (lib) due to 7 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `oie` (lib test) due to 7 previous errors

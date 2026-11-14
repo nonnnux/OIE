@@ -1,0 +1,35 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.65s
+     Running tests/discovery.rs (target/debug/deps/discovery-abf925c0b1ef5068)
+
+running 3 tests
+preserved integration schema: oie_test_5c74eee8fdb247fda9d7efbf850384e8
+preserved integration schema: oie_test_eb25e6a21f6a49fdae6296ab928bd06e
+preserved integration schema: oie_test_3dc7db9403a74fd2b2bcac6b86c1799b
+test discovery_restart_concurrency_and_origin_budget_fencing ... ok
+test discovery_retries_respect_server_delay_and_persistent_bounds ... ok
+discovery_acceptance={"metrics":{"automatic_identity_promotion":false,"collection_activation":"explicit separate registry operation required","limit":20,"metrics":[{"automatic_activations":0,"candidates":14,"characterization_failures":1,"collection_approvals":1,"completed_jobs":10,"failed_jobs":2,"jobs":12,"requests":23,"scopes":1,"structurally_qualified_candidates":5}],"offset":0},"private_api_requests":0,"qualified":5,"requests":23,"robots_denied_requests":0,"scope":"discovery-scope:0b00b1dcd50d945c8e3326e285964efb8b0839fb7ce6fd7caf9aa4645f1b16b0","sources_activated":0}
+test discovery_frontier_qualification_dedup_policy_and_track_independence ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.27s
+
+     Running tests/evaluation.rs (target/debug/deps/evaluation-f0097306d3701901)
+
+running 1 test
+preserved integration schema: oie_test_958e18258bb54e46811759b3f03423af
+
+thread 'frozen_sampling_prediction_annotations_adjudication_and_leakage_guards' (3723972) panicked at crates/oie/tests/evaluation.rs:55:5:
+assertion `left == right` failed
+  left: Number(0)
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test frozen_sampling_prediction_annotations_adjudication_and_leakage_guards ... FAILED
+
+failures:
+
+failures:
+    frozen_sampling_prediction_annotations_adjudication_and_leakage_guards
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+error: test failed, to rerun pass `--test evaluation`

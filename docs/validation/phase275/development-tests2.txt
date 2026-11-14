@@ -1,0 +1,10 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.18s
+     Running tests/general_unit.rs (target/debug/deps/general_unit-e1585e854bf87db7)
+
+running 2 tests
+test passive_negation_modality_and_historical_context_remain_separate ... ok
+test novel_multilingual_names_are_grounded_without_invented_identifiers ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

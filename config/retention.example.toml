@@ -1,0 +1,23 @@
+# Explicit operator action only: oie retention-apply --config this-file.
+# These entries refer only to the synthetic CC0 fixture sources.
+[[rules]]
+class = "standard"
+resource = "raw"
+keep_days = 90
+
+[[rules]]
+class = "standard"
+resource = "log"
+keep_days = 90
+
+[[sources]]
+source_id = "fixture-rss"
+retention_class = "standard"
+redistribution = "allowed"
+review_note = "Synthetic CC0 fixture only; not an attestation for a real publisher."
+
+[[sources]]
+source_id = "fixture-json"
+retention_class = "standard"
+redistribution = "allowed"
+review_note = "Synthetic CC0 fixture only. No deletion executor is enabled."

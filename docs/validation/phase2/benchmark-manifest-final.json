@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-10-29T11:05:08.125347+00:00",
+  "binary_sha256": "066c50262f71da1fd94f8cbaf6882a0285bfc9116e16ffec49ef7adf598d2fff",
+  "protocol_sha256": "b21b7fb1f76f71df7c1561ac37f502df9e752661e6f8a2889a0c86a1110b1991",
+  "sizes": [
+    500,
+    5000
+  ],
+  "output": "final/",
+  "payload_hashes_recomputed": true,
+  "hubs": 10
+}

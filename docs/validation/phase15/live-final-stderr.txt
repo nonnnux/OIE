@@ -1,0 +1,6 @@
+{"timestamp":"2026-10-28T13:57:13.008551Z","level":"INFO","fields":{"message":"collection started","run_id":"4d6d5a3e-c336-4a72-bd87-24bcdb2d198e","source_id":"usgs-earthquakes-day"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T13:57:19.635808Z","level":"INFO","fields":{"message":"collection succeeded","run_id":"4d6d5a3e-c336-4a72-bd87-24bcdb2d198e","source_id":"usgs-earthquakes-day","seen":201,"inserted":191,"duplicates":10},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T13:57:19.643102Z","level":"INFO","fields":{"message":"collection started","run_id":"7af26bb0-2045-41ce-b3fa-4cc7691c11cd","source_id":"nist-news"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T13:57:24.270611Z","level":"INFO","fields":{"message":"collection succeeded","run_id":"7af26bb0-2045-41ce-b3fa-4cc7691c11cd","source_id":"nist-news","seen":40,"inserted":40,"duplicates":0},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T13:57:24.278550Z","level":"INFO","fields":{"message":"collection started","run_id":"13e2ef31-a0b4-4193-a847-ae0cee7f5ed2","source_id":"federal-reserve-press"},"target":"oie::pipeline"}
+{"timestamp":"2026-10-28T13:57:27.876369Z","level":"INFO","fields":{"message":"collection succeeded","run_id":"13e2ef31-a0b4-4193-a847-ae0cee7f5ed2","source_id":"federal-reserve-press","seen":20,"inserted":20,"duplicates":0},"target":"oie::pipeline"}

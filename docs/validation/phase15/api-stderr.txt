@@ -1,0 +1,16 @@
+{"timestamp":"2026-10-28T13:58:55.078907Z","level":"INFO","fields":{"message":"read-only API listening","listen":"127.0.0.1:3001"},"target":"oie"}
+{"timestamp":"2026-10-28T13:59:49.436312Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/healthz","status":200,"elapsed_ms":1},"target":"oie::api"}
+{"timestamp":"2026-10-28T13:59:49.438807Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/sources","status":200,"elapsed_ms":1},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:01.282662Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/healthz","status":200,"elapsed_ms":0},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:01.284113Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/sources","status":200,"elapsed_ms":0},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:01.288249Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents","status":200,"elapsed_ms":3},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.083454Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/healthz","status":200,"elapsed_ms":1},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.085916Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/sources","status":200,"elapsed_ms":1},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.088688Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents","status":200,"elapsed_ms":2},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.091073Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents/{id}","status":200,"elapsed_ms":1},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.094039Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents","status":200,"elapsed_ms":2},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.124000Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents","status":200,"elapsed_ms":28},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.128158Z","level":"INFO","fields":{"message":"API request","method":"POST","route":"/documents","status":405,"elapsed_ms":0},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.129146Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/documents","status":400,"elapsed_ms":0},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.129921Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"unmatched","status":404,"elapsed_ms":0},"target":"oie::api"}
+{"timestamp":"2026-10-28T14:00:16.140527Z","level":"INFO","fields":{"message":"API request","method":"GET","route":"/metrics","status":200,"elapsed_ms":9},"target":"oie::api"}

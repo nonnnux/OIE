@@ -1,0 +1,2 @@
+oie_postgres_1 Up 4 hours (healthy) 127.0.0.1:5432->5432/tcp
+oie_neo4j_1 Up 4 hours (healthy) 127.0.0.1:7474->7474/tcp, 127.0.0.1:7687->7687/tcp, 7473/tcp

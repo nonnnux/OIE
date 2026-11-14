@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-10-30T00:31:17.420788+00:00",
+  "cpu": "AMD Ryzen 7 7435HS",
+  "logical_cpus": 16,
+  "memory": "MemTotal:       20139164 kB",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "kernel": "Linux 7.2.9-200.fc44.x86_64",
+  "podman": "podman version 5.8.7",
+  "postgres": "postgres (PostgreSQL) 17.11 (Debian 17.11-1.pgdg13+2)",
+  "neo4j": "5.26.32",
+  "dependencies_changed": false,
+  "gpu_used": false,
+  "external_AI_used": false
+}

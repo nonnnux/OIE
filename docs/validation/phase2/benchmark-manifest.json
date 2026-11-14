@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-10-29T10:55:23.853130+00:00",
+  "binary_sha256": "7dd1819bbc72068cc951082135692edb968bd7412c327f3844b619e4290b9fc0",
+  "protocol_sha256": "a5ff4fe19e4553e30890b3ee009350af2314880b3cd6f0ab8453c80cfffde05e",
+  "os": "Linux-7.2.9-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "runs": [
+    500,
+    5000
+  ],
+  "predicate_checked_in_500_schema": "links"
+}

@@ -1,0 +1,47 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+warning: function `admin_token` is never used
+  --> crates/oie/tests/common/mod.rs:15:8
+   |
+15 | pub fn admin_token() -> &'static str {
+   |        ^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `app` is never used
+  --> crates/oie/tests/common/mod.rs:19:8
+   |
+19 | pub fn app(repository: std::sync::Arc<dyn oie::storage::Repository>) -> axum::Router {
+   |        ^^^
+
+warning: fields `path` and `user_agent` are never read
+  --> crates/oie/tests/common/mod.rs:94:9
+   |
+93 | pub struct RequestRecord {
+   |            ------------- fields in this struct
+94 |     pub path: String,
+   |         ^^^^
+95 |     pub user_agent: String,
+   |         ^^^^^^^^^^
+   |
+   = note: `RequestRecord` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+warning: methods `hits` and `requests` are never used
+   --> crates/oie/tests/common/mod.rs:187:12
+    |
+142 | impl FixtureServer {
+    | ------------------ methods in this implementation
+...
+187 |     pub fn hits(&self, path: &str) -> usize {
+    |            ^^^^
+...
+191 |     pub fn requests(&self) -> Vec<RequestRecord> {
+    |            ^^^^^^^^
+
+warning: `oie` (test "temporal_graph") generated 4 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.55s
+  Executable unittests src/lib.rs (target/debug/deps/oie-72ca9cfa67412e9b)
+  Executable unittests src/main.rs (target/debug/deps/oie-572077db83557731)
+  Executable tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+  Executable tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+  Executable tests/resilience.rs (target/debug/deps/resilience-eedff49fcaa2bf8d)
+  Executable tests/temporal_graph.rs (target/debug/deps/temporal_graph-9dae84b1be18b901)

@@ -1,0 +1,103 @@
+{
+  "revision": "transductive-public-lexicon-demonstration-v1",
+  "allow_public_persons": false,
+  "person_review_basis": "",
+  "entities": [
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Silver Lake",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Beluga",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Fiji Islands",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Jal",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Redwood Valley",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Healy",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Lake Pillsbury",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    },
+    {
+      "identifier": null,
+      "category": "location",
+      "aliases": [
+        {
+          "text": "Isabela",
+          "language": "en"
+        }
+      ],
+      "context": [],
+      "sources": []
+    }
+  ]
+}

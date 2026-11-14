@@ -1,0 +1,178 @@
+{
+  "conservative": {
+    "cases": 200,
+    "span": {
+      "tp": 304,
+      "fp": 0,
+      "fn": 17,
+      "precision": {
+        "numerator": 304,
+        "denominator": 304,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 304,
+        "denominator": 321,
+        "value": 0.9470404984423676
+      },
+      "f1": {
+        "numerator": 608,
+        "denominator": 625,
+        "value": 0.9728
+      }
+    },
+    "links": {
+      "tp": 153,
+      "fp": 2,
+      "fn": 133,
+      "precision": {
+        "numerator": 153,
+        "denominator": 155,
+        "value": 0.9870967741935484
+      },
+      "recall": {
+        "numerator": 153,
+        "denominator": 286,
+        "value": 0.534965034965035
+      },
+      "f1": {
+        "numerator": 306,
+        "denominator": 441,
+        "value": 0.6938775510204082
+      }
+    },
+    "abstention": {
+      "numerator": 166,
+      "denominator": 321,
+      "value": 0.5171339563862928
+    },
+    "full_claim": {
+      "tp": 96,
+      "fp": 2,
+      "fn": 39,
+      "precision": {
+        "numerator": 96,
+        "denominator": 98,
+        "value": 0.9795918367346939
+      },
+      "recall": {
+        "numerator": 96,
+        "denominator": 135,
+        "value": 0.7111111111111111
+      },
+      "f1": {
+        "numerator": 192,
+        "denominator": 233,
+        "value": 0.8240343347639485
+      }
+    },
+    "contradiction": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 4,
+      "precision": {
+        "numerator": 10,
+        "denominator": 10,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 10,
+        "denominator": 14,
+        "value": 0.7142857142857143
+      },
+      "f1": {
+        "numerator": 20,
+        "denominator": 24,
+        "value": 0.8333333333333334
+      }
+    }
+  },
+  "alias_first": {
+    "cases": 200,
+    "span": {
+      "tp": 304,
+      "fp": 0,
+      "fn": 17,
+      "precision": {
+        "numerator": 304,
+        "denominator": 304,
+        "value": 1.0
+      },
+      "recall": {
+        "numerator": 304,
+        "denominator": 321,
+        "value": 0.9470404984423676
+      },
+      "f1": {
+        "numerator": 608,
+        "denominator": 625,
+        "value": 0.9728
+      }
+    },
+    "links": {
+      "tp": 272,
+      "fp": 23,
+      "fn": 14,
+      "precision": {
+        "numerator": 272,
+        "denominator": 295,
+        "value": 0.9220338983050848
+      },
+      "recall": {
+        "numerator": 272,
+        "denominator": 286,
+        "value": 0.951048951048951
+      },
+      "f1": {
+        "numerator": 544,
+        "denominator": 581,
+        "value": 0.9363166953528399
+      }
+    },
+    "abstention": {
+      "numerator": 26,
+      "denominator": 321,
+      "value": 0.08099688473520249
+    },
+    "full_claim": {
+      "tp": 96,
+      "fp": 2,
+      "fn": 39,
+      "precision": {
+        "numerator": 96,
+        "denominator": 98,
+        "value": 0.9795918367346939
+      },
+      "recall": {
+        "numerator": 96,
+        "denominator": 135,
+        "value": 0.7111111111111111
+      },
+      "f1": {
+        "numerator": 192,
+        "denominator": 233,
+        "value": 0.8240343347639485
+      }
+    },
+    "contradiction": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 4,
+      "precision": {
+        "numerator": 10,
+        "denominator": 12,
+        "value": 0.8333333333333334
+      },
+      "recall": {
+        "numerator": 10,
+        "denominator": 14,
+        "value": 0.7142857142857143
+      },
+      "f1": {
+        "numerator": 20,
+        "denominator": 26,
+        "value": 0.7692307692307693
+      }
+    }
+  }
+}

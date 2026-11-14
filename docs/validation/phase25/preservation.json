@@ -1,0 +1,96 @@
+{
+  "original_database_unchanged": true,
+  "original_fingerprints": {
+    "fetches": {
+      "sha256": "90369aaa1d877bfc51ae635ca5fe63e9e3e6049a3ccbb172a606fa75baa27e91",
+      "records": 6
+    },
+    "sources": {
+      "sha256": "a84adf53a37a2444804cdbdbded7840de794c63777de2758ce3f3a35b79fec94",
+      "records": 3
+    },
+    "documents": {
+      "sha256": "c5c1c20e50da98895cd1989d007808b20ffebc5531764f390250356b8d335c22",
+      "records": 251
+    },
+    "source_state": {
+      "sha256": "21cd094a6dc501c303a573c12994edaf81d8ea2c7d9e95929e7c7545e9ad1797",
+      "records": 3
+    },
+    "ingestion_runs": {
+      "sha256": "86ac34e7ed301da95f4885ac10538637fd703f63badf2c8c7e032d283a00e9ac",
+      "records": 3
+    },
+    "origin_budgets": {
+      "sha256": "9592f55a893111cf6d77f97f37f797d6e385da5215fb4d5e08218dfd9bc8b98d",
+      "records": 3
+    },
+    "_sqlx_migrations": {
+      "sha256": "d900e76012f4582c5114251141141fcf0d74f6464cd2ce6a7346aef17d26cbd0",
+      "records": 3
+    },
+    "source_revisions": {
+      "sha256": "106038164f1380c40c30f535218330e0735cd4af3712753feaaabdfd53b1921e",
+      "records": 3
+    },
+    "document_evidence": {
+      "sha256": "0f010f9007a8149f25435b44212270fa53026a2eb0e3b5e71438cb2091b69bef",
+      "records": 261
+    }
+  },
+  "restored_historical_evidence_unchanged": true,
+  "restored_core_fingerprints": {
+    "fetches": {
+      "sha256": "90369aaa1d877bfc51ae635ca5fe63e9e3e6049a3ccbb172a606fa75baa27e91",
+      "records": 6
+    },
+    "sources": {
+      "sha256": "a84adf53a37a2444804cdbdbded7840de794c63777de2758ce3f3a35b79fec94",
+      "records": 3
+    },
+    "documents": {
+      "sha256": "c5c1c20e50da98895cd1989d007808b20ffebc5531764f390250356b8d335c22",
+      "records": 251
+    },
+    "source_state": {
+      "sha256": "21cd094a6dc501c303a573c12994edaf81d8ea2c7d9e95929e7c7545e9ad1797",
+      "records": 3
+    },
+    "ingestion_runs": {
+      "sha256": "86ac34e7ed301da95f4885ac10538637fd703f63badf2c8c7e032d283a00e9ac",
+      "records": 3
+    },
+    "origin_budgets": {
+      "sha256": "9592f55a893111cf6d77f97f37f797d6e385da5215fb4d5e08218dfd9bc8b98d",
+      "records": 3
+    },
+    "source_revisions": {
+      "sha256": "106038164f1380c40c30f535218330e0735cd4af3712753feaaabdfd53b1921e",
+      "records": 3
+    },
+    "document_evidence": {
+      "sha256": "0f010f9007a8149f25435b44212270fa53026a2eb0e3b5e71438cb2091b69bef",
+      "records": 261
+    }
+  },
+  "preserved_preflight_files": 209,
+  "protected_files": 166,
+  "protected_files_unchanged": true,
+  "changed_files": [
+    "AGENTS.md",
+    "README.md",
+    ".github/workflows/ci.yml",
+    "crates/oie/src/lib.rs",
+    "crates/oie/src/storage.rs",
+    "crates/oie/src/api.rs",
+    "crates/oie/src/main.rs",
+    "crates/oie/src/resilience.rs",
+    "crates/oie/src/projection.rs",
+    "docs/ARCHITECTURE.md",
+    "docs/SECURITY.md",
+    "docs/GRAPH_SCHEMA.md",
+    "docs/sql/roles.sql"
+  ],
+  "missing_files": [],
+  "phase175_gate_report_sha256": "4c945837a8e8e5b9e83d108521af02d76c6af76d81d558734ccb6e29a3c43e93"
+}

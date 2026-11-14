@@ -1,0 +1,219 @@
+{
+  "candidate_generation_and_ranking": {
+    "documents_per_second": 81980.51814966691,
+    "latency": {
+      "p50_ms": 0.013805999999999999,
+      "p95_ms": 0.022452,
+      "samples": 200
+    },
+    "outputs": 372,
+    "outputs_per_second": 152483.76375838046,
+    "seconds": 0.002439604
+  },
+  "claim_extraction": {
+    "documents_per_second": 496962.3178322503,
+    "latency": {
+      "p50_ms": 0.001543,
+      "p95_ms": 0.004158,
+      "samples": 200
+    },
+    "outputs": 98,
+    "outputs_per_second": 243511.53573780265,
+    "seconds": 0.000402445
+  },
+  "correlation": {
+    "documents_per_second": 4023011.6265036007,
+    "latency": {
+      "p50_ms": 0.00015,
+      "p95_ms": 0.000691,
+      "samples": 200
+    },
+    "outputs": 165,
+    "outputs_per_second": 3318984.5918654706,
+    "seconds": 0.000049714
+  },
+  "counts": {
+    "candidates": 372,
+    "claims": 99,
+    "mentions": 304,
+    "resolved_entities": 0,
+    "runs": 200
+  },
+  "edges_per_second": 1792.1286516372675,
+  "empty_replay_secs": 0.011152411,
+  "fingerprint": {
+    "edge_sha256": "fa8e52856a83d146cee046703a783a549bd3a5a9051f398cf7a84178a28f973b",
+    "edges": 3190,
+    "node_sha256": "38bdd09faec6833f976b8c6aa40e4d4e74e037c0ad5627a6ee4418b18e50cf50",
+    "nodes": 1579
+  },
+  "full_pipeline": {
+    "alias_first": {
+      "documents_per_second": 23308.912197542097,
+      "latency": {
+        "p50_ms": 0.043191,
+        "p95_ms": 0.068368,
+        "samples": 200
+      },
+      "outputs": 98,
+      "outputs_per_second": 11421.366976795627,
+      "seconds": 0.008580409
+    },
+    "conservative": {
+      "documents_per_second": 23872.248141515644,
+      "latency": {
+        "p50_ms": 0.043482,
+        "p95_ms": 0.062467999999999996,
+        "samples": 200
+      },
+      "outputs": 98,
+      "outputs_per_second": 11697.401589342666,
+      "seconds": 0.008377929
+    }
+  },
+  "ingestion_secs": 0.180305282,
+  "namespace_a": "cfb2f6c4-e967-43ee-8958-47ebb90043ff",
+  "namespace_b": "5af99dd0-d74b-41d5-b10a-83653f3bd343",
+  "neo4j_logical_storage": {
+    "columns": [
+      "kind",
+      "records",
+      "json_payload_characters"
+    ],
+    "edges": [
+      [
+        "ASSERTED_BY",
+        99,
+        43758
+      ],
+      [
+        "COLLECTED_FROM",
+        2,
+        706
+      ],
+      [
+        "DERIVED_FROM",
+        200,
+        88000
+      ],
+      [
+        "EXTRACTED_BY",
+        775,
+        368125
+      ],
+      [
+        "HAS_REVISION",
+        1,
+        326
+      ],
+      [
+        "OBSERVED_IN",
+        200,
+        68800
+      ],
+      [
+        "PUBLISHED_BY",
+        200,
+        64400
+      ],
+      [
+        "REFERS_TO",
+        538,
+        268349
+      ],
+      [
+        "REVIEWS",
+        200,
+        96400
+      ],
+      [
+        "SUPPORTED_BY",
+        975,
+        495521
+      ]
+    ],
+    "nodes": [
+      [
+        "Document",
+        200,
+        73371
+      ],
+      [
+        "EntityCandidate",
+        372,
+        440563
+      ],
+      [
+        "Evidence",
+        200,
+        85090
+      ],
+      [
+        "Observation",
+        2,
+        940
+      ],
+      [
+        "SemanticClaim",
+        99,
+        161034
+      ],
+      [
+        "SemanticInterpretation",
+        200,
+        200354
+      ],
+      [
+        "SemanticMention",
+        304,
+        298448
+      ],
+      [
+        "SemanticReview",
+        200,
+        112188
+      ],
+      [
+        "Source",
+        1,
+        126
+      ],
+      [
+        "SourceRevision",
+        1,
+        405
+      ]
+    ],
+    "semantics": "Logical serialized characters, not allocated Neo4j disk bytes; disk must be measured by the operator."
+  },
+  "nodes_per_second": 887.0755927696694,
+  "pg_interpretations_per_second": 190.98147872314303,
+  "pg_review_secs": 1.352573559,
+  "pg_schema_allocated_bytes": 9863168,
+  "pg_write_latency": {
+    "p50_ms": 5.186505,
+    "p95_ms": 6.376938,
+    "samples": 200
+  },
+  "pg_write_secs": 1.0472219680000001,
+  "projection_secs": 1.780006138,
+  "quality_sample_size": 200,
+  "rebuild_equal": true,
+  "rebuild_secs": 1.597157216,
+  "recognition": {
+    "documents_per_second": 36818.478457968486,
+    "latency": {
+      "p50_ms": 0.027702,
+      "p95_ms": 0.036439,
+      "samples": 200
+    },
+    "outputs": 304,
+    "outputs_per_second": 55964.0872561121,
+    "seconds": 0.005432055
+  },
+  "sample_evidence": "032b0bcf-7904-430f-ae07-8fdafd34f5c3",
+  "sample_run": "semantic-run:03daa054b3cf9c5ce7f9ad99a23620bc338be1dccc3f2577dffca6c9b3b5e5c2",
+  "schema": "oie_test_bc66fee8c001487e98cae8cc2f252229",
+  "size": 200,
+  "workload": "repeated heldout CC0 cases, unique document titles; not independent quality samples"
+}

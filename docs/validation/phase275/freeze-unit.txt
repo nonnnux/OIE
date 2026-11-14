@@ -1,0 +1,19 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.12s
+     Running tests/discovery_unit.rs (target/debug/deps/discovery_unit-4033ce073cbb08a2)
+
+running 2 tests
+test rss_atom_sitemap_catalog_openapi_and_misleading_metadata ... ok
+test canonicalization_and_policy_links_do_not_disclose_or_probe_private_targets ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/general_unit.rs (target/debug/deps/general_unit-e1585e854bf87db7)
+
+running 3 tests
+test expanded_attribution_cannot_become_an_unattributed_assertion ... ok
+test novel_multilingual_names_are_grounded_without_invented_identifiers ... ok
+test passive_negation_modality_and_historical_context_remain_separate ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

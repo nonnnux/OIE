@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-10-30T00:12:38.452142+00:00",
+  "method": "oie.deterministic_semantics",
+  "version": "1.0.0",
+  "heldout_not_yet_authored": true,
+  "development_metrics": "development-metrics.json",
+  "files": {
+    "crates/oie/src/semantic/mod.rs": "ccccbf6bc09d88a259c5ef2336e456a9c95d98c9b30ef48d9c2fc0f1dc8b3a76",
+    "crates/oie/src/semantic/extract.rs": "443ab879bf0b43aa30cbe9e50fbc4edd4bb89e1067cf99a2b7137170648a9e3a",
+    "crates/oie/src/semantic/resolve.rs": "efa97e07dfbfff6e7f328e65f26e2dff4d0150f1fedb8fae8130f750eac05aab",
+    "config/semantics.example.json": "4f46b514c504c2e0a2cc88de1cc47d35439df2ee135c71806ee1593146a71bcb",
+    "crates/oie/tests/fixtures/semantic/development.tsv": "33f0ac19c90d259cdb88c7ba73a4c24625819b91e5c71766410a85ecdea89e74",
+    "crates/oie/tests/fixtures/semantic/development.jsonl": "8c2da9037e5376fa840914ad73a3731ad3f03d3091b5890e4e9a53a844532268"
+  }
+}

@@ -1,0 +1,37 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.25s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_b61cab4fc89a4056a0664e3150ca393c
+preserved integration schema: oie_test_44e7d5c4591f4d678af6271a5ef8f6d4
+preserved integration schema: oie_test_c237b3abc8c9473ab2b5e6f2177cb4ea
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.64s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 6 tests
+preserved integration schema: oie_test_f8a4a97daa6b4ecd9cb4d8ed215c1ee9
+preserved integration schema: oie_test_e4b702e401b8498e8f6fc5a445cc6a56
+preserved integration schema: oie_test_eb4eac190ecc4602959a2a8683f8488c
+preserved integration schema: oie_test_cbf397fcf4ab48538b43aa0a8b62dcf9
+preserved integration schema: oie_test_d27b16b4e9e54905938362279342b319
+preserved integration schema: oie_test_c0abe4bcd46f47e9981dd80840d7bfda
+preserved worker log: /tmp/oie-worker-eb5770d4-5b3c-4d0a-bc1e-4d5a19b356e1.stderr
+preserved worker log: /tmp/oie-worker-c522f798-fd84-4053-b9f9-62cb738ee653.stderr
+preserved worker log: /tmp/oie-worker-85620aa4-3bcf-4143-a0b6-50db54720b89.stderr
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ok
+preserved worker log: /tmp/oie-worker-6b05399c-39f4-459c-a376-4d7ab45a596c.stderr
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ok
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ok
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ok
+actual crash recovery seconds: 6.043
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ok
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 6.53s
+

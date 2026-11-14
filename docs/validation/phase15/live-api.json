@@ -1,0 +1,22 @@
+{
+  "health": 200,
+  "registered_sources": 3,
+  "document_detail_with_provenance": 200,
+  "search_retrieves_ingested_document": 200,
+  "source_filter_and_pagination": 200,
+  "post_rejected": 405,
+  "invalid_limit_rejected": 400,
+  "raw_endpoint_absent": 404,
+  "metrics": 200,
+  "storage": {
+    "documents": 251,
+    "evidence": 261,
+    "raw_body_bytes": 266969
+  },
+  "source_ids": [
+    "federal-reserve-press",
+    "nist-news",
+    "usgs-earthquakes-day"
+  ],
+  "public_collection_schedules_armed": false
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "transport": "real HTTP to Axum",
+  "document_count": 3,
+  "catalog_results": 1,
+  "catalog_evidence_count": 4,
+  "post_status": 405,
+  "invalid_query_status": 400
+}

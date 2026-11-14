@@ -1,0 +1,25 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.15s
+     Running tests/discovery.rs (target/debug/deps/discovery-abf925c0b1ef5068)
+
+running 4 tests
+preserved integration schema: oie_test_0b167c58f3dc4141a4d52e1e132e8320
+preserved integration schema: oie_test_5eeb3296b5e04a509a499aa70bce6bdc
+preserved integration schema: oie_test_ad97850109dc4f8fbdb047a0e6f7f79e
+preserved integration schema: oie_test_4321dfaa40fb4285af7a91ba3e668727
+test discovery_restart_concurrency_and_origin_budget_fencing ... ok
+test discovery_retries_respect_server_delay_and_persistent_bounds ... ok
+discovery_acceptance={"metrics":{"automatic_identity_promotion":false,"collection_activation":"explicit separate registry operation required","limit":20,"metrics":[{"automatic_activations":0,"candidates":14,"characterization_failures":1,"collection_approvals":1,"completed_jobs":10,"failed_jobs":2,"jobs":12,"requests":23,"scopes":1,"structurally_qualified_candidates":5}],"offset":0},"private_api_requests":0,"qualified":5,"requests":23,"robots_denied_requests":0,"scope":"discovery-scope:3d08c1166d7caa19df3fd96b8e59989ba0e3a993fb93af8314f865c493bcbe94","sources_activated":0}
+test discovery_frontier_qualification_dedup_policy_and_track_independence ... ok
+test deferred_retry_survives_restart_without_ignoring_retry_after ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.19s
+
+     Running tests/evaluation.rs (target/debug/deps/evaluation-f0097306d3701901)
+
+running 1 test
+preserved integration schema: oie_test_45a468a56bdc4a40baf20012e81cff57
+test frozen_sampling_prediction_annotations_adjudication_and_leakage_guards ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+

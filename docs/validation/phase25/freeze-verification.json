@@ -1,0 +1,11 @@
+{
+  "files_match": {
+    "crates/oie/src/semantic/mod.rs": true,
+    "crates/oie/src/semantic/extract.rs": true,
+    "crates/oie/src/semantic/resolve.rs": true,
+    "config/semantics.example.json": true,
+    "crates/oie/tests/fixtures/semantic/development.tsv": true,
+    "crates/oie/tests/fixtures/semantic/development.jsonl": true
+  },
+  "archive_sha256": "bdb53f10531c66d671063e81f940e12cb1469040b094b13ee13e7c60cc671687"
+}

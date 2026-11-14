@@ -1,0 +1,1 @@
+{"timestamp":"2026-10-30T00:27:00.528698Z","level":"ERROR","fields":{"message":"API database operation failed","error_code":"database_unavailable"},"target":"oie::api"}

@@ -1,0 +1,149 @@
+{
+  "documents": [
+    {
+      "body": "A synthetic public catalog added two datasets.",
+      "content_sha256": "9382da687aceed9f02fe74519871d0abe7d9b0067ef91dd0c41605e2d9b7d4c7",
+      "epistemic_status": "reported_claim",
+      "evidence_count": 4,
+      "first_ingested_at": "2026-10-28T10:36:45.634402Z",
+      "id": "540518fc-4163-4f98-aa49-b6a2ebdeec11",
+      "normalization_version": 1,
+      "provenance": [
+        {
+          "evidence_id": "53a8ca66-b7ad-4c29-8054-ceb9d37a339b",
+          "fetch_id": "1f23aa2c-464a-49b3-b339-e72ab2062289",
+          "item_locator": "/items/0",
+          "observed_at": "2026-10-28T10:36:50.815578+00:00",
+          "raw_body_sha256": "cb65af2843bdcec4148a024967d5f62d02206c4f104150b5298acfec67c7460f",
+          "reported_modified_at": "2026-10-27T10:00:00+00:00",
+          "reported_published_at": "2026-10-27T09:00:00+00:00",
+          "reported_url": "https://example.org/catalog/1",
+          "requested_url": "http://127.0.0.1:8090/api.json",
+          "run_id": "7f1a3e28-7a1a-438e-847f-ab8762a356fa",
+          "source_id": "fixture-json",
+          "source_item_key": "api-shared-1",
+          "source_snapshot": {
+            "collector": {
+              "body_pointer": "/body",
+              "id_pointer": "/id",
+              "items_pointer": "/items",
+              "kind": "json",
+              "modified_at_pointer": "/modified_at",
+              "published_at_pointer": "/published_at",
+              "title_pointer": "/title",
+              "url_pointer": "/url"
+            },
+            "enabled": true,
+            "id": "fixture-json",
+            "min_interval_ms": 1000,
+            "name": "Synthetic public JSON API fixture",
+            "policy": {
+              "access_review": "Locally served OIE fixture; no personal information or authentication.",
+              "license": "CC0-1.0 synthetic test data",
+              "public_access": true
+            },
+            "url": "http://127.0.0.1:8090/api.json"
+          }
+        },
+        {
+          "evidence_id": "6dcb6b4a-a061-4688-821a-1a068680ce42",
+          "fetch_id": "479cc9c8-0e53-4689-882d-a030acc62351",
+          "item_locator": "/rss/channel/item/0",
+          "observed_at": "2026-10-28T10:36:48.813222+00:00",
+          "raw_body_sha256": "2e76e689a36132a7428b5b1c02188d874ab1f25e272134cea796d5fdc0a14940",
+          "reported_modified_at": null,
+          "reported_published_at": "2026-10-27T09:00:00+00:00",
+          "reported_url": "https://example.org/catalog/1",
+          "requested_url": "http://127.0.0.1:8090/rss.xml",
+          "run_id": "12414bdd-fbc2-4e07-845c-1f10d5475cf2",
+          "source_id": "fixture-rss",
+          "source_item_key": "rss-shared-1",
+          "source_snapshot": {
+            "collector": {
+              "kind": "rss"
+            },
+            "enabled": true,
+            "id": "fixture-rss",
+            "min_interval_ms": 1000,
+            "name": "Synthetic RSS fixture",
+            "policy": {
+              "access_review": "Locally served OIE fixture; no personal information or authentication.",
+              "license": "CC0-1.0 synthetic test data",
+              "public_access": true
+            },
+            "url": "http://127.0.0.1:8090/rss.xml"
+          }
+        },
+        {
+          "evidence_id": "72c582d8-5b98-414e-bfb3-7f46c7f0d750",
+          "fetch_id": "825cf5a8-e37e-4108-b273-bbc269a806f9",
+          "item_locator": "/items/0",
+          "observed_at": "2026-10-28T10:36:47.62648+00:00",
+          "raw_body_sha256": "cb65af2843bdcec4148a024967d5f62d02206c4f104150b5298acfec67c7460f",
+          "reported_modified_at": "2026-10-27T10:00:00+00:00",
+          "reported_published_at": "2026-10-27T09:00:00+00:00",
+          "reported_url": "https://example.org/catalog/1",
+          "requested_url": "http://127.0.0.1:8090/api.json",
+          "run_id": "d37fc928-dae0-40b4-9ef7-67aba68ea25f",
+          "source_id": "fixture-json",
+          "source_item_key": "api-shared-1",
+          "source_snapshot": {
+            "collector": {
+              "body_pointer": "/body",
+              "id_pointer": "/id",
+              "items_pointer": "/items",
+              "kind": "json",
+              "modified_at_pointer": "/modified_at",
+              "published_at_pointer": "/published_at",
+              "title_pointer": "/title",
+              "url_pointer": "/url"
+            },
+            "enabled": true,
+            "id": "fixture-json",
+            "min_interval_ms": 1000,
+            "name": "Synthetic public JSON API fixture",
+            "policy": {
+              "access_review": "Locally served OIE fixture; no personal information or authentication.",
+              "license": "CC0-1.0 synthetic test data",
+              "public_access": true
+            },
+            "url": "http://127.0.0.1:8090/api.json"
+          }
+        },
+        {
+          "evidence_id": "7c404fd0-974f-4250-9b48-1cde39972d5b",
+          "fetch_id": "f8c890cc-9d05-452a-8817-92a9504934c0",
+          "item_locator": "/rss/channel/item/0",
+          "observed_at": "2026-10-28T10:36:45.623863+00:00",
+          "raw_body_sha256": "2e76e689a36132a7428b5b1c02188d874ab1f25e272134cea796d5fdc0a14940",
+          "reported_modified_at": null,
+          "reported_published_at": "2026-10-27T09:00:00+00:00",
+          "reported_url": "https://example.org/catalog/1",
+          "requested_url": "http://127.0.0.1:8090/rss.xml",
+          "run_id": "f8c7fc8e-be0c-478f-be09-1151ef2da0f2",
+          "source_id": "fixture-rss",
+          "source_item_key": "rss-shared-1",
+          "source_snapshot": {
+            "collector": {
+              "kind": "rss"
+            },
+            "enabled": true,
+            "id": "fixture-rss",
+            "min_interval_ms": 1000,
+            "name": "Synthetic RSS fixture",
+            "policy": {
+              "access_review": "Locally served OIE fixture; no personal information or authentication.",
+              "license": "CC0-1.0 synthetic test data",
+              "public_access": true
+            },
+            "url": "http://127.0.0.1:8090/rss.xml"
+          }
+        }
+      ],
+      "title": "Open catalog update"
+    }
+  ],
+  "limit": 10,
+  "offset": 0,
+  "provenance_limit": 20
+}

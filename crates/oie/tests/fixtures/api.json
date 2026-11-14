@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "api-shared-1",
+      "title": "Open catalog update",
+      "body": "A synthetic public catalog added two datasets.",
+      "url": "https://example.org/catalog/1",
+      "published_at": "2026-10-27T09:00:00Z",
+      "modified_at": "2026-10-27T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Library opening bulletin",
+      "body": "A synthetic library announced an open event.",
+      "url": "https://example.org/library/2"
+    }
+  ]
+}

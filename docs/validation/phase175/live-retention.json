@@ -1,0 +1,181 @@
+{
+  "active_holds": 0,
+  "as_of": "2026-10-29T09:43:52.222982+00:00",
+  "destructive_execution_enabled": false,
+  "notes": [
+    "Simulation only; no deletion or automatic expiry execution.",
+    "Logical payload/row estimates are not allocated disk bytes.",
+    "Future payload removal must retain identifiers, hashes, temporal metadata and provenance tombstones; referenced metadata needs a reviewed dependency plan.",
+    "Storage availability and redistribution permission are independent.",
+    "Operational logs cover audit_events; stderr/journal retention is operator-managed.",
+    "Graph policy is represented; no graph records exist before Phase 2."
+  ],
+  "physical_database_bytes": 8861363,
+  "policies": [
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "document"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "evidence"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "graph"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "log"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "observation"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "raw"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "revision"
+    },
+    {
+      "class": "preserve",
+      "keep_days": null,
+      "resource": "source"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": 30,
+      "resource": "document"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": null,
+      "resource": "evidence"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": 30,
+      "resource": "graph"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": 30,
+      "resource": "log"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": 30,
+      "resource": "observation"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": 7,
+      "resource": "raw"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": null,
+      "resource": "revision"
+    },
+    {
+      "class": "short_lived",
+      "keep_days": null,
+      "resource": "source"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "document"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "evidence"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "graph"
+    },
+    {
+      "class": "standard",
+      "keep_days": 90,
+      "resource": "log"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "observation"
+    },
+    {
+      "class": "standard",
+      "keep_days": 90,
+      "resource": "raw"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "revision"
+    },
+    {
+      "class": "standard",
+      "keep_days": null,
+      "resource": "source"
+    }
+  ],
+  "preview": [],
+  "resources": [
+    {
+      "estimated_logical_bytes": 101040,
+      "lifecycle": "retained",
+      "records": 251,
+      "resource": "document"
+    },
+    {
+      "estimated_logical_bytes": 120849,
+      "lifecycle": "retained",
+      "records": 261,
+      "resource": "evidence"
+    },
+    {
+      "estimated_logical_bytes": 1310,
+      "lifecycle": "retained",
+      "records": 7,
+      "resource": "log"
+    },
+    {
+      "estimated_logical_bytes": 6881,
+      "lifecycle": "retained",
+      "records": 9,
+      "resource": "observation"
+    },
+    {
+      "estimated_logical_bytes": 266969,
+      "lifecycle": "retained",
+      "records": 6,
+      "resource": "raw"
+    },
+    {
+      "estimated_logical_bytes": 4340,
+      "lifecycle": "retained",
+      "records": 3,
+      "resource": "revision"
+    },
+    {
+      "estimated_logical_bytes": 4244,
+      "lifecycle": "retained",
+      "records": 3,
+      "resource": "source"
+    }
+  ]
+}

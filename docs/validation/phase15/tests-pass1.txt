@@ -1,0 +1,64 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.76s
+     Running unittests src/lib.rs (target/debug/deps/oie-72ca9cfa67412e9b)
+
+running 15 tests
+test collector::tests::retry_after_supports_delta_and_dates_without_shortening_waits ... ok
+test coordination::tests::jitter_is_bounded_reproducible_and_exponential ... ok
+test graph::tests::relationships_need_evidence_and_consistent_times ... ok
+test pipeline::tests::access_denials_do_not_retry_even_if_their_body_times_out ... ok
+test config::tests::rejects_credentials_and_invalid_pointers ... ok
+test policy::tests::rejects_special_use_ipv4_ipv6_and_mapped_addresses ... ok
+test policy::tests::dns_failures_have_a_distinct_safe_category ... ok
+test policy::tests::every_resolution_is_checked_and_fixture_mode_cannot_allow_rebinding ... ok
+test config::tests::example_is_valid_and_policy_is_required ... ok
+test normalize::tests::normalization_is_stable_and_framed ... ok
+test normalize::tests::two_formats_share_content_identity_but_keep_attribution_fields ... ok
+test normalize::tests::configurable_root_array_preserves_missing_times_and_numeric_ids ... ok
+test normalize::tests::malformed_and_partially_invalid_batches_fail_as_a_whole ... ok
+test normalize::tests::reviewed_integrations_validate_and_epoch_milliseconds_are_explicit ... ok
+test collector::tests::rate_limit_is_shared_by_origin_and_honors_cooldown ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/debug/deps/oie-572077db83557731)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 7 tests
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_robots_retries_rate_policies_and_http_failures ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test cli_validation_is_database_free_and_parse_errors_do_not_echo_secrets ... ok
+test encoded_entity_bytes_are_preserved_without_silent_decoding ... ok
+test http_bounds_bytes_and_does_not_follow_redirects ... ok
+test timeout_covers_the_response_body_not_just_headers ... ok
+
+test result: ok. 4 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 10 tests
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ignored, requires TEST_DATABASE_URL; injects client outage and terminates its own DB transaction
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ignored, requires TEST_DATABASE_URL; preserves interrupted request intent
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ignored, requires TEST_DATABASE_URL; kills and restarts a controlled worker
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ignored, requires TEST_DATABASE_URL; preserves a seeded Phase 1 schema
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ignored, requires TEST_DATABASE_URL; spawns controlled worker processes
+test unauthenticated_api_cannot_bind_publicly ... ok
+test connection_failure_and_truncation_are_observable_and_private_targets_blocked ... ok
+
+test result: ok. 2 passed; 0 failed; 8 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests oie
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

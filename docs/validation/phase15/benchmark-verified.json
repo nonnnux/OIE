@@ -1,0 +1,65 @@
+{
+  "documents_per_batch": 500,
+  "kind": "synthetic local fixture benchmark; not real-world throughput",
+  "lease_expiry_recovery": {
+    "correct": true,
+    "injected_wait_secs": 1.05,
+    "lease_secs": 1,
+    "seconds": 1.06913945
+  },
+  "normalization": {
+    "documents": 50000,
+    "documents_per_second": 175746.32275248377,
+    "seconds": 0.284500974
+  },
+  "notes": {
+    "pipeline": "includes leases, robots, DNS/IP checks, local HTTP, normalization and transactional persistence",
+    "resources": "measure whole application CPU and peak RSS externally; PostgreSQL is separate",
+    "write_commit": "excludes prefetch and normalization; includes content/evidence/lease completion transaction"
+  },
+  "profile": "release",
+  "repetitions": 3,
+  "samples": [
+    {
+      "documents": 500,
+      "duplicate_commit_secs": 0.126903489,
+      "pipeline_duplicate_secs": 0.154744577,
+      "pipeline_new_docs_per_sec": 1680.0495719458816,
+      "pipeline_new_secs": 0.297610266,
+      "repetition": 0,
+      "write_commit_secs": 0.106858405,
+      "write_docs_per_sec": 4679.089117978132
+    },
+    {
+      "documents": 500,
+      "duplicate_commit_secs": 0.124400217,
+      "pipeline_duplicate_secs": 0.161690848,
+      "pipeline_new_docs_per_sec": 3662.2825287193637,
+      "pipeline_new_secs": 0.136526878,
+      "repetition": 1,
+      "write_commit_secs": 0.109004087,
+      "write_docs_per_sec": 4586.983972444997
+    },
+    {
+      "documents": 500,
+      "duplicate_commit_secs": 0.140803625,
+      "pipeline_duplicate_secs": 0.147625061,
+      "pipeline_new_docs_per_sec": 3888.3348011797207,
+      "pipeline_new_secs": 0.12858975,
+      "repetition": 2,
+      "write_commit_secs": 0.097346134,
+      "write_docs_per_sec": 5136.310806138434
+    }
+  ],
+  "scheduler_empty_ticks": {
+    "mean_tick_ms": 0.54607441,
+    "seconds": 0.054607441,
+    "ticks": 100
+  },
+  "schema": "oie_bench_54cef4a2fa52451aab79ecd2a4b0c98b",
+  "storage": {
+    "documents": 3000,
+    "evidence": 6000,
+    "raw_body_bytes": 1941768
+  }
+}

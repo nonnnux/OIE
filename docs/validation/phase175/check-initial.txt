@@ -1,0 +1,20 @@
+   Compiling oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+warning: unused import: `api`
+  --> crates/oie/tests/reliability.rs:16:5
+   |
+16 |     api,
+   |     ^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `api`
+  --> crates/oie/tests/pipeline.rs:11:5
+   |
+11 |     api,
+   |     ^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `oie` (test "pipeline") generated 1 warning (run `cargo fix --test "pipeline" -p oie` to apply 1 suggestion)
+warning: `oie` (test "reliability") generated 1 warning (run `cargo fix --test "reliability" -p oie` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.18s

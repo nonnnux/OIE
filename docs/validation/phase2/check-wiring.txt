@@ -1,0 +1,23 @@
+    Checking oie v0.1.0 (/home/skldghk/OIE/crates/oie)
+error[E0308]: mismatched types
+   --> crates/oie/src/main.rs:174:75
+    |
+174 |                     &knowledge::import(&repository.pool_for_operations(), data).await?
+    |                      -----------------                                    ^^^^ expected `&KnowledgeImport`, found `KnowledgeImport`
+    |                      |
+    |                      arguments to this function are incorrect
+    |
+note: function defined here
+   --> crates/oie/src/knowledge.rs:297:14
+    |
+297 | pub async fn import(pool: &PgPool, input: &KnowledgeImport) -> Result<Vec<String>> {
+    |              ^^^^^^
+help: consider borrowing here
+    |
+174 |                     &knowledge::import(&repository.pool_for_operations(), &data).await?
+    |                                                                           +
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `oie` (bin "oie") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `oie` (bin "oie" test) due to 1 previous error

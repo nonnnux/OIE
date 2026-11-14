@@ -1,0 +1,23 @@
+warning: unused imports: `ResolutionReview` and `RunReview`
+  --> crates/oie/tests/semantics.rs:24:69
+   |
+24 |             self, CorrelationReview, IdentityReview, LineageReview, ResolutionReview, RunReview,
+   |                                                                     ^^^^^^^^^^^^^^^^  ^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `oie` (test "semantics") generated 1 warning (run `cargo fix --test "semantics" -p oie` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running tests/semantics.rs (target/debug/deps/semantics-82c8c73318f08b4a)
+
+running 3 tests
+preserved integration schema: oie_test_0e3c240b9cea418aa5b032ef37b940c6
+preserved integration schema: oie_test_31e180aa42604654a690783a8f033e00
+preserved integration schema: oie_test_c6e784d0e5bf4f32b594a5eb9150f7c9
+semantic temporal acceptance: backdated publication excluded; 3 pre-confirmation cutoffs excluded; two revisions preserved
+test semantic_transactions_idempotence_versions_and_commit_confirmed_history ... ok
+test semantic_review_lineage_verification_and_reversible_identity_decisions ... ok
+test semantic_projection_crash_outage_rebuild_and_api_authorization ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.03s
+

@@ -1,0 +1,90 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_c67346b92b154309a3feccff5a556477
+preserved integration schema: oie_test_8ad8cc2deb804ceeb126f3126720d704
+preserved integration schema: oie_test_a8c292e9c3a54c308d35311cfdecc844
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.60s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 9 tests
+preserved integration schema: oie_test_39e5a1e1961548d08f6a3b0eb6a32f26
+preserved integration schema: oie_test_1bd49fd94c194e01bb62c9469bd25af4
+preserved integration schema: oie_test_c75b97039cc84c17a1461544e0e6de95
+preserved integration schema: oie_test_cdbc2acd42f548d890b30acfd46e6ad5
+preserved integration schema: oie_test_822d35b99ba84261b5af956e2e85f1c5
+preserved integration schema: oie_test_54584f17800247d8a6f31b175eb12abd
+preserved integration schema: oie_test_2f6ed706b76142af9b0a1775a79b2642
+preserved integration schema: oie_test_2936598749104243969cb5576d560427
+preserved worker log: /tmp/oie-worker-3208ce97-bb84-4cc3-98f8-d8d59ff02fd0.stderr
+preserved worker log: /tmp/oie-worker-64a1b781-cdb0-490c-b7cd-ea8da7a0b1d3.stderr
+preserved worker log: /tmp/oie-worker-09b2d9be-eb1a-452d-8cbe-9675a35260bd.stderr
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ok
+preserved migrated Phase 1 schema: oie_legacy_82ff7949ea16492f9b4f514385670ca5
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ok
+preserved worker log: /tmp/oie-worker-457ce4b4-f0f7-4691-abf8-f8ad03ba818a.stderr
+test scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run ... ok
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ok
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ok
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ok
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ok
+actual crash recovery seconds: 6.066
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ok
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 7.21s
+
+     Running tests/resilience.rs (target/debug/deps/resilience-eedff49fcaa2bf8d)
+
+running 5 tests
+preserved integration schema: oie_test_c030f01ee3e44f9697bd73632ff41743
+preserved integration schema: oie_test_5bd1d04259dd461290bc23e20e6bf83d
+preserved integration schema: oie_test_8fdaa3027450454a9bc0c62d2ca6a252
+preserved integration schema: oie_test_8dc73fd470ca425998bc6436e1bbda5c
+test database_reader_role_can_read_metadata_but_cannot_read_raw_or_modify_evidence ... ok
+test diagnostics_detect_corruption_without_repairing_or_hiding_it ... ok
+test access_controls_gate_material_metrics_and_raw_and_audit_sensitive_reads ... ok
+test retention_dry_run_holds_and_shared_content_preserve_all_historical_bytes ... ok
+preserved backup/restore experiment: oie_backup_test_c0f0064a775e41a1b4da23854d055402 -> oie_restore_c212a2067c2344c9a66f9a69d7530959; backup=/tmp/oie-backup-test-7c40fa57-26b9-49bd-8c79-549cbbea5392, RTO=0.95515424
+test consistent_backup_restores_isolated_database_with_concurrent_audit_writes ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.82s
+
+     Running tests/semantics.rs (target/debug/deps/semantics-82c8c73318f08b4a)
+
+running 5 tests
+preserved integration schema: oie_test_4c928a3ea8424013b966386a78c39789
+preserved integration schema: oie_test_48ef693ab28d4be4bbe97a66c3be31b9
+preserved integration schema: oie_test_a959d82f793041cfb2083ad918cccfc7
+preserved integration schema: oie_test_4342d45c32c24d508f9d94d5939223df
+semantic_temporal_metrics={"categories":{"backfill_leakage":{"denominator":2,"numerator":2},"event_time_filtering":{"denominator":4,"numerator":4},"knowledge_as_of":{"denominator":3,"numerator":3},"revision_reconstruction":{"denominator":4,"numerator":4}},"scope":"fixed deterministic DB acceptance cases, not population accuracy"}
+test quantified_semantic_temporal_acceptance ... ok
+semantic temporal acceptance: backdated publication excluded; 3 pre-confirmation cutoffs excluded; two revisions preserved
+test semantic_transactions_idempotence_versions_and_commit_confirmed_history ... ok
+test semantic_review_lineage_verification_and_reversible_identity_decisions ... ok
+semantic_backup_metrics={"backup_directory":"/tmp/oie-semantic-backup-bd9eef95-bb0e-485a-85b3-136397de8cb6","restore":{"application_read_ok":true,"exact_restore_match":true,"historical_evidence_after_migration_unchanged":true,"integrity":{"checked_at":"2026-10-30T07:22:24.522915180Z","checks":{"claim_without_attributed_evidence":0,"document_hash_mismatch":0,"duplicate_document_content":0,"inconsistent_run_state":0,"invalid_current_revision":0,"invalid_projection_lease":0,"invalid_resolution":0,"invalid_review_evidence":0,"invalid_run_revision":0,"migration_errors":0,"missing_claim_outbox":0,"missing_document_evidence":0,"missing_evidence_outbox":0,"missing_observation_outbox":0,"missing_observation_runs":0,"missing_required_times":0,"missing_revision_outbox":0,"missing_temporal_fields":0,"observation_time_mismatch":0,"orphan_projection_receipts":0,"orphaned_evidence":0,"outbox_payload_hash_mismatch":0,"raw_hash_mismatch":0,"revision_hash_mismatch":0,"semantic_approved_outbox_missing":0,"semantic_backfill_boundary_errors":0,"semantic_candidate_reference_errors":0,"semantic_claim_reference_errors":0,"semantic_input_reference_errors":0,"semantic_missing_objects":0,"semantic_missing_publication_intents":0,"semantic_object_hash_errors":0,"semantic_resolution_reference_errors":0,"semantic_run_integrity_errors":0},"integrity_ok":true,"notes":["Unknown publication/event dates are allowed; only required observation/ingestion timestamps are checked.","Incomplete/unobserved HTTP responses are preserved observations, not automatically corrupt records."],"ok":true,"repair_plan":[],"schema_current":true},"production_rpo_guarantee":null,"recovery_point":"exported consistent snapshot; later committed changes are not included","restore_id":"ab210aaa-be91-4307-9401-6fdd96adca21","rto_definition":"create isolated DB through archive restore, exact fingerprints, migrations, integrity and application read","rto_seconds":0.990265048,"snapshot_at":"2026-10-30T07:22:23.245157Z","tables":{"_sqlx_migrations":{"records":6,"sha256":"bbea75529b457e7e4336c26eda19f9808d6ac0791ad2a737ef075f77a86ad3f6"},"audit_events":{"records":5,"sha256":"ce42721d1c9bfcd999d7dd52ad8900c946fcb6627a4ac81144d8170e8c87b85d"},"document_evidence":{"records":6,"sha256":"65c3c6d24375618de6ccb99d4c20e7f5fa0f615dfe162845bfd850ffdbf9309d"},"documents":{"records":6,"sha256":"57b0227898947bf3e14199d112f4a1a8e7ff45acad0372580a136256fdac3a48"},"fetches":{"records":12,"sha256":"2508a1fb6a436277a16039ec43ac16b4b3e3df4f8e68f161da98a55527a4f867"},"graph_identity":{"records":1,"sha256":"0981af30becd5b1fecbeb58c102cea696ffb0eb75d5c33eb5cd1a7397e10a11f"},"graph_outbox":{"records":27,"sha256":"09ed05eb50b54556eb8b1ddbf1c670f8e75d8e8201b19effc48bdd12f4dee7d3"},"ingestion_runs":{"records":6,"sha256":"373009f9e519d2c90e18834a836e0959f25c2928ed50302ed01c44ba43be3fe1"},"knowledge_claim_mentions":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"knowledge_claims":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"knowledge_entities":{"records":2,"sha256":"f0cc88bd88796a719a72510c5889c3af9abebcfa38ea8fdf716a4bc2888e27c5"},"knowledge_events":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"knowledge_mentions":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"knowledge_reviews":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"knowledge_support":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"origin_budgets":{"records":1,"sha256":"28fd1061e7bc093d54ab7a9599d98836546200f8384378443064e7b6a71f1ef4"},"preservation_holds":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"projection_objects":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"projection_receipts":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"projection_targets":{"records":1,"sha256":"48fdf4696f95e56ad71882e6c785934601852dd9605bbcb3eadee38a86ef18f4"},"retention_rules":{"records":24,"sha256":"b652cf5cfa0f8c32aa39973dee9d8861dd316681bf321db6b460b010d14aa15e"},"semantic_correlation_reviews":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"semantic_correlations":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"semantic_entity_origins":{"records":2,"sha256":"5f04fcfe255c3285fb1c723b1f551c565d22a5f9b15f5c24c528ca416e900c59"},"semantic_identity_reviews":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"semantic_lineage_reviews":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"semantic_objects":{"records":6,"sha256":"8b8241b7663063513d95260d597dedb063b68dc80e93bb27c08c4ccdc245f91b"},"semantic_publications":{"records":4,"sha256":"7da2178bb138bd181d3f32956e22f6a419522f72e614d9e3f4849a4606d763a1"},"semantic_resolutions":{"records":2,"sha256":"a39b22f13f2f779aeff42939ad7cf0f5d7e2357f129e65c3e0abcb84f9db1ea1"},"semantic_reviews":{"records":1,"sha256":"5fe0cd9f1d6a787c688e52098225ba5b34e8c90c93f66e398b7523459dc194e4"},"semantic_runs":{"records":1,"sha256":"eb1105d2c287b4c2dac8aba314a29c6fece02d63f5fbace928ac1e9b23cec7a2"},"semantic_verifications":{"records":0,"sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},"source_controls":{"records":6,"sha256":"5a0a326e58d7a1f2d2d116565f449fddd761ae25312621bfa8dc342b7ad03206"},"source_revisions":{"records":6,"sha256":"c8d1f300e700e0fcda479471b6dc72b2d615e317757065302fcfc87ec701c338"},"source_state":{"records":6,"sha256":"b6760edf141d74569f4be4af49232dd890a84160d81b324f298bc4bdee333972"},"sources":{"records":6,"sha256":"1a7ebbfbf0d0f9ebfbd21bc0c98d5de31980c1c8ba225ae178b81dfab2249459"}},"target_database":"oie_restore_9cb93e0222b84127a631e8aebd558df1","verified_at":"2026-10-30T07:22:24.547375310Z"},"restore_database":"oie_restore_9cb93e0222b84127a631e8aebd558df1","semantic_publications":4,"source_database":"oie_semantic_backup_32309b5a31fd4494998d9d475c4a94c5"}
+test semantic_backup_restores_decisions_publications_and_owner_fence ... ok
+test semantic_projection_crash_outage_rebuild_and_api_authorization ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.00s
+
+     Running tests/temporal_graph.rs (target/debug/deps/temporal_graph-9dae84b1be18b901)
+
+running 4 tests
+preserved integration schema: oie_test_15095147b1e54ff19492478698bd1b9f
+preserved integration schema: oie_test_9937cfe78aea4cb6bc5f5a875a558c11
+preserved integration schema: oie_test_a08d749705fb4469b3e1297da64e1758
+preserved integration schema: oie_test_ee36fa69434044f1b3d0159cc7bbb7c8
+test outbox_receipts_handle_late_commits_and_transaction_rollback ... ok
+test evidence_anchored_claims_preserve_corrections_ambiguity_and_independent_times ... ok
+test graph_rebuild_replay_constraints_and_authorization_preserve_provenance ... ok
+test projector_crash_leases_concurrency_and_outage_recover_without_losing_ingestion ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.99s
+

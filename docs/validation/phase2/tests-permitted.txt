@@ -1,0 +1,89 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running unittests src/lib.rs (target/debug/deps/oie-72ca9cfa67412e9b)
+
+running 19 tests
+test access::tests::default_denies_privileged_access_and_roles_do_not_escalate ... ok
+test config::tests::rejects_credentials_and_invalid_pointers ... ok
+test coordination::tests::jitter_is_bounded_reproducible_and_exponential ... ok
+test knowledge::tests::names_never_resolve_identity_and_ambiguity_is_retained ... ok
+test backup::tests::archive_hash_detects_mutation_and_private_writes_do_not_overwrite ... ok
+test collector::tests::retry_after_supports_delta_and_dates_without_shortening_waits ... ok
+test graph::tests::relationships_need_evidence_and_consistent_times ... ok
+test neo4j::tests::graph_credentials_cannot_be_sent_to_remote_or_url_embedded_destinations ... ok
+test config::tests::example_is_valid_and_policy_is_required ... ok
+test pipeline::tests::access_denials_do_not_retry_even_if_their_body_times_out ... ok
+test normalize::tests::normalization_is_stable_and_framed ... ok
+test normalize::tests::configurable_root_array_preserves_missing_times_and_numeric_ids ... ok
+test policy::tests::rejects_special_use_ipv4_ipv6_and_mapped_addresses ... ok
+test policy::tests::dns_failures_have_a_distinct_safe_category ... ok
+test normalize::tests::malformed_and_partially_invalid_batches_fail_as_a_whole ... ok
+test policy::tests::every_resolution_is_checked_and_fixture_mode_cannot_allow_rebinding ... ok
+test normalize::tests::two_formats_share_content_identity_but_keep_attribution_fields ... ok
+test normalize::tests::reviewed_integrations_validate_and_epoch_milliseconds_are_explicit ... ok
+test collector::tests::rate_limit_is_shared_by_origin_and_honors_cooldown ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/debug/deps/oie-572077db83557731)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 7 tests
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_robots_retries_rate_policies_and_http_failures ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test cli_validation_is_database_free_and_parse_errors_do_not_echo_secrets ... ok
+test encoded_entity_bytes_are_preserved_without_silent_decoding ... ok
+test http_bounds_bytes_and_does_not_follow_redirects ... ok
+test timeout_covers_the_response_body_not_just_headers ... ok
+
+test result: ok. 4 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 11 tests
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ignored, requires TEST_DATABASE_URL; injects client outage and terminates its own DB transaction
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ignored, requires TEST_DATABASE_URL; preserves interrupted request intent
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ignored, requires TEST_DATABASE_URL; kills and restarts a controlled worker
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ignored, requires TEST_DATABASE_URL; preserves a seeded Phase 1 schema
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ignored, requires TEST_DATABASE_URL; preserves isolated schema
+test scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run ... ignored, requires TEST_DATABASE_URL; checks persistent retry and enable state
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ignored, requires TEST_DATABASE_URL; spawns controlled worker processes
+test unauthenticated_api_cannot_bind_publicly ... ok
+test connection_failure_and_truncation_are_observable_and_private_targets_blocked ... ok
+
+test result: ok. 2 passed; 0 failed; 9 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/resilience.rs (target/debug/deps/resilience-eedff49fcaa2bf8d)
+
+running 5 tests
+test access_controls_gate_material_metrics_and_raw_and_audit_sensitive_reads ... ignored, requires TEST_DATABASE_URL; leaves isolated schemas
+test consistent_backup_restores_isolated_database_with_concurrent_audit_writes ... ignored, requires TEST_DATABASE_URL, CREATEDB and matching pg_dump/pg_restore (or BACKUP_TEST_CONTAINER)
+test database_reader_role_can_read_metadata_but_cannot_read_raw_or_modify_evidence ... ignored, requires TEST_DATABASE_URL and role-creation privilege; new role is transaction-local
+test diagnostics_detect_corruption_without_repairing_or_hiding_it ... ignored, requires TEST_DATABASE_URL; corrupts only newly created synthetic test rows
+test retention_dry_run_holds_and_shared_content_preserve_all_historical_bytes ... ignored, requires TEST_DATABASE_URL; retention never deletes
+
+test result: ok. 0 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/temporal_graph.rs (target/debug/deps/temporal_graph-9dae84b1be18b901)
+
+running 4 tests
+test evidence_anchored_claims_preserve_corrections_ambiguity_and_independent_times ... ignored, requires dedicated TEST_DATABASE_URL; preserves isolated synthetic schema
+test graph_rebuild_replay_constraints_and_authorization_preserve_provenance ... ignored, requires PostgreSQL + Neo4j; preserves isolated schema and graph namespaces
+test outbox_receipts_handle_late_commits_and_transaction_rollback ... ignored, requires PostgreSQL + Neo4j; sequence allocation is not commit ordering
+test projector_crash_leases_concurrency_and_outage_recover_without_losing_ingestion ... ignored, requires PostgreSQL + Neo4j; exercises post-Neo4j/pre-PostgreSQL crash window
+
+test result: ok. 0 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests oie
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

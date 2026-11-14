@@ -1,0 +1,311 @@
+{
+  "annotation_secs": 18.511548696,
+  "claims": 5000,
+  "dataset": "deterministic synthetic CC0, never real-world intelligence",
+  "documents": 5000,
+  "entities": 4010,
+  "entity_creation_per_second_including_annotation_work": 216.62152993533633,
+  "evidence_lookups": {
+    "max_ms": 0.7644629999999999,
+    "min_ms": 0.256741,
+    "p50_ms": 0.38062399999999996,
+    "p95_ms": 0.519273,
+    "samples": 100
+  },
+  "fingerprint": {
+    "edge_sha256": "b21779233587b7c96b004c7ebb604fd38f6614e88ec373b14168f8eaa54ae6b5",
+    "edges": 64016,
+    "node_sha256": "475d5015a58b59bb4bc792de433c3e23524f2843418e4b0557ec7865a95b2e57",
+    "nodes": 29768
+  },
+  "ingestion_secs": 3.413459639,
+  "integrity": {
+    "checked_at": "2026-10-29T11:07:18.927050512Z",
+    "checks": {
+      "claim_without_attributed_evidence": 0,
+      "document_hash_mismatch": 0,
+      "duplicate_document_content": 0,
+      "inconsistent_run_state": 0,
+      "invalid_current_revision": 0,
+      "invalid_projection_lease": 0,
+      "invalid_resolution": 0,
+      "invalid_review_evidence": 0,
+      "invalid_run_revision": 0,
+      "migration_errors": 0,
+      "missing_claim_outbox": 0,
+      "missing_document_evidence": 0,
+      "missing_evidence_outbox": 0,
+      "missing_observation_outbox": 0,
+      "missing_observation_runs": 0,
+      "missing_required_times": 0,
+      "missing_revision_outbox": 0,
+      "missing_temporal_fields": 0,
+      "observation_time_mismatch": 0,
+      "orphan_projection_receipts": 0,
+      "orphaned_evidence": 0,
+      "outbox_payload_hash_mismatch": 0,
+      "raw_hash_mismatch": 0,
+      "revision_hash_mismatch": 0
+    },
+    "integrity_ok": true,
+    "notes": [
+      "Unknown publication/event dates are allowed; only required observation/ingestion timestamps are checked.",
+      "Incomplete/unobserved HTTP responses are preserved observations, not automatically corrupt records."
+    ],
+    "ok": true,
+    "repair_plan": [],
+    "schema_current": true
+  },
+  "namespace_a": "32ef7b60-7454-4f21-b721-87b84e3eba2f",
+  "namespace_b": "e46cea9e-fb5f-4576-a36d-f3035d6c0353",
+  "neo4j_logical_storage": {
+    "columns": [
+      "kind",
+      "records",
+      "json_payload_characters"
+    ],
+    "edges": [
+      [
+        "ASSERTED_BY",
+        5000,
+        2134250
+      ],
+      [
+        "ASSESSES",
+        250,
+        108750
+      ],
+      [
+        "COLLECTED_FROM",
+        4,
+        1412
+      ],
+      [
+        "CONTRADICTED_BY",
+        250,
+        108000
+      ],
+      [
+        "DERIVED_FROM",
+        5750,
+        2451500
+      ],
+      [
+        "HAS_REVISION",
+        2,
+        630
+      ],
+      [
+        "OBSERVED_IN",
+        5000,
+        1720000
+      ],
+      [
+        "PUBLISHED_BY",
+        5000,
+        1555000
+      ],
+      [
+        "REFERS_TO",
+        28000,
+        11706500
+      ],
+      [
+        "SUPERSEDES",
+        250,
+        96750
+      ],
+      [
+        "SUPPORTED_BY",
+        14510,
+        5631720
+      ]
+    ],
+    "nodes": [
+      [
+        "Claim",
+        5000,
+        4298122
+      ],
+      [
+        "Document",
+        5000,
+        1834494
+      ],
+      [
+        "Entity",
+        4010,
+        1773859
+      ],
+      [
+        "Event",
+        500,
+        238322
+      ],
+      [
+        "Evidence",
+        5000,
+        2138530
+      ],
+      [
+        "Mention",
+        10000,
+        6028079
+      ],
+      [
+        "Observation",
+        4,
+        1884
+      ],
+      [
+        "Source",
+        2,
+        208
+      ],
+      [
+        "SourceRevision",
+        2,
+        768
+      ],
+      [
+        "VerificationReview",
+        250,
+        124478
+      ]
+    ],
+    "semantics": "Logical serialized characters, not allocated Neo4j disk bytes; disk must be measured by the operator."
+  },
+  "nodes_per_second": 1298.9966480768692,
+  "pg_after_annotations": {
+    "allocated_schema_bytes": 50225152,
+    "relations": {
+      "_sqlx_migrations": 32768,
+      "audit_events": 163840,
+      "document_evidence": 1548288,
+      "documents": 2056192,
+      "fetches": 172032,
+      "graph_identity": 24576,
+      "graph_outbox": 27942912,
+      "ingestion_runs": 49152,
+      "knowledge_claim_mentions": 4431872,
+      "knowledge_claims": 3424256,
+      "knowledge_entities": 1605632,
+      "knowledge_events": 245760,
+      "knowledge_mentions": 5914624,
+      "knowledge_reviews": 172032,
+      "knowledge_support": 2138112,
+      "origin_budgets": 32768,
+      "preservation_holds": 16384,
+      "projection_objects": 16384,
+      "projection_receipts": 8192,
+      "projection_targets": 16384,
+      "retention_rules": 32768,
+      "source_controls": 32768,
+      "source_revisions": 49152,
+      "source_state": 65536,
+      "sources": 32768
+    }
+  },
+  "pg_before_annotations": {
+    "allocated_schema_bytes": 15736832,
+    "relations": {
+      "_sqlx_migrations": 32768,
+      "audit_events": 24576,
+      "document_evidence": 1548288,
+      "documents": 2056192,
+      "fetches": 172032,
+      "graph_identity": 24576,
+      "graph_outbox": 11378688,
+      "ingestion_runs": 49152,
+      "knowledge_claim_mentions": 16384,
+      "knowledge_claims": 32768,
+      "knowledge_entities": 24576,
+      "knowledge_events": 16384,
+      "knowledge_mentions": 24576,
+      "knowledge_reviews": 16384,
+      "knowledge_support": 16384,
+      "origin_budgets": 32768,
+      "preservation_holds": 16384,
+      "projection_objects": 16384,
+      "projection_receipts": 8192,
+      "projection_targets": 16384,
+      "retention_rules": 32768,
+      "source_controls": 32768,
+      "source_revisions": 49152,
+      "source_state": 65536,
+      "sources": 32768
+    }
+  },
+  "pg_final": {
+    "allocated_schema_bytes": 117383168,
+    "relations": {
+      "_sqlx_migrations": 32768,
+      "audit_events": 163840,
+      "document_evidence": 1556480,
+      "documents": 2064384,
+      "fetches": 172032,
+      "graph_identity": 24576,
+      "graph_outbox": 27959296,
+      "ingestion_runs": 49152,
+      "knowledge_claim_mentions": 4440064,
+      "knowledge_claims": 3432448,
+      "knowledge_entities": 1613824,
+      "knowledge_events": 245760,
+      "knowledge_mentions": 5922816,
+      "knowledge_reviews": 172032,
+      "knowledge_support": 2146304,
+      "origin_budgets": 32768,
+      "preservation_holds": 16384,
+      "projection_objects": 64978944,
+      "projection_receipts": 2113536,
+      "projection_targets": 32768,
+      "retention_rules": 32768,
+      "source_controls": 32768,
+      "source_revisions": 49152,
+      "source_state": 65536,
+      "sources": 32768
+    }
+  },
+  "pg_outbox_json_text_bytes": 31760490,
+  "projection_health": {
+    "available_at": "2026-10-29T11:06:41.882363+00:00",
+    "checkpoint_id": 10256,
+    "completed_events": 10256,
+    "created_at": "2026-10-29T11:06:18.994712+00:00",
+    "expected_edges": 64016,
+    "expected_nodes": 29768,
+    "label": "benchmark-5000-a",
+    "last_error_code": null,
+    "last_success_at": "2026-10-29T11:06:41.882363+00:00",
+    "lease_until": null,
+    "namespace": "32ef7b60-7454-4f21-b721-87b84e3eba2f",
+    "oldest_pending_seconds": null,
+    "owner_matches": true,
+    "pending_events": 0,
+    "retry_attempt": 0,
+    "schema_version": 1
+  },
+  "projection_secs": 22.916148432,
+  "rebuild_equal": true,
+  "rebuild_secs": 24.458481959,
+  "relationships_per_second": 2793.4886261518695,
+  "replay_pending_secs": 0.057388902,
+  "schema": "oie_test_5ee130b18ea84ad8ad6ecf78797667b3",
+  "size": 5000,
+  "temporal_queries": {
+    "max_ms": 8.145892,
+    "min_ms": 5.1251489999999995,
+    "p50_ms": 5.402348000000001,
+    "p95_ms": 6.435355,
+    "samples": 100
+  },
+  "three_hop_traversals": {
+    "max_ms": 15.093818,
+    "min_ms": 7.39259,
+    "p50_ms": 8.538619,
+    "p95_ms": 9.861899000000001,
+    "samples": 100
+  },
+  "truncated_traversal_samples": 100,
+  "verification_secs": 2.667516114
+}

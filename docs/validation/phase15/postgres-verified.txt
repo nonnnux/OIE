@@ -1,0 +1,42 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/pipeline.rs (target/debug/deps/pipeline-b4fed6ac9a1f5912)
+
+running 3 tests
+preserved integration schema: oie_test_8c2e53b2ef8b4ee98d99f28ff028c7ee
+preserved integration schema: oie_test_0831d021f90845d59ec16aec0d249bee
+preserved integration schema: oie_test_20e0d5906a1548c3ac8629a74cbe7f2a
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ok
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ok
+test postgres_robots_retries_rate_policies_and_http_failures ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.54s
+
+     Running tests/reliability.rs (target/debug/deps/reliability-e56fef8f71ca6362)
+
+running 9 tests
+preserved integration schema: oie_test_a838f9bedcd541baaab6fcf1ffd31c60
+preserved integration schema: oie_test_2d9e5dcf4dd3409fb2f499e8a6c0a536
+preserved integration schema: oie_test_e04194a0305042ab84f9729f678a2bec
+preserved integration schema: oie_test_22ad5951397f4586b820b70797608a74
+preserved integration schema: oie_test_89d98c179aef41f9ab7add75401da71a
+preserved integration schema: oie_test_fa328a42a0474ae99b2fe75deb52e7f7
+preserved integration schema: oie_test_53d39c50668d455092884551accb840d
+preserved integration schema: oie_test_db1e942321a9441e93b0a4552989c55e
+preserved worker log: /tmp/oie-worker-9ca24777-4df2-4f3c-9dc3-6381c5ebbb6b.stderr
+preserved worker log: /tmp/oie-worker-8e91d84a-12b4-4f58-9c29-28fa57840b51.stderr
+preserved worker log: /tmp/oie-worker-69278ad8-0b5b-420d-b6f9-bf8f4d18c45a.stderr
+preserved migrated Phase 1 schema: oie_legacy_23c5bcec21024ab4ab4ef565b69fa9e2
+test migration_preserves_phase1_bytes_snapshots_ids_and_deduplication ... ok
+test scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run ... ok
+test graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish ... ok
+preserved worker log: /tmp/oie-worker-88d666a1-6a68-4358-b965-d63c04d95cf5.stderr
+test cooldown_and_unknown_responses_survive_new_clients_and_database_failures ... ok
+test two_worker_processes_do_not_duplicate_one_scheduled_source ... ok
+test metrics_match_records_and_failure_categories_without_internet_completeness ... ok
+test database_outage_and_interrupted_transaction_recover_without_publishing_partial_data ... ok
+actual crash recovery seconds: 6.084
+test killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents ... ok
+test origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 6.83s
+
