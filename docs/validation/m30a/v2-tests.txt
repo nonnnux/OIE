@@ -1,0 +1,44 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.63s
+     Running tests/evaluation_v2.rs (target/debug/build/oie/a255a08c2f1b61de/out/evaluation_v2-a255a08c2f1b61de)
+
+running 36 tests
+test annotation_slots_require_explicit_values_and_reject_conflicting_payloads ... ok
+test assistant_labels_cannot_pass_research_gate ... ok
+test invalid_prediction_anchor_is_counted_and_cannot_match ... ok
+test malformed_prediction_references_and_foreign_evidence_are_errors ... ok
+test empty_output_precision_is_null ... ok
+test not_entity_is_an_explicit_negative ... ok
+test known_and_nil_are_distinct ... ok
+test polarity_mismatch_is_not_exact ... ok
+test partial_annotation_separates_unannotated_predictions ... ok
+test nil_and_undetermined_are_distinct ... ok
+test rejects_foreign_evidence_and_document ... ok
+test rejects_mismatched_quote ... ok
+test rejects_mid_utf8_byte_offset ... ok
+test rejects_bad_internal_references_and_incomplete_complete_claims ... ok
+test rejects_legacy_and_unknown_identity_fields ... ok
+test rejects_out_of_bounds_span ... ok
+test claimed_human_is_still_unverified ... ok
+test rejects_semantically_conflicting_identity_and_duplicate_gold ... ok
+test duplicate_equivalent_gold_claims_require_adjudication ... ok
+test duplicate_predictions_add_fp ... ok
+test input_order_and_local_ids_do_not_change_scores ... ok
+test snapshot_is_part_of_identity_and_nil_comparison ... ok
+test exact_claim_matches_and_duplicates_count_once ... ok
+test exact_one_to_one_matching_is_order_independent_with_ties ... ok
+test attribution_mismatch_is_not_exact ... ok
+test invalid_ranges_and_nested_prediction_quotes_cannot_be_true_positives ... ok
+test missing_nullable_claim_fields_are_not_complete_annotations ... ok
+test nested_scope_and_literal_contracts_reject_unknown_fields ... ok
+test unannotated_document_has_undefined_quality_and_reports_excluded_output ... ok
+test undetermined_claims_and_identity_predictions_have_separate_counts ... ok
+test temporal_and_unit_mismatches_are_not_exact ... ok
+test typed_mention_and_claim_object_mismatches_are_visible ... ok
+test modality_and_conditions_are_part_of_exact_match ... ok
+test wrong_known_link_is_fp_and_fn ... ok
+test repeated_scoring_is_identical ... ok
+test valid_v2_json_roundtrips_without_changing_scores ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

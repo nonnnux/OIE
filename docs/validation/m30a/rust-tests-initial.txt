@@ -1,0 +1,148 @@
+    Blocking waiting for file lock on build directory
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 13.61s
+     Running unittests src/lib.rs (target/debug/build/oie/4238380ac30bdba9/out/oie-4238380ac30bdba9)
+
+running 19 tests
+test coordination::tests::jitter_is_bounded_reproducible_and_exponential ... ok
+test graph::tests::relationships_need_evidence_and_consistent_times ... ok
+test access::tests::default_denies_privileged_access_and_roles_do_not_escalate ... ok
+test collector::tests::retry_after_supports_delta_and_dates_without_shortening_waits ... ok
+test config::tests::rejects_credentials_and_invalid_pointers ... ok
+test knowledge::tests::names_never_resolve_identity_and_ambiguity_is_retained ... ok
+test backup::tests::archive_hash_detects_mutation_and_private_writes_do_not_overwrite ... ok
+test config::tests::example_is_valid_and_policy_is_required ... ok
+test neo4j::tests::graph_credentials_cannot_be_sent_to_remote_or_url_embedded_destinations ... ok
+test normalize::tests::normalization_is_stable_and_framed ... ok
+test pipeline::tests::access_denials_do_not_retry_even_if_their_body_times_out ... ok
+test policy::tests::dns_failures_have_a_distinct_safe_category ... ok
+test policy::tests::rejects_special_use_ipv4_ipv6_and_mapped_addresses ... ok
+test normalize::tests::configurable_root_array_preserves_missing_times_and_numeric_ids ... ok
+test policy::tests::every_resolution_is_checked_and_fixture_mode_cannot_allow_rebinding ... ok
+test normalize::tests::two_formats_share_content_identity_but_keep_attribution_fields ... ok
+test normalize::tests::malformed_and_partially_invalid_batches_fail_as_a_whole ... ok
+test normalize::tests::reviewed_integrations_validate_and_epoch_milliseconds_are_explicit ... ok
+test collector::tests::rate_limit_is_shared_by_origin_and_honors_cooldown ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (target/debug/build/oie/cf3a9e7b06994dbd/out/oie-cf3a9e7b06994dbd)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/discovery.rs (target/debug/build/oie/c8d4243c5e264cec/out/discovery-c8d4243c5e264cec)
+
+running 4 tests
+test deferred_retry_survives_restart_without_ignoring_retry_after ... ignored, dedicated TEST_DATABASE_URL; restart-safe Retry-After and ambiguous-header fail-closed behavior
+test discovery_frontier_qualification_dedup_policy_and_track_independence ... ignored, dedicated TEST_DATABASE_URL; preserves isolated discovery schema
+test discovery_restart_concurrency_and_origin_budget_fencing ... ignored, dedicated TEST_DATABASE_URL; exercises leases and shared ingestion origin reservations
+test discovery_retries_respect_server_delay_and_persistent_bounds ... ignored, dedicated TEST_DATABASE_URL; actual Retry-After and restrictive robots
+
+test result: ok. 0 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/discovery_unit.rs (target/debug/build/oie/9b654dd1ca661869/out/discovery_unit-9b654dd1ca661869)
+
+running 2 tests
+test canonicalization_and_policy_links_do_not_disclose_or_probe_private_targets ... ok
+test rss_atom_sitemap_catalog_openapi_and_misleading_metadata ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/evaluation.rs (target/debug/build/oie/f0615197eb91303a/out/evaluation-f0615197eb91303a)
+
+running 1 test
+test frozen_sampling_prediction_annotations_adjudication_and_leakage_guards ... ignored, dedicated TEST_DATABASE_URL; synthetic annotation workflow, not actual human validation
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/evaluation_v2.rs (target/debug/build/oie/a255a08c2f1b61de/out/evaluation_v2-a255a08c2f1b61de)
+
+running 36 tests
+test annotation_slots_require_explicit_values_and_reject_conflicting_payloads ... ok
+test assistant_labels_cannot_pass_research_gate ... ok
+test claimed_human_is_still_unverified ... ok
+test duplicate_equivalent_gold_claims_require_adjudication ... ok
+test attribution_mismatch_is_not_exact ... ok
+test duplicate_predictions_add_fp ... ok
+test invalid_prediction_anchor_is_counted_and_cannot_match ... ok
+test known_and_nil_are_distinct ... ok
+test empty_output_precision_is_null ... ok
+test nil_and_undetermined_are_distinct ... ok
+test partial_annotation_separates_unannotated_predictions ... ok
+test rejects_bad_internal_references_and_incomplete_complete_claims ... ok
+test malformed_prediction_references_and_foreign_evidence_are_errors ... ok
+test rejects_mismatched_quote ... ok
+test invalid_ranges_and_nested_prediction_quotes_cannot_be_true_positives ... ok
+test rejects_foreign_evidence_and_document ... ok
+test not_entity_is_an_explicit_negative ... ok
+test missing_nullable_claim_fields_are_not_complete_annotations ... ok
+test rejects_legacy_and_unknown_identity_fields ... ok
+test rejects_mid_utf8_byte_offset ... ok
+test exact_claim_matches_and_duplicates_count_once ... ok
+test rejects_out_of_bounds_span ... ok
+test polarity_mismatch_is_not_exact ... ok
+test nested_scope_and_literal_contracts_reject_unknown_fields ... ok
+test modality_and_conditions_are_part_of_exact_match ... ok
+test exact_one_to_one_matching_is_order_independent_with_ties ... ok
+test rejects_semantically_conflicting_identity_and_duplicate_gold ... ok
+test unannotated_document_has_undefined_quality_and_reports_excluded_output ... ok
+test input_order_and_local_ids_do_not_change_scores ... ok
+test undetermined_claims_and_identity_predictions_have_separate_counts ... ok
+test typed_mention_and_claim_object_mismatches_are_visible ... ok
+test snapshot_is_part_of_identity_and_nil_comparison ... ok
+test wrong_known_link_is_fp_and_fn ... ok
+test repeated_scoring_is_identical ... ok
+test temporal_and_unit_mismatches_are_not_exact ... ok
+test valid_v2_json_roundtrips_without_changing_scores ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/general_unit.rs (target/debug/build/oie/c5d7dc4e017ccd0f/out/general_unit-c5d7dc4e017ccd0f)
+
+running 3 tests
+test expanded_attribution_cannot_become_an_unattributed_assertion ... ok
+test novel_multilingual_names_are_grounded_without_invented_identifiers ... ok
+test passive_negation_modality_and_historical_context_remain_separate ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/pipeline.rs (target/debug/build/oie/8f667eed60b8395a/out/pipeline-8f667eed60b8395a)
+
+running 7 tests
+test postgres_failures_preserve_records_and_transactions_are_atomic ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_pipeline_deduplication_provenance_revisions_and_search ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test postgres_robots_retries_rate_policies_and_http_failures ... ignored, requires TEST_DATABASE_URL; creates and preserves an isolated schema
+test encoded_entity_bytes_are_preserved_without_silent_decoding ... FAILED
+test timeout_covers_the_response_body_not_just_headers ... FAILED
+test http_bounds_bytes_and_does_not_follow_redirects ... FAILED
+test cli_validation_is_database_free_and_parse_errors_do_not_echo_secrets ... ok
+
+failures:
+
+---- encoded_entity_bytes_are_preserved_without_silent_decoding stdout ----
+
+thread 'encoded_entity_bytes_are_preserved_without_silent_decoding' (3386) panicked at crates/oie/tests/common/mod.rs:144:75:
+called `Result::unwrap()` on an `Err` value: Os { code: 1, kind: PermissionDenied, message: "Operation not permitted" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- timeout_covers_the_response_body_not_just_headers stdout ----
+
+thread 'timeout_covers_the_response_body_not_just_headers' (3388) panicked at crates/oie/tests/pipeline.rs:165:71:
+called `Result::unwrap()` on an `Err` value: Os { code: 1, kind: PermissionDenied, message: "Operation not permitted" }
+
+---- http_bounds_bytes_and_does_not_follow_redirects stdout ----
+
+thread 'http_bounds_bytes_and_does_not_follow_redirects' (3387) panicked at crates/oie/tests/common/mod.rs:144:75:
+called `Result::unwrap()` on an `Err` value: Os { code: 1, kind: PermissionDenied, message: "Operation not permitted" }
+
+
+failures:
+    encoded_entity_bytes_are_preserved_without_silent_decoding
+    http_bounds_bytes_and_does_not_follow_redirects
+    timeout_covers_the_response_body_not_just_headers
+
+test result: FAILED. 1 passed; 3 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `--test pipeline`

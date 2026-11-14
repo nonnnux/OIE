@@ -1,0 +1,32 @@
+{
+  "baseline_head": "23145c6c18e89360d055632a0327cb1036cf2e62",
+  "branch": "phase3/m30a-evaluation",
+  "scope": "M3.0-A implementation and local engineering evidence; excludes this manifest",
+  "sha256": {
+    "README.md": "519570176c1fcdb087558d44d7b38f9da19c3af437a3240e946f7736ce4190e0",
+    "crates/oie/src/evaluation/protocol_v2.rs": "a00443cfeeb4d4e377f9514b0a593460b917fe8e2762980c30e01a9b2c7d1525",
+    "crates/oie/src/evaluation/scoring.rs": "cd3c8ce1807b62385851fc071678e2f612e75bf72f7ca4f7ade0c57eb4f7adb9",
+    "crates/oie/src/evaluation.rs": "64828be7c490788f14439556df539c4b082a145bb55649f463fc1865a57484fb",
+    "crates/oie/tests/evaluation_v2.rs": "a5ea945bbd657bba74ff5b9ee862a8f350fea11c8099fb4a8a2a89e264474a47",
+    "crates/oie/tests/fixtures/evaluation_v2/accounting.json": "80dc6b36378411b8b64ff63eb570b4874ce26ebe415f3037a23eefbb53f7c50b",
+    "docs/EVALUATION_V2.md": "8996a8681c2924769379d6cdb910838157f83df4699f4d9607ed7c7df89e2b19",
+    "docs/validation/m30a/REPORT.md": "e4258adb0e176839cee5cfa01e41ca941161eca1ef29c5436a162291a4884038",
+    "docs/validation/m30a/build.txt": "22e0df986057b9ba5be07526ac5fb348862a3dedef42108383cc3e088acbb889",
+    "docs/validation/m30a/clippy-initial.txt": "7800faad1612ced2cbf91c0a1ab2b466b68501d6914bd067793f5f6139390ba7",
+    "docs/validation/m30a/clippy.txt": "b067cb763ebfc46af2ec5e47edfc311dbe1f39ff62c991f5f2a32a9fe4f5ea34",
+    "docs/validation/m30a/environment.json": "6ebfa0cb2192109d40fcfe3a0b135ae54c0d222aa1ab799ec34652d7f79bcf2d",
+    "docs/validation/m30a/fmt.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/validation/m30a/preflight.json": "034fb4914c5589121119f26a4dc6620ffdd692bca197c2178e26c73191c2da90",
+    "docs/validation/m30a/preservation.json": "0470e7eb5def15a9a2577bc09ea65778533ff630eacbab9d9e11efc5069565d4",
+    "docs/validation/m30a/python-tests.txt": "921b60a7fd52e978fbb551cacd29df2d6708879400278e1fcc70fceeb0c6f8e0",
+    "docs/validation/m30a/rust-tests-initial.txt": "78793c82e8d1ae60e04fec23851a5292d8c6875552d58d4285e333473b5dc229",
+    "docs/validation/m30a/rust-tests.txt": "6fcc73a65d368313f53de9cf691296de14aeb8c141da59b359cff51306a0bb36",
+    "docs/validation/m30a/tdd-green.txt": "66b30f55e2fde755c3cd3c539c30eec05ca11b4ed94b4a09728b31304b25ac82",
+    "docs/validation/m30a/tdd-implementation.txt": "72e8a3693a8e6559141db33412280ef75a91901a5fde82836da83c6983344e88",
+    "docs/validation/m30a/tdd-red.txt": "cee16fb8ae639f4f90b79db34d0d9d161c15a7b7a378f2edf6d79737154a4d67",
+    "docs/validation/m30a/tdd-strict-json-green.txt": "592f73edb2b7ebb416e78a228bbcf4bafcb4e9ee4482ea8344dd65618e38a3d6",
+    "docs/validation/m30a/tdd-strict-json-red.txt": "524361165485aedad0314bcd190db48f33e2e91cdd88e967f4e93dfd481c6f83",
+    "docs/validation/m30a/v2-tests.txt": "28b3f5eb25ab0be9222cc1bc639f5f3367e5c00888c21e4f2ead3353e91c3777",
+    "docs/validation/m30a/verification.json": "6ce74708e1e7eb986a136ba00c286845aca5bf22f13b728ca8ac4f27a581d227"
+  }
+}

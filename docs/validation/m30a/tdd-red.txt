@@ -1,0 +1,11 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error[E0432]: unresolved imports `oie::evaluation::protocol_v2`, `oie::evaluation::scoring`
+ --> crates/oie/tests/evaluation_v2.rs:3:18
+  |
+3 |     evaluation::{protocol_v2::*, scoring::*},
+  |                  ^^^^^^^^^^^     ^^^^^^^ could not find `scoring` in `evaluation`
+  |                  |
+  |                  could not find `protocol_v2` in `evaluation`
+
+For more information about this error, try `rustc --explain E0432`.
+error: could not compile `oie` (test "evaluation_v2") due to 1 previous error

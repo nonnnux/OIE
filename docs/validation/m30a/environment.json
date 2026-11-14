@@ -1,0 +1,21 @@
+{
+  "client_date": "2026-11-15",
+  "timezone": "Asia/Seoul",
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "python": "Python 3.14.4",
+  "executables": {
+    "postgres": null,
+    "psql": null,
+    "pg_isready": null,
+    "pg_ctl": null,
+    "initdb": null,
+    "docker": null,
+    "podman": null,
+    "graphify": null
+  },
+  "test_database_url_set": false,
+  "database_url_set": false,
+  "graphify_python_module_available": false,
+  "localhost_5432": "PermissionError"
+}
