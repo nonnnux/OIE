@@ -1,4 +1,7 @@
 //! Blinded, document-grouped evaluation workflow; reviewer claims are not verified human identity.
+pub mod protocol_v2;
+pub mod scoring;
+
 use crate::{
     knowledge::stable_id,
     normalize::sha256,

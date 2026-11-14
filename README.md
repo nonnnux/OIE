@@ -9,6 +9,11 @@ evaluation is not independent human verification. See [actual Phase 2.5 results]
 [semantic model/API](docs/SEMANTIC_MODEL.md), [resolution](docs/ENTITY_RESOLUTION.md),
 [claim grammar](docs/CLAIM_EXTRACTION.md) and [evaluation protocol](docs/EVALUATION.md).
 
+M3.0-A adds an explicit [typed evaluation v2 contract and pure deterministic scorer](docs/EVALUATION_V2.md).
+It preserves legacy evaluation interfaces and uses local synthetic regression fixtures;
+independent research validation remains **INCONCLUSIVE**. See the
+[implementation and verification report](docs/validation/m30a/REPORT.md).
+
 ```sh
 cargo run --locked -- migrate
 # Use an actual stored evidence UUID and a catalog reviewed for that source.

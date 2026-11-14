@@ -1,0 +1,185 @@
+{
+  "client_date": "2026-11-15",
+  "engineering_status": "PASS_AVAILABLE_CHECKS",
+  "research_status": "INCONCLUSIVE",
+  "human_evidence_status": "ABSENT",
+  "automatic_identity_promotion_enabled": false,
+  "automatic_fact_verification_enabled": false,
+  "checks": [
+    {
+      "command": "cargo fmt --all -- --check",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "fmt.txt"
+    },
+    {
+      "command": "cargo clippy --workspace --all-targets --locked -- -D warnings",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "clippy.txt"
+    },
+    {
+      "command": "cargo test --workspace --locked",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "rust-tests.txt",
+      "new_passed": 36,
+      "existing_passed": 37,
+      "ignored": 31,
+      "suites": [
+        {
+          "suite": "Running unittests src/lib.rs (target/debug/build/oie/4238380ac30bdba9/out/oie-4238380ac30bdba9)",
+          "status": "ok",
+          "passed": 19,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running unittests src/main.rs (target/debug/build/oie/cf3a9e7b06994dbd/out/oie-cf3a9e7b06994dbd)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running tests/discovery.rs (target/debug/build/oie/c8d4243c5e264cec/out/discovery-c8d4243c5e264cec)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 4
+        },
+        {
+          "suite": "Running tests/discovery_unit.rs (target/debug/build/oie/9b654dd1ca661869/out/discovery_unit-9b654dd1ca661869)",
+          "status": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running tests/evaluation.rs (target/debug/build/oie/f0615197eb91303a/out/evaluation-f0615197eb91303a)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 1
+        },
+        {
+          "suite": "Running tests/evaluation_v2.rs (target/debug/build/oie/a255a08c2f1b61de/out/evaluation_v2-a255a08c2f1b61de)",
+          "status": "ok",
+          "passed": 36,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running tests/general_unit.rs (target/debug/build/oie/c5d7dc4e017ccd0f/out/general_unit-c5d7dc4e017ccd0f)",
+          "status": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running tests/pipeline.rs (target/debug/build/oie/8f667eed60b8395a/out/pipeline-8f667eed60b8395a)",
+          "status": "ok",
+          "passed": 4,
+          "failed": 0,
+          "ignored": 3
+        },
+        {
+          "suite": "Running tests/reliability.rs (target/debug/build/oie/2fdc62c516f4fd03/out/reliability-2fdc62c516f4fd03)",
+          "status": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 9
+        },
+        {
+          "suite": "Running tests/resilience.rs (target/debug/build/oie/ad385b4dccce9cf4/out/resilience-ad385b4dccce9cf4)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 5
+        },
+        {
+          "suite": "Running tests/semantic_unit.rs (target/debug/build/oie/57068fe209d92f52/out/semantic_unit-57068fe209d92f52)",
+          "status": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "suite": "Running tests/semantics.rs (target/debug/build/oie/457250126c50c11d/out/semantics-457250126c50c11d)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 5
+        },
+        {
+          "suite": "Running tests/temporal_graph.rs (target/debug/build/oie/e3a0c296e20af707/out/temporal_graph-e3a0c296e20af707)",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 4
+        },
+        {
+          "suite": "Doc-tests oie",
+          "status": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "command": "cargo test --locked --test evaluation_v2",
+      "result": "PASS",
+      "exit_code": 0,
+      "passed": 36,
+      "log": "v2-tests.txt"
+    },
+    {
+      "command": "cargo build --workspace --locked",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "build.txt"
+    },
+    {
+      "command": "python3 -m unittest discover -s scripts -p 'test_semantic_evaluation.py'",
+      "result": "PASS",
+      "exit_code": 0,
+      "passed": 3,
+      "log": "python-tests.txt"
+    },
+    {
+      "command": "TEST_DATABASE_URL=<dedicated-db> cargo test --workspace --locked --test pipeline --test reliability -- --ignored --nocapture",
+      "result": "SKIP",
+      "reason": "No configured dedicated TEST_DATABASE_URL and no PostgreSQL/container tooling; no database provisioned or credentials changed."
+    },
+    {
+      "command": "graphify update .",
+      "result": "SKIP",
+      "reason": "graphify executable and Python module unavailable; no installation performed."
+    }
+  ],
+  "preserved_failed_runs": [
+    {
+      "log": "tdd-red.txt",
+      "exit_code": 101,
+      "reason": "New tests preceded absent v2 modules; missing imports."
+    },
+    {
+      "log": "tdd-implementation.txt",
+      "exit_code": 101,
+      "reason": "Initial Rust import syntax error; corrected."
+    },
+    {
+      "log": "tdd-strict-json-red.txt",
+      "exit_code": 101,
+      "passed": 26,
+      "failed": 2,
+      "reason": "Missing nullable attribution and unknown nested scope fields were accepted."
+    },
+    {
+      "log": "rust-tests-initial.txt",
+      "exit_code": 101,
+      "reason": "Sandbox denied existing local fixture sockets; identical suite passed with allowed loopback execution."
+    }
+  ]
+}

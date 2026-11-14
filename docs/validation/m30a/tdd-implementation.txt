@@ -1,0 +1,112 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error[E0433]: `self` in paths can only be used in start position or last position
+ --> crates/oie/src/evaluation/scoring.rs:3:26
+  |
+3 | use super::protocol_v2::{self::Identity::*, *};
+  |                          ^^^^ can only be used in path start position or last position
+
+error[E0422]: cannot find struct, variant or union type `Known` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:109:9
+    |
+109 | ...   Known {identifier,kb_snapshot} => Ok(Some(key(&(span_key(&m.anchor.span),&identifier.namespace,&identifier.value,kb_snapshot)...
+    |       ^^^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Known;
+    |
+
+error[E0422]: cannot find struct, variant or union type `Nil` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:115:9
+    |
+115 |         Nil {kb_snapshot} => Ok(Some(key(&(span_key(&m.anchor.span),kb_snapshot))?)), _ => Ok(None),
+    |         ^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Nil;
+    |
+
+error[E0422]: cannot find struct, variant or union type `Known` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:119:59
+    |
+119 | fn attempt(m: &MentionLabel) -> bool {matches!(m.identity,Known{..}|Nil{..})}
+    |                                                           ^^^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Known;
+    |
+
+error[E0422]: cannot find struct, variant or union type `Nil` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:119:69
+    |
+119 | fn attempt(m: &MentionLabel) -> bool {matches!(m.identity,Known{..}|Nil{..})}
+    |                                                                     ^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Nil;
+    |
+
+error[E0422]: cannot find struct, variant or union type `Known` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:148:13
+    |
+148 |             Known{..}|Nil{..} => {
+    |             ^^^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Known;
+    |
+
+error[E0422]: cannot find struct, variant or union type `Nil` in this scope
+   --> crates/oie/src/evaluation/scoring.rs:148:23
+    |
+148 |             Known{..}|Nil{..} => {
+    |                       ^^^ not found in this scope
+    |
+help: consider importing this variant
+    |
+  3 + use crate::evaluation::scoring::Identity::Nil;
+    |
+
+error[E0170]: pattern binding `NotEntity` is named the same as one of the variants of the type `evaluation::protocol_v2::Identity`
+   --> crates/oie/src/evaluation/scoring.rs:118:59
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(m.identity,NotEntity)}
+    |                                                           ^^^^^^^^^ help: to match on the variant, qualify the path: `evaluation::protocol_v2::Identity::NotEntity`
+    |
+    = note: `#[deny(bindings_with_variant_name)]` on by default
+
+error[E0507]: cannot move out of `m.identity` which is behind a shared reference
+   --> crates/oie/src/evaluation/scoring.rs:118:48
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(m.identity,NotEntity)}
+    |                                                ^^^^^^^^^^ --------- data moved here because `NotEntity` has type `protocol_v2::Identity`, which does not implement the `Copy` trait
+    |
+help: consider borrowing here
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(&m.identity,NotEntity)}
+    |                                                +
+
+warning: unused variable: `NotEntity`
+   --> crates/oie/src/evaluation/scoring.rs:118:59
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(m.identity,NotEntity)}
+    |                                                           ^^^^^^^^^
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+help: you might have meant to pattern match on the similarly named variant `NotEntity`
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(m.identity,evaluation::protocol_v2::Identity::NotEntity)}
+    |                                                           +++++++++++++++++++++++++++++++++++
+help: if this is intentional, prefix it with an underscore
+    |
+118 | fn entity(m: &MentionLabel) -> bool {!matches!(m.identity,_NotEntity)}
+    |                                                           +
+
+Some errors have detailed explanations: E0170, E0422, E0433, E0507.
+For more information about an error, try `rustc --explain E0170`.
+warning: `oie` (lib) generated 1 warning
+error: could not compile `oie` (lib) due to 9 previous errors; 1 warning emitted

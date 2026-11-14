@@ -1,0 +1,2 @@
+    Checking oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 5.19s

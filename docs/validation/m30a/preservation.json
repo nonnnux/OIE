@@ -1,0 +1,35 @@
+{
+  "baseline_head": "23145c6c18e89360d055632a0327cb1036cf2e62",
+  "branch": "phase3/m30a-evaluation",
+  "tracked_before": 424,
+  "unchanged_existing_files": 422,
+  "changed_existing_files": [
+    "README.md",
+    "crates/oie/src/evaluation.rs"
+  ],
+  "missing_existing_files": [],
+  "unexpected_existing_changes": [],
+  "legacy_evaluation_implementation_byte_identical_after_removing_module_exports": true,
+  "cargo_lock_unchanged": true,
+  "all_eight_migrations_unchanged": true,
+  "historical_validation_artifacts_unchanged": true,
+  "frozen_files_current_match": {
+    "crates/oie/src/semantic_general.rs": true,
+    "crates/oie/src/semantic/extract.rs": true,
+    "crates/oie/src/semantic/mod.rs": true,
+    "crates/oie/src/semantic/read.rs": true,
+    "crates/oie/src/semantic/resolve.rs": true,
+    "crates/oie/src/semantic/store.rs": true,
+    "crates/oie/src/discovery/mod.rs": true,
+    "crates/oie/src/discovery/parse.rs": true,
+    "crates/oie/src/discovery/store.rs": true,
+    "crates/oie/src/discovery/worker.rs": true,
+    "config/semantics.example.json": true,
+    "config/semantics.research.json": true,
+    "crates/oie/examples/research_probe.rs": true,
+    "crates/oie/src/evaluation.rs": false,
+    "docs/validation/phase275/PROTOCOL.md": true
+  },
+  "database_or_graph_mutations_performed": false,
+  "preservation_limit": "File hashes and static/runtime regression checks; no authoritative DB or graph state was available for fingerprint comparison."
+}
