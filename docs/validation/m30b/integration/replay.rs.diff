@@ -1,0 +1,141 @@
+--- docs/validation/m30b/integration/baseline/replay.rs	2026-11-15 10:04:48.360462128 +0900
++++ crates/oie/src/evaluation/replay.rs	2026-11-15 10:10:23.594942322 +0900
+@@ -195,6 +195,40 @@
+         .find(|i| i.document.document_id == id)
+         .ok_or_else(|| anyhow::anyhow!("document is not selected in sealed dataset"))
+ }
++
++/// Per-execution validation of borrowed, immutable inputs. This does not cache
++/// database authority, leases, permissions or commit state. A new execution must
++/// construct a new context; persistence still uses the existing validation path.
++pub struct PreparedReplay<'a> {
++    manifest: &'a DatasetManifestV2,
++    definition: &'a ReplayDefinition,
++    selected: BTreeMap<Uuid, &'a DatasetItem>,
++}
++impl<'a> PreparedReplay<'a> {
++    pub fn new(manifest: &'a DatasetManifestV2, definition: &'a ReplayDefinition) -> Result<Self> {
++        definition.validate(manifest)?;
++        Ok(Self {
++            manifest,
++            definition,
++            selected: manifest
++                .selected()
++                .map(|i| (i.document.document_id, i))
++                .collect(),
++        })
++    }
++    fn item(&self, id: Uuid) -> Result<&'a DatasetItem> {
++        self.selected
++            .get(&id)
++            .copied()
++            .ok_or_else(|| anyhow::anyhow!("document is not selected in sealed dataset"))
++    }
++    pub fn execute(&self, id: Uuid) -> Result<ReplayResult> {
++        execute_validated_item(self.manifest, self.definition, self.item(id)?)
++    }
++    pub fn validate_result(&self, result: &ReplayResult) -> Result<()> {
++        result.validate_item(self.definition, self.item(result.document_id)?)
++    }
++}
+ fn source(i: &DatasetItem) -> EvidenceText {
+     EvidenceText {
+         document_id: i.document.document_id,
+@@ -273,9 +307,12 @@
+         code: ReplayError,
+     ) -> Result<Self> {
+         let i = item(manifest, id)?;
++        Self::error_item(def, i, code)
++    }
++    fn error_item(def: &ReplayDefinition, i: &DatasetItem, code: ReplayError) -> Result<Self> {
+         let mut result = Self {
+             replay_id: def.id.clone(),
+-            document_id: id,
++            document_id: i.document.document_id,
+             evidence_id: i.primary_evidence_id,
+             effective_config_sha256: None,
+             outcome: ReplayOutcome::Error { code },
+@@ -288,15 +325,14 @@
+         matches!(self.outcome,ReplayOutcome::Error{code} if code.retryable())
+     }
+     pub fn validate(&self, manifest: &DatasetManifestV2, def: &ReplayDefinition) -> Result<()> {
+-        self.validate_recorded(manifest, def)?;
++        self.validate_item(def, item(manifest, self.document_id)?)
++    }
++    fn validate_item(&self, def: &ReplayDefinition, i: &DatasetItem) -> Result<()> {
++        self.validate_recorded_item(def, i)?;
+         if matches!(self.outcome, ReplayOutcome::Success { .. }) {
+             ensure!(
+                 self.effective_config_sha256.as_deref()
+-                    == Some(
+-                        effective_config(def, item(manifest, self.document_id)?)?
+-                            .fingerprint()?
+-                            .as_str()
+-                    ),
++                    == Some(effective_config(def, i)?.fingerprint()?.as_str()),
+                 "effective configuration mismatch"
+             );
+         }
+@@ -307,9 +343,12 @@
+         manifest: &DatasetManifestV2,
+         def: &ReplayDefinition,
+     ) -> Result<()> {
+-        let i = item(manifest, self.document_id)?;
++        self.validate_recorded_item(def, item(manifest, self.document_id)?)
++    }
++    fn validate_recorded_item(&self, def: &ReplayDefinition, i: &DatasetItem) -> Result<()> {
+         ensure!(
+-            self.replay_id == def.id
++            self.document_id == i.document.document_id
++                && self.replay_id == def.id
+                 && self.evidence_id == i.primary_evidence_id
+                 && self.output_sha256 == self.fingerprint()?,
+             "replay result reference/fingerprint mismatch"
+@@ -351,8 +390,15 @@
+ ) -> Result<ReplayResult> {
+     def.validate(manifest)?;
+     let i = item(manifest, id)?;
++    execute_validated_item(manifest, def, i)
++}
++fn execute_validated_item(
++    manifest: &DatasetManifestV2,
++    def: &ReplayDefinition,
++    i: &DatasetItem,
++) -> Result<ReplayResult> {
+     let Ok(config) = effective_config(def, i) else {
+-        return ReplayResult::error(manifest, def, id, ReplayError::ConfigurationFailed);
++        return ReplayResult::error_item(def, i, ReplayError::ConfigurationFailed);
+     };
+     let baseline = semantic::extract::RuleExtractor;
+     let general = GeneralExtractor { mode: Mode::Full };
+@@ -368,18 +414,18 @@
+         manifest.origin() == DatasetOrigin::Synthetic,
+         &config,
+     ) else {
+-        return ReplayResult::error(manifest, def, id, ReplayError::ExtractionFailed);
++        return ReplayResult::error_item(def, i, ReplayError::ExtractionFailed);
+     };
+     if output
+         .validate(&i.document.title, &i.document.body)
+         .is_err()
+     {
+-        return ReplayResult::error(manifest, def, id, ReplayError::InvalidOutput);
++        return ReplayResult::error_item(def, i, ReplayError::InvalidOutput);
+     }
+     let adaptation = adapter(def, i, &output);
+     let mut result = ReplayResult {
+         replay_id: def.id.clone(),
+-        document_id: id,
++        document_id: i.document.document_id,
+         evidence_id: i.primary_evidence_id,
+         effective_config_sha256: Some(config.fingerprint()?),
+         outcome: ReplayOutcome::Success {
+@@ -389,7 +435,7 @@
+         output_sha256: String::new(),
+     };
+     result.output_sha256 = result.fingerprint()?;
+-    result.validate(manifest, def)?;
++    result.validate_item(def, i)?;
+     Ok(result)
+ }
+ #[derive(Clone, Copy, Debug, PartialEq, Eq)]

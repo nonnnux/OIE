@@ -1,0 +1,27 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error[E0433]: cannot find type `PreparedReplay` in this scope
+   --> crates/oie/tests/replay_v2.rs:469:53
+    |
+469 |         let d=definition(&m,extractor);let prepared=PreparedReplay::new(&m,&d).unwrap();
+    |                                                     ^^^^^^^^^^^^^^ use of undeclared type `PreparedReplay`
+
+error[E0433]: cannot find type `PreparedReplay` in this scope
+   --> crates/oie/tests/replay_v2.rs:480:70
+    |
+480 |     let m=dataset();let d=definition(&m,Extractor::Baseline);assert!(PreparedReplay::new(&m,&d).is_ok());
+    |                                                                      ^^^^^^^^^^^^^^ use of undeclared type `PreparedReplay`
+
+error[E0433]: cannot find type `PreparedReplay` in this scope
+   --> crates/oie/tests/replay_v2.rs:482:78
+    |
+482 |     let invalid:DatasetManifestV2=serde_json::from_value(v).unwrap();assert!(PreparedReplay::new(&invalid,&d).is_err());
+    |                                                                              ^^^^^^^^^^^^^^ use of undeclared type `PreparedReplay`
+
+error[E0433]: cannot find type `PreparedReplay` in this scope
+   --> crates/oie/tests/replay_v2.rs:484:77
+    |
+484 |     let invalid:ReplayDefinition=serde_json::from_value(v).unwrap();assert!(PreparedReplay::new(&m,&invalid).is_err());
+    |                                                                             ^^^^^^^^^^^^^^ use of undeclared type `PreparedReplay`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `oie` (test "replay_v2") due to 4 previous errors

@@ -1,0 +1,28 @@
+{
+  "client_date": "2026-11-15",
+  "timezone": "Asia/Seoul",
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "python": "Python 3.14.4",
+  "configured_test_database": false,
+  "configured_database": false,
+  "local_postgres_sockets": [],
+  "postgres_install_directory_present": false,
+  "tools": {
+    "postgres": null,
+    "psql": null,
+    "pg_ctl": null,
+    "initdb": null,
+    "pg_dump": null,
+    "pg_restore": null,
+    "docker": null,
+    "podman": null,
+    "graphify": null
+  },
+  "cpu_model": "AMD Ryzen 7 7435HS",
+  "logical_cpu_count": 16,
+  "mem_total_kib": 20148076,
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "configured_neo4j_secret_present": false,
+  "graphify_python_module_available": false
+}

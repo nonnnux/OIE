@@ -1,0 +1,1 @@
+{'report_links': 'PASS', 'normal_rust_rerun': [103, 0, 38], 'integration': '38/38 user-reported, stdout pending', 'semantic_restore': 'directly verified, 0.730848498s, no production RPO guarantee', 'source_files_changed_in_this_task': 0, 'unchanged_starting_files': 535, 'head': '9446990f05bf430ca5b30a155748ae2700818139', 'branch': 'phase3/m30b-replay'}

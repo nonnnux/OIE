@@ -1,0 +1,72 @@
+--- docs/validation/m30b/integration/baseline/evaluation_replay.rs	2026-11-15 10:04:48.361714186 +0900
++++ crates/oie/examples/evaluation_replay.rs	2026-11-15 10:11:29.571430442 +0900
+@@ -78,6 +78,16 @@
+             "deterministic-no-rng".into(),
+             1,
+         )?;
++        let mut manifest_validation_ns = vec![];
++        let mut definition_validation_ns = vec![];
++        for _ in 0..5 {
++            let start = Instant::now();
++            manifest.verify()?;
++            manifest_validation_ns.push(start.elapsed().as_nanos());
++            let start = Instant::now();
++            definition.validate(&manifest)?;
++            definition_validation_ns.push(start.elapsed().as_nanos());
++        }
+         let mut outputs = vec![];
+         let mut timings = vec![];
+         let started = Instant::now();
+@@ -92,24 +102,49 @@
+             outputs.push(output);
+         }
+         let elapsed_wall_ns = started.elapsed().as_nanos();
++        let context_start = Instant::now();
++        let prepared = PreparedReplay::new(&manifest, &definition)?;
++        let prepared_context_ns = context_start.elapsed().as_nanos();
+         let mut conflicts = 0;
++        let mut prepared_outputs = vec![];
++        let mut prepared_timings = vec![];
++        let prepared_start = Instant::now();
+         for old in &outputs {
+-            let repeated = execute_item(&manifest, &definition, old.document_id)?;
++            let start = Instant::now();
++            let repeated = prepared.execute(old.document_id)?;
++            prepared_timings.push(Timing {
++                document_id: old.document_id,
++                elapsed_ns: u64::try_from(start.elapsed().as_nanos())?,
++                peak_rss_bytes: peak_rss(),
++            });
+             if check_commit(Some(old), &repeated).is_err() {
+                 conflicts += 1;
+             }
++            prepared_outputs.push(repeated);
+         }
++        let prepared_wall_ns = prepared_start.elapsed().as_nanos();
++        let mut prepared_summary =
++            summarize(&manifest, &definition, &prepared_outputs, &prepared_timings)?;
++        prepared_summary.reproducibility = Some(conflicts == 0);
++        prepared_summary.output_conflicts = Some(conflicts);
++        prepared_summary.integration_status = "NOT_RUN_CPU_FIXTURE_ONLY".into();
+         let mut report = summarize(&manifest, &definition, &outputs, &timings)?;
+         report.reproducibility = Some(conflicts == 0);
+         report.output_conflicts = Some(conflicts);
+         report.integration_status = "NOT_RUN_CPU_FIXTURE_ONLY".into();
+-        reports.push(json!({"identity":definition.identity(),"summary":report,"measured_wall_ns_first_pass":elapsed_wall_ns,"output_fingerprints":outputs.iter().map(|o|json!({"document_id":o.document_id,"sha256":o.output_sha256})).collect::<Vec<_>>()}));
++        reports.push(json!({"identity":definition.identity(),"summary":report,"measured_wall_ns_first_pass":elapsed_wall_ns,"prepared_summary":prepared_summary,"prepared_context_ns":prepared_context_ns,"prepared_wall_ns":prepared_wall_ns,"validation_profile":{"manifest_verify_samples_ns":manifest_validation_ns,"definition_validate_including_seal_samples_ns":definition_validation_ns},"output_fingerprints":outputs.iter().map(|o|json!({"document_id":o.document_id,"sha256":o.output_sha256,"prepared_sha256":prepared_outputs.iter().find(|r|r.document_id==o.document_id).map(|r|&r.output_sha256)})).collect::<Vec<_>>()}));
+     }
+     println!(
+         "{}",
+         serde_json::to_string_pretty(
+-            &json!({"scope":"authored synthetic CPU engineering replay; no independent gold or DB durability evidence","manifest_sha256":manifest.manifest_hash(),"revision":manifest.revision(),"selection_counts":manifest.counts(),"memory_definition":"Linux process VmHWM; cumulative process peak, not per-extractor incremental memory","build_profile":"debug","reports":reports})
++            &json!({"scope":"authored synthetic CPU engineering replay; no independent gold or DB durability evidence","manifest_sha256":manifest.manifest_hash(),"revision":manifest.revision(),"selection_counts":manifest.counts(),"memory_definition":"Linux process VmHWM; cumulative process peak, not per-extractor incremental memory","build_profile":if cfg!(debug_assertions){"debug"}else{"release"},"reports":reports})
+         )?
+     );
++    ensure!(
++        reports
++            .iter()
++            .all(|r| r["summary"]["output_conflicts"] == 0),
++        "prepared replay output fingerprint conflict"
++    );
+     Ok(())
+ }

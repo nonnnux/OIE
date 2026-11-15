@@ -1,0 +1,40 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 12.10s
+     Running tests/replay_postgres.rs (target/debug/build/oie/17b3e58b4309187d/out/replay_postgres-17b3e58b4309187d)
+
+running 6 tests
+test dataset_seal_is_immutable_and_v1_is_unchanged ... ignored, dedicated TEST_DATABASE_URL; immutable v2 sealing and v1 preservation
+test empty_seal_and_replay_finalize_without_phantom_results ... ignored, dedicated TEST_DATABASE_URL; durable empty seal and empty replay completion
+test interrupted_replay_resumes_from_committed_items ... ignored, dedicated TEST_DATABASE_URL; committed recovery, expired lease and idempotent publication
+test snapshot_cap_and_forged_evidence_are_rejected ... ignored, dedicated TEST_DATABASE_URL; complete snapshot bound and attribution integrity
+test stale_workers_and_conflicts_cannot_overwrite_outputs ... ignored, dedicated TEST_DATABASE_URL; stale fencing and persistent conflicting output
+test v2_records_participate_in_preservation_diagnostics ... ignored, dedicated TEST_DATABASE_URL; v2 integrity, retention and backup fingerprint inventory
+
+test result: ok. 0 passed; 0 failed; 6 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/replay_v2.rs (target/debug/build/oie/d3a1c157b40f251b/out/replay_v2-d3a1c157b40f251b)
+
+running 20 tests
+test legacy_v1_and_m30a_files_remain_unchanged ... ok
+test population_cap_rejects_truncation ... ok
+test all_known_holdout_attributions_must_obey_source_rules ... ok
+test same_body_different_title_is_confirmed_duplicate ... ok
+test all_attributions_are_preserved ... ok
+test changed_population_has_new_revision ... ok
+test historical_evaluation_duplicates_are_excluded ... ok
+test sealed_population_does_not_change_after_new_document ... ok
+test suspected_near_duplicate_does_not_assert_source_dependency ... ok
+test cross_partition_duplicates_and_family_collisions_are_excluded ... ok
+test empty_dataset_seals_and_replays ... ok
+test unknown_near_duplicates_and_prior_history_are_not_silent_passes ... ok
+test manifest_hash_is_deterministic_under_input_order ... ok
+test wrong_evidence_and_invalid_output_are_rejected ... ok
+test duplicate_result_publication_is_not_new_progress ... ok
+test v1_adapter_does_not_invent_conditions_or_known_identity ... ok
+test restart_position_is_based_on_committed_results ... ok
+test same_execution_different_output_is_conflict ... ok
+test two_extractors_reproduce_same_inputs_and_outputs ... ok
+test no_activation_promotion_or_fact_verification ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.41s
+

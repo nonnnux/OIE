@@ -1,0 +1,266 @@
+--- docs/validation/m30b/integration-confirmation/INTEGRATION_REPORT.before.md	2026-11-15 15:03:13.728304795 +0900
++++ docs/validation/m30b/INTEGRATION_REPORT.md	2026-11-15 15:07:55.571619751 +0900
+@@ -1,65 +1,109 @@
+ # M3.0-B Integration Verification Gate
+ 
+-2026-11-15 (Asia/Seoul). **통합 게이트는 BLOCKED이며 M3.0-B는 여전히 PARTIAL이다.**
+-사용자가 이번 조사에서 전용 테스트 DB가 없음을 확인했다. PostgreSQL에서 migration·장애 복구·
+-보존을 검증하지 못했으므로 통합 완료로 표시하지 않는다. CPU 성능 조사와 실행 가능한 회귀는 마쳤다.
+-M3.0-C/M3.1은 진행하지 않았다.
++2026-11-15 (Asia/Seoul), PostgreSQL·Neo4j 통합 결과 반영.
++
++**사용자가 실제 실행한 통합 테스트는 38/38 PASS로 보고됐다.** 이전 BLOCKED/PARTIAL 판정은
++테스트 실행 결과 기준으로 해소됐다. 다만 38개의 원시 stdout은 파일로 저장되지 않았고 사용자가
++별도 전달할 예정이므로, 현 상태는 **PASS_REPORTED_38 / RAW_STDOUT_PENDING**으로 구분한다.
++이번 Codex 세션이 38개를 직접 재실행하거나 stdout 전체를 검토했다고 표시하지 않는다.
++semantic backup/restore는 보존된 원시 JSON과 archive/manifest를 직접 확인했다.
+ 
+-| 상태 | 판정 |
++| 상태 | 현재 판정·증거 수준 |
+ |---|---|
+-| engineering_status | PASS_AVAILABLE_CHECKS: Rust 103개·Python 3개 및 필수 정적/빌드 검사 통과 |
+-| integration_status | BLOCKED_NO_DEDICATED_TEST_DATABASE: 새 DB 7개와 기존 31개 미실행 |
+-| research_status | INCONCLUSIVE: 독립 실제 정답 없음 |
+-| human_evidence_status | ABSENT: 실제 사람 검증을 생성하지 않음 |
+-
+-## 저장소와 환경 조사
+-
+-시작/종료 HEAD는 `9446990f05bf430ca5b30a155748ae2700818139`, branch는
+-`phase3/m30b-replay`다. 시작 시 README/evaluation.rs/resilience.rs의 tracked 수정과 M3.0-B
+-구현·기록의 untracked 변경이 있었다. 전체 490개 파일의 SHA-256을 먼저 기록하고 성능 조사
+-전 source 사본을 보존했다. reset/clean/stash/commit/push는 하지 않았다.
+-[preflight](integration/preflight.json), [baseline source](integration/baseline/),
+-[보존 결과](integration/preservation.json)에 근거가 있다.
+-
+-README·ARCHITECTURE와 요청된 REPORT/EVALUATION_REPLAY/0009/replay_store/replay_postgres를
+-읽었다. 일반 실행과 승인된 비샌드박스 실행에서 도구·환경변수의 **존재만** 확인했다.
+-접근 가능한 실행 표면에는 postgres/psql/pg_dump/pg_restore/docker/podman, PostgreSQL·컨테이너
+-소켓, TEST_DATABASE_URL/DATABASE_URL이 없었다. 관련 실행 bridge와 기존 로컬 경로에서도
+-사용 가능한 바이너리를 찾지 못했다. 이것을 **별도 Kubuntu 호스트의 설치 부재를 증명하는
+-결과로 해석하지 않았다.** 사용자에게 기존 전용 서비스 연결을 요청했고 “현재 전용 DB가
+-없습니다”라는 답변을 받았다. 인증정보는 출력하거나 추정하지 않았다.
++| engineering_status | PASS_REEXECUTED: 일반 Rust 103개·Python 3개, fmt·Clippy·locked build 재실행 통과 |
++| integration_status | PASS_REPORTED_38: 사용자 실제 실행 요약 기준 38/38 PASS; raw stdout 후속 보강 대기 |
++| research_status | INCONCLUSIVE: 독립 실제 정답·의미 성능 검증 없음 |
++| human_evidence_status | ABSENT: 실제 독립 사람 annotation/adjudication을 생성하지 않음 |
+ 
+-[환경 기록](integration/environment.json). 패키지 설치·이미지 다운로드·운영 DB 연결은 하지
+-않았다. 새 schema를 어떤 DB에도 적용하지 않았고 Neo4j에 연결하거나 namespace를 쓰지 않았다.
++자동 source activation·identity promotion·fact verification은 계속 비활성이다.
++M3.0-C/M3.1은 진행하지 않았다.
+ 
+-## 통합 테스트 분류와 미실행 범위
++## 통합 테스트 실행 결과와 출처
+ 
+-| 기존 ignored 분류 | 개수 | 실제 결과 |
++| Suite | 실제 실행 보고 | 출처 |
+ |---|---:|---|
+-| PostgreSQL만 필요 | 24 | SKIP |
+-| PostgreSQL + Neo4j | 4 | SKIP |
+-| PostgreSQL + matching backup 도구/CREATEDB | 2 | SKIP |
+-| PostgreSQL + role 생성 권한 | 1 | SKIP |
+-| 별도 M3.0-B replay_postgres | 7 | SKIP |
+-
+-[31개 개별 테스트 분류](integration/test-classification.json)와
+-[38개 실행 명령 목록](integration/integration-commands.txt)을 작성했다. PG-only 24개는
+-pipeline 3, reliability 9, discovery 4, evaluation 1, semantics 3, resilience 3,
+-temporal_graph 1이다. Neo4j 4개는 semantic projection 1개와 temporal graph 3개다.
+-backup 2개는 resilience/semantics의 격리 복원, 권한 1개는 reader role 검사다.
+-
+-다음 항목에는 **실제 PG PASS 증거가 없다**.
+-
+-- 0009 SQL/PG17 수용성, FK/UNIQUE/불변 trigger, migration 재적용 정책 및 v1 동적 호환성.
+-- 빈 봉인·snapshot isolation·동일 입력 봉인·모든 attribution·잘못된 evidence·rollback 시 원자성.
+-- worker 중단/재시작·실제 동시 worker·미커밋 노출·lease/fencing·멱등·충돌·정확한 pending 복구.
+-- 새 기록의 runtime integrity/retention/backup fingerprint 및 실제 v2 자료의 backup/restore.
+-- 기존 증거/그래프의 DB·Neo4j runtime fingerprint 비교.
+-
+-기존 7개 DB fixture의 컴파일 및 ignore 상태는 확인했으나 이는 위 항목의 통과가 아니다.
+-일부 fixture는 순차 claim/인위적 lease 만료를 사용하므로, 실제 환경이 준비되면 동시 실행·
+-process 중단·snapshot/미커밋 visibility의 개별 증거도 확인해야 한다. 현재 검증되지 않은 SQL의
+-결함을 추정해 migration을 수정하지 않았다.
++| Replay PostgreSQL (`replay_postgres`) | 7/7 PASS | 사용자 terminal 결과 |
++| Discovery | 4/4 PASS | 사용자 terminal 결과 |
++| Evaluation | 1/1 PASS | 사용자 terminal 결과 |
++| Pipeline | 3/3 PASS | 사용자 terminal 결과 |
++| Reliability | 9/9 PASS | 사용자 terminal 결과 |
++| Resilience | 5/5 PASS | 사용자 terminal 재실행 결과 |
++| Semantics | 5/5 PASS | 사용자 terminal 결과 + 아래 원시 semantic restore 증거 |
++| Temporal Graph | 4/4 PASS | 사용자 terminal 결과 |
++| **총계** | **38/38 PASS** | 원시 stdout 별도 전달 예정 |
++
++[사용자 실행 결과 기록](integration-confirmation/reported-integration-results.json)에 suite별 수,
++실행 주체, raw stdout의 미보관·후속 전달 상태를 명시했다. 이 요약을 원시 stdout인 것처럼
++재구성하지 않았다. 실제 명령 이력·binary/source fingerprint도 제공되지 않아 추정하지 않았다.
++이전 [분류](integration/test-classification.json)는 PG-only 24개, PG+Neo4j 4개,
++PG+backup/CREATEDB 2개, PG+role 권한 1개였고 새 replay 7개를 합하면 38개다.
++
++**실패 이력도 보존한다.** resilience 최초 실행은 `pg_dump` 부재로 4개 통과·1개 실패였다.
++사용자가 PostgreSQL 17 클라이언트를 설치한 뒤 동일 테스트를 재실행하여 5/5 PASS했다고
++확인했다. 이는 환경 의존성 해결 후 재검증이며 최초부터 전부 통과했다고 소급 기록하지 않는다.
++초기 실패·재실행 stdout도 현재는 별도 파일이 없다.
++
++이전 Codex 표면의 DB 부재 조사는 당시의 관찰이다. 별도 호스트에 도구/서비스가 없다는
++증명이 아니었고, 이번 사용자 실행 결과와 충돌하지 않는다. 당시 보고서 전체는
++[변경 전 사본](integration-confirmation/INTEGRATION_REPORT.before.md)으로 남겼다.
++
++## Semantic backup/restore 원시 증거
++
++원시 복원 보고서:
++`/tmp/oie-semantic-backup-f584b1c6-a509-4e1e-bb64-6d4b56486ed0/restore-ce1438ea-0f11-430e-8b3a-ac47e307e332-report.json`.
++source 파일 SHA-256과 허용된 측정 필드를
++[semantic-restore-evidence.json](integration-confirmation/semantic-restore-evidence.json)에 기록했다.
++원문·archive payload·인증정보는 저장소로 복사하지 않았다.
++
++| 항목 | 실제 원시 결과 |
++|---|---|
++| PostgreSQL major | 17 |
++| snapshot_at | 2026-11-15T05:58:48.925793Z |
++| verified_at | 2026-11-15T05:58:49.840254004Z |
++| exact_restore_match | true |
++| historical_evidence_after_migration_unchanged | true |
++| application_read_ok | true |
++| integrity.ok / integrity_ok / schema_current | 모두 true |
++| integrity checks | **41개 모두 0**, migration_errors·evaluation_v2_integrity_errors도 0 |
++| RTO | **0.7308초** (원시값 0.730848498초) |
++| production_rpo_guarantee | **null — 운영 환경 RPO 보장 없음** |
++
++추가로 원본 `manifest.json`과 실제 `database.dump`의 크기·SHA-256을 읽기 전용으로 대조했고
++일치했다. restore 보고서와 backup manifest의 **57개 테이블 fingerprint 전체가 같았다**.
++[source/backup 비교](integration-confirmation/semantic-backup-verification.json)에 결과가 있다.
++역사적 evidence 8개 테이블의 fingerprint와 semantic_runs 1개, semantic_publications 4개,
++semantic_resolutions 2개도 기록했다. 과거 증거가 migration 후에도 보존됐다는 원시 flag와
++현재 source의 fingerprint 비교 절차를 함께 확인했다.
++
++이 archive의 evaluation v2 7개 테이블은 존재하지만 row 수는 모두 0이다. 따라서 이 복원
++결과를 **비어 있지 않은 v2 dataset/replay 이력의 backup/restore 증명으로 확대하지 않는다**.
++그 범위는 추가 증거가 필요하다. semantic·기존 evidence 복원 exact match와는 구별한다.
++
++RTO는 원시 정의대로 격리 DB 생성부터 archive restore, fingerprint 비교, migration,
++integrity 및 application read까지의 해당 테스트 측정이다. 운영 장애 전체 복구 시간이나
++SLO가 아니다. 복구 지점은 **exported consistent snapshot**이며 이후 커밋은 포함하지 않는다.
++**운영 환경의 RPO·무손실·지속 WAL/PITR 보장은 제공하지 않는다.**
++
++## 이번 세션의 일반 회귀 재실행
++
++요청대로 통합 결과 확인 뒤 일반 검사만 재실행했다. DB URL·credentials를 추정하거나
++운영 DB에 추가 migration을 적용하지 않았다. 일반 Rust 테스트의 ignored 38개는 기본 실행의
++선택적 테스트 표시이며, 위 사용자 실행 38/38 결과와 별개의 실행 기록이다. 이번 세션이
++ignored 항목을 PASS로 바꾸어 세지 않았다.
++
++| 실제 실행 명령 | 실제 결과 | 이번 세션 로그 |
++|---|---|---|
++| `cargo fmt --all -- --check` | PASS, exit 0 | [fmt](integration-confirmation/fmt.txt) |
++| `cargo clippy --workspace --all-targets --locked -- -D warnings` | PASS, exit 0 | [Clippy](integration-confirmation/clippy.txt) |
++| `cargo test --workspace --locked` | **103 PASS / 0 FAIL / 38 ignored**, exit 0 | [Rust](integration-confirmation/rust-tests.txt) |
++| `cargo build --workspace --locked` | PASS, exit 0 | [locked build](integration-confirmation/build.txt) |
++| `python3 -m unittest discover -s scripts -p 'test_semantic_evaluation.py'` | **3 PASS**, exit 0 | [Python](integration-confirmation/python-tests.txt) |
++
++위 최초 재실행 stdout/stderr는 합쳐 파일로 직접 보존했다. 이후 사용자 요청에 따라 추가
++검증 출력은 `set -o pipefail` + `tee`를 사용한다. 원시 실행 로그와 실제 exit code를 함께
++보존하며 인증정보·쿠키·원문을 출력하지 않는다. 검증 명령을 단순히 `tee`의 exit 0만으로
++통과 처리하지 않는다. 이번 전체 결과는
++[verification.json](integration-confirmation/verification.json)에 정리했다.
+ 
+ ## 성능 비용의 위치와 수정
+ 
+@@ -118,73 +162,30 @@
+ prepared·profile·요약 전체를 포함한 프로세스 CPU/wall/max RSS다. 준비 경로는 reference
+ 이후 실행되어 cache/order 효과도 있으며 운영 속도·통계적 확신 구간으로 일반화하지 않는다.
+ 
+-## 실제 실행 명령과 결과
++## 기존 변경·frozen artifacts·Git diff 검토
+ 
+-| 명령 | 결과 | 로그 |
+-|---|---|---|
+-| cargo fmt --all -- --check | PASS | [fmt](integration/fmt.txt) |
+-| cargo clippy --workspace --all-targets --locked -- -D warnings | PASS | [Clippy](integration/clippy.txt) |
+-| cargo test --workspace --locked | **103 PASS / 0 FAIL / 38 ignored** | [Rust](integration/rust-tests.txt) |
+-| cargo build --workspace --locked | PASS | [build](integration/build.txt) |
+-| python3 -m unittest discover -s scripts -p 'test_semantic_evaluation.py' | 3 PASS | [Python](integration/python-tests.txt) |
+-| cargo test --locked --test replay_v2 | 30 PASS (기존 28 + 신규 2) | [prepared green](integration/prepared-green.txt) |
+-| cargo build --release --locked --example evaluation_replay | PASS | [release build](integration/release-comparison-build.txt) |
+-| /usr/bin/time -v target/release/examples/evaluation_replay 24/120/1000 | 각 PASS, 해시 불일치 0 | 위 원시 측정 |
+-| replay_postgres --ignored 7개 | SKIP / BLOCKED | DB 없음 |
+-| 분류한 기존 ignored 31개 | SKIP | 요구 환경 없음 |
+-| graphify update . | SKIP | 접근 표면의 실행 파일/module 없음 |
+-| prepare_cached_pg17.sh의 bash -n 및 내장 Python AST | PASS, **실제 setup 미실행** | 준비 스크립트 |
+-
+-필수 103개는 이전 101개+신규 2개다. DB 테스트 38개를 PASS 수에 넣지 않았다. 최초 Prepared
+-테스트는 API 추가 전 compile failure였고 [red 로그](integration/prepared-red.txt)를 보존했다.
+-기존 결과를 덮어쓰거나 실패를 지워 통과 수를 만들지 않았다. 새 PG runtime 결함의 실증·수정은
+-없다. 이 실행의 기계 판정은 [verification.json](integration/verification.json)에 있다.
+-
+-## 보존 근거
+-
+-시작 시 490개 tracked/untracked 파일 중 **487개가 동일**하고 삭제/누락은 없다. 의도적으로
+-수정한 파일은 replay.rs, replay_v2.rs, evaluation_replay.rs 세 개뿐이다. Git HEAD/branch와
+-이전의 미커밋 작업을 유지했다. migration **0001–0009 전부**, replay_store.rs, v1 및 M3.0-A,
+-extractor source·동결 자료·기존 M3.0-B 보고서/측정·의존성 잠금은 변경하지 않았다.
+-[보존 JSON](integration/preservation.json)과 baseline 대비 diff에 근거가 있다.
+-DB/Neo4j에 쓰지 않았으며 실제 데이터 fingerprint·백업 복원 비교는 미실행이다.
+-
+-## 차단 해소를 위한 최소 설정·명령
+-
+-필요한 것은 **운영 DB와 분리된 PostgreSQL 17**, schema 생성 권한을 가진 테스트 역할,
+-Codex 실행 표면에서 접근 가능한 TEST_DATABASE_URL이다. backup/role tests에는 matching
+-pg_dump/restore와 CREATEDB/역할 생성 권한이 추가로 필요하다. 호스트와 Codex가 분리되어
+-있으면 호스트 shell의 export만으로 이미 실행 중인 Codex에 전달되지 않을 수 있으므로
+-실제로 접근 가능한 연결을 확인해야 한다. 인증정보를 채팅이나 명령 출력에 붙이지 않는다.
+-
+-기존 Docker 및 **이미 캐시된** postgres:17이 있는 호스트라면 다음 준비물을 제공했다.
+-설치/다운로드 명령이 아니며 이번에는 실행하지 않았다.
+-
+-```sh
+-# 호스트에서: 기존 Docker + cached image가 있어야 하며 없으면 즉시 실패한다.
+-bash docs/validation/m30b/integration/prepare_cached_pg17.sh
+-# 출력된 private test.env 경로를, 연결이 실제로 가능한 실행 shell에서 source한다.
+-# source /tmp/oie-m30b-gate.XXXXXXXX/test.env
+-cargo test --workspace --locked --test replay_postgres -- --ignored --nocapture
+-```
+-
+-[준비 스크립트](integration/prepare_cached_pg17.sh)는 --pull=never, loopback 전용 port 55432,
+-새 고유 container/volume, 새 private 테스트 비밀번호·0600 env 파일을 사용한다. PG major 17을
+-검사하고 BACKUP_TEST_CONTAINER/BACKUP_CONTAINER_ENGINE도 제공한다. 기존 인증정보/DB/
+-container를 바꾸지 않고 자동 삭제도 하지 않는다. image가 없으면 별도 다운로드 승인이 필요하다.
+-Docker 없이 기존 PG17 전용 서비스가 있다면 그 역할·DB의 연결만 안전하게 설정해도 된다.
+-운영 DATABASE_URL을 TEST_DATABASE_URL로 복사해서는 안 된다.
+-
+-전용 연결 후에는 다음 순서로 실행한다. 원문/인증정보 logging을 켜지 않는다.
+-
+-1. replay_postgres 7개를 실행해 0009 및 새 영속 경로의 실제 실패부터 확인한다.
+-2. [개별 명령 목록](integration/integration-commands.txt)의 PG-only 24개를 실행한다.
+-3. 권한이 있는 전용 DB에서 reader-role 1개, matching backup 도구로 격리 복원 2개를 실행한다.
+-   실제 v2 기록을 포함한 backup/restore·hash 비교 증거도 확인해야 한다.
+-4. 기존 허용 Neo4j와 설정이 있을 때만 나머지 graph 4개를 새 namespace에서 실행한다.
+-5. SQL/runtime 결함을 재현한 경우에만 수정하고 전체 회귀·보존 비교를 반복한다. 이미 적용된
+-   migration checksum을 고치지 않고 후속 migration으로 처리한다.
+-
+-이 조건이 충족되기 전에는 M3.0-B 통합 완료·DB 성능 개선·장애 복구 안전성 통과를 선언할 수
+-없다. CPU 컨텍스트를 DB runner에 연결하는 변경도 보류 상태다. 연구/사람 검증은 이 통합
+-게이트와 별개로 계속 INCONCLUSIVE/ABSENT다.
++시작 HEAD `9446990f05bf430ca5b30a155748ae2700818139`, branch `phase3/m30b-replay`와 기존
++tracked/untracked 변경을 보호했다. 이번 작업은 이 통합 보고서와 새 검증 근거만 수정·추가하며
++Rust/Python source, migration 0001–0009, Cargo.lock·의존성, 과거 실행 로그·동결 자료를
++변경하지 않았다. semantic archive/manifest도 읽기 전용으로 확인했다.
++
++[preflight](integration-confirmation/preflight.json), [보존 비교](integration-confirmation/preservation.json),
++[보고서 변경 diff](integration-confirmation/INTEGRATION_REPORT.diff), Git diff 점검으로 확인했다.
++기존 tracked diff는 이번 작업 전부터 있던 README/evaluation.rs/resilience.rs 변경이다.
++새 보고서의 untracked diff도 변경 전 사본과 비교했다. reset/clean/stash/commit/push는 없다.
++
++## 남은 증거 범위와 후속 기록
++
++- 38개 통합 테스트의 raw stdout·정확한 실행 명령·실행 환경/binary fingerprint는 후속 전달·
++  보강 대상이다. 사용자 실행 보고와 직접 확인한 원시 JSON을 구별해 기록했다.
++- resilience의 최초 환경 실패와 클라이언트 설치 후 재실행 성공을 함께 유지한다.
++- 이번 semantic archive는 v2 테이블이 비어 있다. nonempty v2 backup/restore, 운영 RPO,
++  운영 성능·장애 전체 복구, 독립 의미 정확도·사람 검증은 이 결과로 주장하지 않는다.
++- PreparedReplay는 CPU 경로에서만 비교했고 DB runner/publish 연결은 여전히 보류다.
++  DB의 가변 authority·lease·권한·commit 상태를 캐시하지 않는다.
++- 이후 검증은 stdout/stderr를 `tee`로 저장하고 실제 명령 exit code·환경·source hash를
++  함께 보존한다. 복원/테스트 자료를 자동 삭제하지 않는다.
++
++통합 테스트 실행 결과는 사용자 보고 기준 38/38 PASS로 반영했으며, 과거의 환경 BLOCKED를
++현재 테스트 실패로 유지하지 않는다. 원시 stdout이 추가되면 증거 상태를 보강할 수 있다.
++연구/사람 검증은 계속 INCONCLUSIVE/ABSENT다.

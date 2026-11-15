@@ -1,0 +1,22 @@
+{
+  "starting_head": "9446990f05bf430ca5b30a155748ae2700818139",
+  "ending_head": "9446990f05bf430ca5b30a155748ae2700818139",
+  "branch": "phase3/m30b-replay",
+  "starting_files": 490,
+  "unchanged_starting_files": 487,
+  "changed": [
+    "crates/oie/examples/evaluation_replay.rs",
+    "crates/oie/src/evaluation/replay.rs",
+    "crates/oie/tests/replay_v2.rs"
+  ],
+  "missing_files": [],
+  "migrations_0001_through_0009_unchanged": true,
+  "replay_store_and_db_publication_path_unchanged": true,
+  "past_reports_and_frozen_artifacts_unchanged": true,
+  "extractor_rules_and_m30a_contract_unchanged": true,
+  "db_schema_or_data_modified": false,
+  "graph_namespace_modified": false,
+  "system_packages_installed": false,
+  "container_images_downloaded": false,
+  "limitation": "File hashes and no service/write actions; no authoritative DB or Neo4j runtime fingerprints available."
+}

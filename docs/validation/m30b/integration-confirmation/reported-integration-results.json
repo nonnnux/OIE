@@ -1,0 +1,65 @@
+{
+  "source": "User-provided terminal execution results in this conversation, 2026-11-15 Asia/Seoul; confirmed by follow-up message",
+  "executed_by": "user, outside this Codex regression rerun",
+  "raw_stdout_archived": false,
+  "raw_stdout_status": "User will provide actual stdout separately; no stdout transcripts or exact command history were fabricated.",
+  "suites": {
+    "replay_postgres": {
+      "passed": 7,
+      "total": 7,
+      "result": "PASS_USER_REPORTED"
+    },
+    "discovery": {
+      "passed": 4,
+      "total": 4,
+      "result": "PASS_USER_REPORTED"
+    },
+    "evaluation": {
+      "passed": 1,
+      "total": 1,
+      "result": "PASS_USER_REPORTED"
+    },
+    "pipeline": {
+      "passed": 3,
+      "total": 3,
+      "result": "PASS_USER_REPORTED"
+    },
+    "reliability": {
+      "passed": 9,
+      "total": 9,
+      "result": "PASS_USER_REPORTED"
+    },
+    "resilience": {
+      "passed": 5,
+      "total": 5,
+      "result": "PASS_USER_REPORTED"
+    },
+    "semantics": {
+      "passed": 5,
+      "total": 5,
+      "result": "PASS_USER_REPORTED"
+    },
+    "temporal_graph": {
+      "passed": 4,
+      "total": 4,
+      "result": "PASS_USER_REPORTED"
+    }
+  },
+  "total_passed": 38,
+  "total_tests": 38,
+  "history": [
+    {
+      "suite": "resilience",
+      "initial_result": "4 passed, 1 failed",
+      "cause": "pg_dump unavailable",
+      "evidence_source": "user follow-up terminal summary"
+    },
+    {
+      "suite": "resilience",
+      "action": "User installed PostgreSQL 17 clients and reran the same tests",
+      "final_result": "5/5 PASS",
+      "evidence_source": "user follow-up terminal summary"
+    }
+  ],
+  "subsequent_logging_policy": "Use tee with pipefail; preserve raw stdout/stderr and true command exit codes; never print credentials or raw evidence."
+}
