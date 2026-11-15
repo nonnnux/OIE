@@ -1,0 +1,1 @@
+{'integration_tests': 38, 'integration_result_source': 'user terminal summaries; stdout pending', 'codex_rust_rerun': {'passed': 103, 'failed': 0, 'ignored': 38}, 'restore_report_verified': True, 'rto_seconds': 0.730848498, 'integrity_zero_checks': 41, 'production_rpo_guarantee': None}

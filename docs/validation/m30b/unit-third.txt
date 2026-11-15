@@ -1,0 +1,28 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.29s
+     Running tests/replay_v2.rs (target/debug/build/oie/d3a1c157b40f251b/out/replay_v2-d3a1c157b40f251b)
+
+running 20 tests
+test legacy_v1_and_m30a_files_remain_unchanged ... ok
+test population_cap_rejects_truncation ... ok
+test all_known_holdout_attributions_must_obey_source_rules ... ok
+test all_attributions_are_preserved ... ok
+test historical_evaluation_duplicates_are_excluded ... ok
+test changed_population_has_new_revision ... ok
+test same_body_different_title_is_confirmed_duplicate ... ok
+test suspected_near_duplicate_does_not_assert_source_dependency ... ok
+test empty_dataset_seals_and_replays ... ok
+test sealed_population_does_not_change_after_new_document ... ok
+test cross_partition_duplicates_and_family_collisions_are_excluded ... ok
+test manifest_hash_is_deterministic_under_input_order ... ok
+test unknown_near_duplicates_and_prior_history_are_not_silent_passes ... ok
+test same_execution_different_output_is_conflict ... ok
+test v1_adapter_does_not_invent_conditions_or_known_identity ... ok
+test no_activation_promotion_or_fact_verification ... ok
+test two_extractors_reproduce_same_inputs_and_outputs ... ok
+test restart_position_is_based_on_committed_results ... ok
+test duplicate_result_publication_is_not_new_progress ... ok
+test wrong_evidence_and_invalid_output_are_rejected ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.37s
+

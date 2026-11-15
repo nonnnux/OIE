@@ -1,0 +1,20 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error[E0432]: unresolved imports `oie::evaluation::dataset`, `oie::evaluation::replay`
+ --> crates/oie/tests/replay_fixture/mod.rs:1:24
+  |
+1 | use oie::{evaluation::{dataset::*,replay::*},normalize::sha256,semantic::Config};
+  |                        ^^^^^^^    ^^^^^^ could not find `replay` in `evaluation`
+  |                        |
+  |                        could not find `dataset` in `evaluation`
+
+error[E0432]: unresolved imports `oie::evaluation::dataset`, `oie::evaluation::replay`
+ --> crates/oie/tests/replay_v2.rs:2:23
+  |
+2 | use oie::evaluation::{dataset::*,replay::*};
+  |                       ^^^^^^^    ^^^^^^ could not find `replay` in `evaluation`
+  |                       |
+  |                       could not find `dataset` in `evaluation`
+
+For more information about this error, try `rustc --explain E0432`.
+error: could not compile `oie` (test "replay_v2") due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

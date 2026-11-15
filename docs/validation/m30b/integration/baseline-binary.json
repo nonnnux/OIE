@@ -1,0 +1,6 @@
+{
+  "build_command": "cargo build --release --locked --example evaluation_replay",
+  "actual_profile": "release",
+  "sha256": "f4c4ac9a4bfd53b8299f0d2802273a43f7ff06219b3dd842238b8ad207ad10f8",
+  "known_metadata_defect": "Original example hardcodes build_profile=debug, even in release; commands and this record give actual profile."
+}

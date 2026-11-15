@@ -1,0 +1,8 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error: expected expression, found `,`
+   --> crates/oie/src/evaluation/replay.rs:142:18
+    |
+142 |                 },
+    |                  ^ expected expression
+
+error: could not compile `oie` (lib) due to 1 previous error

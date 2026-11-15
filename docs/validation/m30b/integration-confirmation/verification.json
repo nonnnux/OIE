@@ -1,0 +1,63 @@
+{
+  "engineering_status": "PASS_REEXECUTED",
+  "integration_status": "PASS_REPORTED_38",
+  "integration_evidence_status": "RAW_STDOUT_PENDING; restore/archive evidence directly verified",
+  "research_status": "INCONCLUSIVE",
+  "human_evidence_status": "ABSENT",
+  "integration_tests": {
+    "source": "User terminal execution reports, not rerun in this session",
+    "passed": 38,
+    "total": 38,
+    "raw_stdout_archived": false,
+    "details": "reported-integration-results.json"
+  },
+  "semantic_restore": {
+    "direct_raw_report_verified": true,
+    "exact_restore_match": true,
+    "historical_evidence_after_migration_unchanged": true,
+    "integrity_checks_zero": 41,
+    "rto_seconds_raw": 0.730848498,
+    "rto_seconds_reported": 0.7308,
+    "production_rpo_guarantee": null,
+    "backup_archive_sha256_and_bytes_match": true,
+    "all_57_table_fingerprints_match": true,
+    "nonempty_v2_backup_restore_verified": false
+  },
+  "rerun_checks": [
+    {
+      "command": "cargo fmt --all -- --check",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "fmt.txt"
+    },
+    {
+      "command": "cargo clippy --workspace --all-targets --locked -- -D warnings",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "clippy.txt"
+    },
+    {
+      "command": "cargo test --workspace --locked",
+      "result": "PASS",
+      "exit_code": 0,
+      "passed": 103,
+      "failed": 0,
+      "ignored": 38,
+      "log": "rust-tests.txt"
+    },
+    {
+      "command": "cargo build --workspace --locked",
+      "result": "PASS",
+      "exit_code": 0,
+      "log": "build.txt"
+    },
+    {
+      "command": "python3 -m unittest discover -s scripts -p 'test_semantic_evaluation.py'",
+      "result": "PASS",
+      "exit_code": 0,
+      "passed": 3,
+      "log": "python-tests.txt"
+    }
+  ],
+  "logging": "Rerun output captured to files; subsequent evidence/Git checks use tee with pipefail. No credentials or raw evidence logged."
+}

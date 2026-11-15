@@ -1,0 +1,196 @@
+{
+  "postgres_only": [
+    {
+      "suite": "pipeline",
+      "test": "postgres_pipeline_deduplication_provenance_revisions_and_search",
+      "declared_requirement": "requires TEST_DATABASE_URL; creates and preserves an isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "pipeline",
+      "test": "postgres_failures_preserve_records_and_transactions_are_atomic",
+      "declared_requirement": "requires TEST_DATABASE_URL; creates and preserves an isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "pipeline",
+      "test": "postgres_robots_retries_rate_policies_and_http_failures",
+      "declared_requirement": "requires TEST_DATABASE_URL; creates and preserves an isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected",
+      "declared_requirement": "requires TEST_DATABASE_URL; preserves isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "cooldown_and_unknown_responses_survive_new_clients_and_database_failures",
+      "declared_requirement": "requires TEST_DATABASE_URL; preserves isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "metrics_match_records_and_failure_categories_without_internet_completeness",
+      "declared_requirement": "requires TEST_DATABASE_URL; preserves isolated schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "two_worker_processes_do_not_duplicate_one_scheduled_source",
+      "declared_requirement": "requires TEST_DATABASE_URL; spawns controlled worker processes",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run",
+      "declared_requirement": "requires TEST_DATABASE_URL; checks persistent retry and enable state",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents",
+      "declared_requirement": "requires TEST_DATABASE_URL; kills and restarts a controlled worker",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish",
+      "declared_requirement": "requires TEST_DATABASE_URL; preserves interrupted request intent",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "migration_preserves_phase1_bytes_snapshots_ids_and_deduplication",
+      "declared_requirement": "requires TEST_DATABASE_URL; preserves a seeded Phase 1 schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "reliability",
+      "test": "database_outage_and_interrupted_transaction_recover_without_publishing_partial_data",
+      "declared_requirement": "requires TEST_DATABASE_URL; injects client outage and terminates its own DB transaction",
+      "result": "SKIP"
+    },
+    {
+      "suite": "resilience",
+      "test": "access_controls_gate_material_metrics_and_raw_and_audit_sensitive_reads",
+      "declared_requirement": "requires TEST_DATABASE_URL; leaves isolated schemas",
+      "result": "SKIP"
+    },
+    {
+      "suite": "resilience",
+      "test": "retention_dry_run_holds_and_shared_content_preserve_all_historical_bytes",
+      "declared_requirement": "requires TEST_DATABASE_URL; retention never deletes",
+      "result": "SKIP"
+    },
+    {
+      "suite": "resilience",
+      "test": "diagnostics_detect_corruption_without_repairing_or_hiding_it",
+      "declared_requirement": "requires TEST_DATABASE_URL; corrupts only newly created synthetic test rows",
+      "result": "SKIP"
+    },
+    {
+      "suite": "temporal_graph",
+      "test": "evidence_anchored_claims_preserve_corrections_ambiguity_and_independent_times",
+      "declared_requirement": "requires dedicated TEST_DATABASE_URL; preserves isolated synthetic schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "semantics",
+      "test": "quantified_semantic_temporal_acceptance",
+      "declared_requirement": "requires dedicated TEST_DATABASE_URL; preserves new fixture schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "semantics",
+      "test": "semantic_transactions_idempotence_versions_and_commit_confirmed_history",
+      "declared_requirement": "requires dedicated TEST_DATABASE_URL; preserves isolated semantic fixture schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "semantics",
+      "test": "semantic_review_lineage_verification_and_reversible_identity_decisions",
+      "declared_requirement": "requires dedicated TEST_DATABASE_URL; exercises explicit reviews and source dependencies",
+      "result": "SKIP"
+    },
+    {
+      "suite": "discovery",
+      "test": "discovery_frontier_qualification_dedup_policy_and_track_independence",
+      "declared_requirement": "dedicated TEST_DATABASE_URL; preserves isolated discovery schema",
+      "result": "SKIP"
+    },
+    {
+      "suite": "discovery",
+      "test": "discovery_restart_concurrency_and_origin_budget_fencing",
+      "declared_requirement": "dedicated TEST_DATABASE_URL; exercises leases and shared ingestion origin reservations",
+      "result": "SKIP"
+    },
+    {
+      "suite": "discovery",
+      "test": "discovery_retries_respect_server_delay_and_persistent_bounds",
+      "declared_requirement": "dedicated TEST_DATABASE_URL; actual Retry-After and restrictive robots",
+      "result": "SKIP"
+    },
+    {
+      "suite": "discovery",
+      "test": "deferred_retry_survives_restart_without_ignoring_retry_after",
+      "declared_requirement": "dedicated TEST_DATABASE_URL; restart-safe Retry-After and ambiguous-header fail-closed behavior",
+      "result": "SKIP"
+    },
+    {
+      "suite": "evaluation",
+      "test": "frozen_sampling_prediction_annotations_adjudication_and_leakage_guards",
+      "declared_requirement": "dedicated TEST_DATABASE_URL; synthetic annotation workflow, not actual human validation",
+      "result": "SKIP"
+    }
+  ],
+  "postgres_and_neo4j": [
+    {
+      "suite": "temporal_graph",
+      "test": "graph_rebuild_replay_constraints_and_authorization_preserve_provenance",
+      "declared_requirement": "requires PostgreSQL + Neo4j; preserves isolated schema and graph namespaces",
+      "result": "SKIP"
+    },
+    {
+      "suite": "temporal_graph",
+      "test": "projector_crash_leases_concurrency_and_outage_recover_without_losing_ingestion",
+      "declared_requirement": "requires PostgreSQL + Neo4j; exercises post-Neo4j/pre-PostgreSQL crash window",
+      "result": "SKIP"
+    },
+    {
+      "suite": "temporal_graph",
+      "test": "outbox_receipts_handle_late_commits_and_transaction_rollback",
+      "declared_requirement": "requires PostgreSQL + Neo4j; sequence allocation is not commit ordering",
+      "result": "SKIP"
+    },
+    {
+      "suite": "semantics",
+      "test": "semantic_projection_crash_outage_rebuild_and_api_authorization",
+      "declared_requirement": "requires PostgreSQL + Neo4j; semantic projection crash/outage/replay and authorization",
+      "result": "SKIP"
+    }
+  ],
+  "postgres_and_backup_tools_createdb": [
+    {
+      "suite": "resilience",
+      "test": "consistent_backup_restores_isolated_database_with_concurrent_audit_writes",
+      "declared_requirement": "requires TEST_DATABASE_URL, CREATEDB and matching pg_dump/pg_restore (or BACKUP_TEST_CONTAINER)",
+      "result": "SKIP"
+    },
+    {
+      "suite": "semantics",
+      "test": "semantic_backup_restores_decisions_publications_and_owner_fence",
+      "declared_requirement": "requires TEST_DATABASE_URL, CREATEDB, and PostgreSQL backup tools/container",
+      "result": "SKIP"
+    }
+  ],
+  "postgres_and_role_privileges": [
+    {
+      "suite": "resilience",
+      "test": "database_reader_role_can_read_metadata_but_cannot_read_raw_or_modify_evidence",
+      "declared_requirement": "requires TEST_DATABASE_URL and role-creation privilege; new role is transaction-local",
+      "result": "SKIP"
+    }
+  ]
+}

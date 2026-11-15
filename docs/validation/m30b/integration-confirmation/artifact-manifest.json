@@ -1,0 +1,25 @@
+{
+  "head": "9446990f05bf430ca5b30a155748ae2700818139",
+  "branch": "phase3/m30b-replay",
+  "scope": "Integration report update, user terminal result summaries, directly verified restore evidence and rerun checks; no runtime source changes",
+  "sha256": {
+    "docs/validation/m30b/INTEGRATION_REPORT.md": "2f811866256b7633c7fd0c43c153e2b55d89f78b839460aafaf91e20e3cfa415",
+    "docs/validation/m30b/integration-confirmation/INTEGRATION_REPORT.before.md": "c292bb14a6d452a52bff13868584ac51926b387f6c707ddd85ac96ad446099d1",
+    "docs/validation/m30b/integration-confirmation/INTEGRATION_REPORT.diff": "c86d03cb2460551bbfaf7d4aca34f07342b5d3a0efe404f45d14239c0c0cef63",
+    "docs/validation/m30b/integration-confirmation/build.txt": "2b34696728dc82b03cbf6311d7e3a6a41658bbde097834c3010a78bc82842c1a",
+    "docs/validation/m30b/integration-confirmation/clippy.txt": "732186322402325172940531d8d6d7cfac85dc902585b2bef6715ad6839dacfd",
+    "docs/validation/m30b/integration-confirmation/evidence-review.txt": "58ba7d47b69ad8a2956e9a5cabd8fe302e1f4001c1a0e74de7dbe1dba5465775",
+    "docs/validation/m30b/integration-confirmation/fmt.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/validation/m30b/integration-confirmation/git-diff-check.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/validation/m30b/integration-confirmation/git-diff-stat.txt": "54e1c14a8bd1af98051da5e52baf9b14dfaab8562c6c779b6dbfc8de130774f0",
+    "docs/validation/m30b/integration-confirmation/preflight.json": "f86465472626ba11fe14f7a788ed05fbbdf676c36efa00144104598b790d9661",
+    "docs/validation/m30b/integration-confirmation/preservation.json": "f44f8fff900784d45cf3a2c5e40af2a543a0260460174bb673306498983f589a",
+    "docs/validation/m30b/integration-confirmation/python-tests.txt": "921b60a7fd52e978fbb551cacd29df2d6708879400278e1fcc70fceeb0c6f8e0",
+    "docs/validation/m30b/integration-confirmation/report-check.txt": "253b9979d63205c098825239131f045d653a37125c222a3116ebaef59bed2e41",
+    "docs/validation/m30b/integration-confirmation/reported-integration-results.json": "0f3369178c06666e724f7d280c529c075fc4c024676ffdec0bdeaa2f768a0198",
+    "docs/validation/m30b/integration-confirmation/rust-tests.txt": "f07960a7d55829dcb44a3fabc3d47472f06338d6faa912cba1b98c51e04adc63",
+    "docs/validation/m30b/integration-confirmation/semantic-backup-verification.json": "3527916bb24877e781861c424706ab43fc154d174aaf314bdff00cc8c3236b51",
+    "docs/validation/m30b/integration-confirmation/semantic-restore-evidence.json": "a206a7d1642abe9fa074a1ba76fa8295041207fe7e5e370083873c014f9cd077",
+    "docs/validation/m30b/integration-confirmation/verification.json": "6191b08d7de1fa43a2de260efaf31a4eda27727c93e937ff9b69e472abfc3f1b"
+  }
+}

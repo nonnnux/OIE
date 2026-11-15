@@ -1,0 +1,19 @@
+{
+  "starting_head": "9446990f05bf430ca5b30a155748ae2700818139",
+  "ending_head": "9446990f05bf430ca5b30a155748ae2700818139",
+  "branch": "phase3/m30b-replay",
+  "files_at_start": 536,
+  "unchanged_starting_files": 535,
+  "changed_starting_files": [
+    "docs/validation/m30b/INTEGRATION_REPORT.md"
+  ],
+  "missing_files": [],
+  "runtime_source_and_tests_unchanged": true,
+  "migrations_0001_through_0009_unchanged": true,
+  "frozen_and_past_artifacts_unchanged_except_current_integration_report": true,
+  "cargo_lock_and_dependencies_unchanged": true,
+  "existing_uncommitted_changes_preserved": true,
+  "git_reset_clean_stash_commit_push_performed": false,
+  "db_migrations_or_graph_writes_performed_in_this_session": false,
+  "semantic_archive_and_manifest_used_read_only": true
+}

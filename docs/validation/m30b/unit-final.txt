@@ -1,0 +1,36 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.82s
+     Running tests/replay_v2.rs (target/debug/build/oie/d3a1c157b40f251b/out/replay_v2-d3a1c157b40f251b)
+
+running 28 tests
+test legacy_v1_and_m30a_files_remain_unchanged ... ok
+test population_cap_rejects_truncation ... ok
+test all_attributions_are_preserved ... ok
+test all_known_holdout_attributions_must_obey_source_rules ... ok
+test historical_evaluation_duplicates_are_excluded ... ok
+test historical_source_family_cross_partition_is_excluded_without_body_match ... ok
+test empty_dataset_seals_and_replays ... ok
+test manifest_tampering_and_serialization_are_detected ... ok
+test cross_partition_duplicates_and_family_collisions_are_excluded ... ok
+test same_body_different_title_is_confirmed_duplicate ... ok
+test suspected_near_duplicate_does_not_assert_source_dependency ... ok
+test sealed_population_does_not_change_after_new_document ... ok
+test unknown_near_duplicates_and_prior_history_are_not_silent_passes ... ok
+test changed_population_has_new_revision ... ok
+test manifest_hash_is_deterministic_under_input_order ... ok
+test historical_local_fixture_inventory_is_explicit_and_complete_for_listed_files ... ok
+test retryable_outcomes_and_uncommitted_items_do_not_count_as_progress ... ok
+test retryable_publication_is_explicitly_not_a_terminal_insert ... ok
+test same_execution_different_output_is_conflict ... ok
+test wrong_evidence_and_invalid_output_are_rejected ... ok
+test execution_seed_and_configuration_are_part_of_logical_identity ... ok
+test duplicate_result_publication_is_not_new_progress ... ok
+test v1_adapter_does_not_invent_conditions_or_known_identity ... ok
+test restart_position_is_based_on_committed_results ... ok
+test no_activation_promotion_or_fact_verification ... ok
+test quality_is_micro_aggregated_only_from_supplied_synthetic_gold ... ok
+test corrupted_committed_payload_cannot_advance_pure_recovery ... ok
+test two_extractors_reproduce_same_inputs_and_outputs ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.96s
+

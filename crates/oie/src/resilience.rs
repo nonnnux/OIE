@@ -129,6 +129,16 @@ pub async fn integrity(pool: &PgPool) -> Result<Value> {
             .unwrap()
             .extend(research.as_object().unwrap().clone());
     }
+    if sqlx::query_scalar::<_, bool>("SELECT to_regclass('evaluation_datasets_v2') IS NOT NULL")
+        .fetch_one(&mut *tx)
+        .await?
+    {
+        let evaluation = crate::evaluation::replay_store::integrity(&mut tx).await?;
+        checks
+            .as_object_mut()
+            .unwrap()
+            .extend(evaluation.as_object().unwrap().clone());
+    }
     let versions: Vec<(i64, bool, Vec<u8>)> =
         sqlx::query_as("SELECT version,success,checksum FROM _sqlx_migrations ORDER BY version")
             .fetch_all(&mut *tx)
@@ -199,6 +209,15 @@ pub async fn retention_dry_run(pool: &PgPool) -> Result<Value> {
     {
         result["research_derivatives"] =
             sqlx::query_scalar(include_str!("../queries/research_retention.sql"))
+                .fetch_one(pool)
+                .await?;
+    }
+    if sqlx::query_scalar::<_, bool>("SELECT to_regclass('evaluation_datasets_v2') IS NOT NULL")
+        .fetch_one(pool)
+        .await?
+    {
+        result["evaluation_v2"] =
+            sqlx::query_scalar(include_str!("../queries/evaluation_v2_retention.sql"))
                 .fetch_one(pool)
                 .await?;
     }
@@ -316,53 +335,57 @@ pub async fn fingerprints(
         .execute(&mut *connection)
         .await?;
     let mut result = BTreeMap::new();
-    for table in EVIDENCE_TABLES.iter().chain(
-        [
-            "source_controls",
-            "retention_rules",
-            "preservation_holds",
-            "audit_events",
-            "_sqlx_migrations",
-            "knowledge_entities",
-            "knowledge_mentions",
-            "knowledge_claims",
-            "knowledge_claim_mentions",
-            "knowledge_support",
-            "knowledge_reviews",
-            "knowledge_events",
-            "graph_outbox",
-            "graph_identity",
-            "projection_targets",
-            "projection_receipts",
-            "projection_objects",
-            "semantic_publications",
-            "semantic_entity_origins",
-            "semantic_runs",
-            "semantic_objects",
-            "semantic_reviews",
-            "semantic_resolutions",
-            "semantic_identity_reviews",
-            "semantic_lineage_reviews",
-            "semantic_correlations",
-            "semantic_correlation_reviews",
-            "semantic_verifications",
-            "evaluation_corpora",
-            "evaluation_samples",
-            "evaluation_predictions",
-            "evaluation_reviewers",
-            "evaluation_annotations",
-            "evaluation_adjudications",
-            "discovery_scopes",
-            "discovery_jobs",
-            "discovery_requests",
-            "discovery_candidates",
-            "discovery_observations",
-            "discovery_reviews",
-            "discovery_exports",
-            "discovery_characterizations",
-        ]
-        .iter(),
-    ) {
+    for table in EVIDENCE_TABLES
+        .iter()
+        .chain(
+            [
+                "source_controls",
+                "retention_rules",
+                "preservation_holds",
+                "audit_events",
+                "_sqlx_migrations",
+                "knowledge_entities",
+                "knowledge_mentions",
+                "knowledge_claims",
+                "knowledge_claim_mentions",
+                "knowledge_support",
+                "knowledge_reviews",
+                "knowledge_events",
+                "graph_outbox",
+                "graph_identity",
+                "projection_targets",
+                "projection_receipts",
+                "projection_objects",
+                "semantic_publications",
+                "semantic_entity_origins",
+                "semantic_runs",
+                "semantic_objects",
+                "semantic_reviews",
+                "semantic_resolutions",
+                "semantic_identity_reviews",
+                "semantic_lineage_reviews",
+                "semantic_correlations",
+                "semantic_correlation_reviews",
+                "semantic_verifications",
+                "evaluation_corpora",
+                "evaluation_samples",
+                "evaluation_predictions",
+                "evaluation_reviewers",
+                "evaluation_annotations",
+                "evaluation_adjudications",
+                "discovery_scopes",
+                "discovery_jobs",
+                "discovery_requests",
+                "discovery_candidates",
+                "discovery_observations",
+                "discovery_reviews",
+                "discovery_exports",
+                "discovery_characterizations",
+            ]
+            .iter(),
+        )
+        .chain(crate::evaluation::replay_store::TABLES.iter())
+    {
         let exists: bool = sqlx::query_scalar("SELECT to_regclass($1) IS NOT NULL")
             .bind(table)
             .fetch_one(&mut *connection)

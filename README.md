@@ -14,6 +14,10 @@ It preserves legacy evaluation interfaces and uses local synthetic regression fi
 independent research validation remains **INCONCLUSIVE**. See the
 [implementation and verification report](docs/validation/m30a/REPORT.md).
 
+M3.0-B adds [immutable dataset sealing, leakage controls and PostgreSQL replay](docs/EVALUATION_REPLAY.md).
+Its [validation report](docs/validation/m30b/REPORT.md) separates CPU engineering checks
+from the PostgreSQL integration gate; an unavailable DB leaves this milestone partial.
+
 ```sh
 cargo run --locked -- migrate
 # Use an actual stored evidence UUID and a catalog reviewed for that source.

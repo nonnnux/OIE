@@ -1,0 +1,21 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+error: expected expression, found `,`
+   --> crates/oie/src/evaluation/replay.rs:141:19
+    |
+141 |                 }},
+    |                   ^ expected expression
+
+error[E0277]: can't compare `&std::string::String` with `std::string::String`
+   --> crates/oie/src/evaluation/replay.rs:110:92
+    |
+110 | ...ome(id)=execution {ensure!(id==r.replay_id,"mixed logical replay IDs");}execution=Some(&r.replay_id);if !r.retryable() {ensure!(...
+    |                                 ^^ no implementation for `&std::string::String == std::string::String`
+    |
+    = help: the trait `PartialEq<std::string::String>` is not implemented for `&std::string::String`
+help: consider dereferencing here
+    |
+110 |     for r in committed {item(manifest,r.document_id)?;if let Some(id)=execution {ensure!(*id==r.replay_id,"mixed logical replay IDs");}execution=Some(&r.replay_id);if !r.retryable() {ensure!(completed.insert(r.document_id),"duplicate committed result");}}
+    |                                                                                          +
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `oie` (lib) due to 2 previous errors

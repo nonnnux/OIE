@@ -1,0 +1,42 @@
+# Only after dedicated TEST_DATABASE_URL is configured; never an operational DB.
+: "${TEST_DATABASE_URL:?configure a dedicated test DB first}"
+cargo test --workspace --locked --test replay_postgres -- --ignored --nocapture
+
+# postgres_only
+cargo test --workspace --locked --test pipeline postgres_pipeline_deduplication_provenance_revisions_and_search -- --ignored --exact --nocapture
+cargo test --workspace --locked --test pipeline postgres_failures_preserve_records_and_transactions_are_atomic -- --ignored --exact --nocapture
+cargo test --workspace --locked --test pipeline postgres_robots_retries_rate_policies_and_http_failures -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability origin_budget_is_atomic_across_collectors_and_duplicate_runs_are_rejected -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability cooldown_and_unknown_responses_survive_new_clients_and_database_failures -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability metrics_match_records_and_failure_categories_without_internet_completeness -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability two_worker_processes_do_not_duplicate_one_scheduled_source -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability scheduled_retry_cycles_are_bounded_and_disabled_sources_cannot_run -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability killed_worker_recovers_after_expiry_without_forged_success_or_duplicate_documents -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability graceful_shutdown_audits_cancellation_and_expired_owners_cannot_publish -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability migration_preserves_phase1_bytes_snapshots_ids_and_deduplication -- --ignored --exact --nocapture
+cargo test --workspace --locked --test reliability database_outage_and_interrupted_transaction_recover_without_publishing_partial_data -- --ignored --exact --nocapture
+cargo test --workspace --locked --test resilience access_controls_gate_material_metrics_and_raw_and_audit_sensitive_reads -- --ignored --exact --nocapture
+cargo test --workspace --locked --test resilience retention_dry_run_holds_and_shared_content_preserve_all_historical_bytes -- --ignored --exact --nocapture
+cargo test --workspace --locked --test resilience diagnostics_detect_corruption_without_repairing_or_hiding_it -- --ignored --exact --nocapture
+cargo test --workspace --locked --test temporal_graph evidence_anchored_claims_preserve_corrections_ambiguity_and_independent_times -- --ignored --exact --nocapture
+cargo test --workspace --locked --test semantics quantified_semantic_temporal_acceptance -- --ignored --exact --nocapture
+cargo test --workspace --locked --test semantics semantic_transactions_idempotence_versions_and_commit_confirmed_history -- --ignored --exact --nocapture
+cargo test --workspace --locked --test semantics semantic_review_lineage_verification_and_reversible_identity_decisions -- --ignored --exact --nocapture
+cargo test --workspace --locked --test discovery discovery_frontier_qualification_dedup_policy_and_track_independence -- --ignored --exact --nocapture
+cargo test --workspace --locked --test discovery discovery_restart_concurrency_and_origin_budget_fencing -- --ignored --exact --nocapture
+cargo test --workspace --locked --test discovery discovery_retries_respect_server_delay_and_persistent_bounds -- --ignored --exact --nocapture
+cargo test --workspace --locked --test discovery deferred_retry_survives_restart_without_ignoring_retry_after -- --ignored --exact --nocapture
+cargo test --workspace --locked --test evaluation frozen_sampling_prediction_annotations_adjudication_and_leakage_guards -- --ignored --exact --nocapture
+
+# postgres_and_neo4j
+cargo test --workspace --locked --test temporal_graph graph_rebuild_replay_constraints_and_authorization_preserve_provenance -- --ignored --exact --nocapture
+cargo test --workspace --locked --test temporal_graph projector_crash_leases_concurrency_and_outage_recover_without_losing_ingestion -- --ignored --exact --nocapture
+cargo test --workspace --locked --test temporal_graph outbox_receipts_handle_late_commits_and_transaction_rollback -- --ignored --exact --nocapture
+cargo test --workspace --locked --test semantics semantic_projection_crash_outage_rebuild_and_api_authorization -- --ignored --exact --nocapture
+
+# postgres_and_backup_tools_createdb
+cargo test --workspace --locked --test resilience consistent_backup_restores_isolated_database_with_concurrent_audit_writes -- --ignored --exact --nocapture
+cargo test --workspace --locked --test semantics semantic_backup_restores_decisions_publications_and_owner_fence -- --ignored --exact --nocapture
+
+# postgres_and_role_privileges
+cargo test --workspace --locked --test resilience database_reader_role_can_read_metadata_but_cannot_read_raw_or_modify_evidence -- --ignored --exact --nocapture

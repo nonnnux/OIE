@@ -1,0 +1,21 @@
+{
+  "user_confirmed_no_dedicated_database": true,
+  "sandbox_probe": {
+    "tools": {
+      "postgres": null,
+      "psql": null,
+      "pg_dump": null,
+      "pg_restore": null,
+      "docker": null,
+      "podman": null,
+      "graphify": null
+    },
+    "test_database_configured": false,
+    "postgres_sockets": []
+  },
+  "unsandboxed_probe_result": "No tools, sockets or configured URL in the accessible execution surface. This does not prove that the separate Kubuntu host has no installation. User confirmed no dedicated test DB.",
+  "system_packages_installed": false,
+  "container_images_downloaded": false,
+  "graph_namespaces_modified": false,
+  "graphify_python_module_available": false
+}

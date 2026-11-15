@@ -1,0 +1,2 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/crates/oie)
+    Finished `release` profile [optimized] target(s) in 13.11s
