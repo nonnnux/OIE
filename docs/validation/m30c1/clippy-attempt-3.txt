@@ -1,0 +1,24 @@
+    Checking oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+error: this `if` statement can be collapsed
+   --> crates/oie/tests/human_evaluation.rs:928:5
+    |
+928 | /     if let AnnotationAttempt::Completed { gold } = &mut reversed.attempt {
+929 | |         if let Annotation::Value(v) = &mut gold.claims[0].content.modality {
+930 | |             v.reverse();
+931 | |         }
+932 | |     }
+    | |_____^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+    = note: `-D clippy::collapsible-if` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+    |
+928 ~     if let AnnotationAttempt::Completed { gold } = &mut reversed.attempt
+929 ~         && let Annotation::Value(v) = &mut gold.claims[0].content.modality {
+930 |             v.reverse();
+931 ~         }
+    |
+
+error: could not compile `oie` (test "human_evaluation") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...

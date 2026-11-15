@@ -1,0 +1,40 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.64s
+     Running tests/human_evaluation.rs (target/debug/build/oie/a1ceef0696716031/out/human_evaluation-a1ceef0696716031)
+
+running 32 tests
+test another_principal_assignment_is_denied ... ok
+test flat_roles_never_grant_a_custodian_or_owner_universal_access ... ok
+test blind_packet_unknown_and_prediction_fields_are_rejected ... ok
+test modality_stack_order_is_preserved ... ok
+test legacy_null_identity_is_not_nil ... ok
+test not_representable_is_not_a_v2_gold_candidate ... ok
+test authoritative_manifest_and_all_source_attributions_bind_the_input ... ok
+test forged_quote_is_rejected ... ok
+test legacy_contracts_and_auto_promotion_remain_unchanged ... ok
+test exposure_permanently_blocks_independent_resubmission ... ok
+test different_study_or_round_assignments_do_not_mix ... ok
+test explicit_abstention_and_unrepresentable_attempts_stay_distinct ... ok
+test packet_serialization_and_debug_do_not_leak_forbidden_channels ... ok
+test partial_and_undetermined_identity_are_distinct ... ok
+test foreign_document_or_evidence_is_rejected ... ok
+test annotation_author_cannot_adjudicate_same_case ... ok
+test canonical_unordered_inputs_preserve_head ... ok
+test authenticated_author_and_provenance_cannot_be_spoofed ... ok
+test adjudication_rejects_stale_inputs_and_keeps_decisions_after_reopen ... ok
+test nested_unknown_fields_and_errors_never_echo_sensitive_input ... ok
+test stale_predecessor_is_rejected ... ok
+test other_author_revision_is_denied_before_independent_submission ... ok
+test utf8_mid_byte_is_rejected ... ok
+test uncertain_category_does_not_become_a_fake_v2_label ... ok
+test same_command_is_idempotent_and_changed_payload_conflicts ... ok
+test not_attempted_and_explicit_empty_annotation_are_distinct ... ok
+test reopen_and_withdraw_keep_old_history ... ok
+test canonical_label_and_conjunction_order_is_idempotent_but_modal_order_is_not ... ok
+test peer_reads_require_exposure_and_only_return_locked_submitted_revisions ... ok
+test synthetic_adjudication_cannot_seal_human_gold_or_pass_research ... ok
+test two_accounts_of_same_participant_are_not_independent ... ok
+test frozen_instruction_kb_context_hashes_must_match ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

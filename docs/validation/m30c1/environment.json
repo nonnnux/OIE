@@ -1,0 +1,28 @@
+{
+  "tools": {
+    "cargo": "/home/skldghk/.cargo/bin/cargo",
+    "rustc": "/home/skldghk/.cargo/bin/rustc",
+    "python3": "/usr/bin/python3",
+    "psql": "/usr/bin/psql",
+    "pg_dump": "/usr/bin/pg_dump",
+    "docker": "/usr/bin/docker",
+    "podman": null,
+    "graphify": null
+  },
+  "configured": {
+    "TEST_DATABASE_URL": false,
+    "DATABASE_URL": false,
+    "NEO4J_URI": false,
+    "NEO4J_URL": false,
+    "NEO4J_PASSWORD": false,
+    "TEST_NEO4J_URI": false,
+    "TEST_NEO4J_PASSWORD": false
+  },
+  "versions": {
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "python3": "Python 3.14.4",
+    "psql": "psql (PostgreSQL) 17.12 (Ubuntu 17.12-1.pgdg26.04+1)",
+    "pg_dump": "pg_dump (PostgreSQL) 17.12 (Ubuntu 17.12-1.pgdg26.04+1)"
+  }
+}

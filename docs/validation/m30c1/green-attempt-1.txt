@@ -1,0 +1,166 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+error: variant field name `kind` conflicts with internal tag
+  --> crates/oie/src/evaluation/human_workflow.rs:10:1
+   |
+10 | / #[serde(tag="kind",rename_all="snake_case",deny_unknown_fields)]
+11 | | pub enum HumanCommand {SaveDraft{annotation:HumanAnnotationEnvelopeV1},Submit{annotation:HumanAnnotationEnvelopeV1},Lock{assignment_id:String},RecordExposure{assignment_id:String,kind:ExposureKind,reference:String},BeginAdjudication,Decide{decision:AdjudicationDecisionV1},Reopen{assignment_id:String},Withdraw{assignment_id:String}}
+   | |_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________^
+
+warning: unused import: `protocol_v2::*`
+ --> crates/oie/src/evaluation/human_workflow.rs:2:74
+  |
+2 | use super::{dataset::DatasetManifestV2,human_policy::*,human_protocol::*,protocol_v2::*,scoring::*};
+  |                                                                          ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `BTreeSet`
+ --> crates/oie/src/evaluation/human_workflow.rs:4:33
+  |
+4 | use std::collections::{BTreeMap,BTreeSet};
+  |                                 ^^^^^^^^
+
+error[E0277]: the trait bound `HumanCommand: serde::Serialize` is not satisfied
+    --> crates/oie/src/evaluation/human_workflow.rs:12:17
+     |
+  12 | ...e, Serialize, Deserialize)]
+     |       ^^^^^^^^^ unsatisfied trait bound
+  13 | ...unknown_fields)]
+  14 | ...rkflowCommandV1 {pub schema_version:u32,pub key:String,pub expected_head:String,pub input_fingerprint:String,pub logical_time:u64,pub reason:String,pub ac...
+     |                                                                                                                                                        --- required by a bound introduced by this call
+     |
+help: the trait `backup::_::_serde::Serialize` is not implemented for `HumanCommand`
+    --> crates/oie/src/evaluation/human_workflow.rs:11:1
+     |
+  11 | pub enum HumanCommand {SaveDraft{annotation:HumanAnnotationEnvelopeV1},Submit{annotation:HumanAnnotationEnvelopeV1},Lock{assignmen...
+     | ^^^^^^^^^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Serialize)]` to your `HumanCommand` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `backup::_::_serde::Serialize`:
+               &'a T
+               &'a mut T
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+               (T0, T1, T2, T3, T4)
+             and 294 others
+note: required by a bound in `backup::_::_serde::ser::SerializeStruct::serialize_field`
+    --> /home/skldghk/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/ser/mod.rs:1917:21
+     |
+1907 | pub trait SerializeStruct {
+...
+1915 |     fn serialize_field<T>(&mut self, key: &'static str, value: &T) -> Result<(), Self::Error>
+1916 |     where
+1917 |         T: ?Sized + Serialize;
+     |                     ^^^^^^^^^ required by this bound in `SerializeStruct::serialize_field`
+     = note: this error originates in the derive macro `Serialize` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `HumanCommand: serde::Deserialize<'de>` is not satisfied
+    --> crates/oie/src/evaluation/human_workflow.rs:14:173
+     |
+  14 | ...ogical_time:u64,pub reason:String,pub action:HumanCommand}
+     |                                                 ^^^^^^^^^^^^ unsatisfied trait bound
+     |
+help: the trait `backup::_::_serde::Deserialize<'_>` is not implemented for `HumanCommand`
+    --> crates/oie/src/evaluation/human_workflow.rs:11:1
+     |
+  11 | pub enum HumanCommand {SaveDraft{annotation:HumanAnnotationEnvelopeV1},Submit{annotation:HumanAnnotationEnvelopeV1},Lock{assignmen...
+     | ^^^^^^^^^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `HumanCommand` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `backup::_::_serde::Deserialize<'de>`:
+               &'a JsonRawValue
+               &'a [u8]
+               &'a std::path::Path
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+             and 324 others
+note: required by a bound in `next_element`
+    --> /home/skldghk/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/de/mod.rs:1771:12
+     |
+1749 | pub trait SeqAccess<'de> {
+...
+1769 |     fn next_element<T>(&mut self) -> Result<Option<T>, Self::Error>
+1770 |     where
+1771 |         T: Deserialize<'de>,
+     |            ^^^^^^^^^^^^^^^^ required by this bound in `SeqAccess::next_element`
+     = note: the full name for the type has been written to '/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/target/debug/build/oie/25867bd7d1eaad42/out/oie-25867bd7d1eaad42.long-type-16021995475612090487.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+error[E0277]: the trait bound `HumanCommand: serde::Deserialize<'de>` is not satisfied
+    --> crates/oie/src/evaluation/human_workflow.rs:14:173
+     |
+  14 | ...ogical_time:u64,pub reason:String,pub action:HumanCommand}
+     |                                                 ^^^^^^^^^^^^ unsatisfied trait bound
+     |
+help: the trait `backup::_::_serde::Deserialize<'_>` is not implemented for `HumanCommand`
+    --> crates/oie/src/evaluation/human_workflow.rs:11:1
+     |
+  11 | pub enum HumanCommand {SaveDraft{annotation:HumanAnnotationEnvelopeV1},Submit{annotation:HumanAnnotationEnvelopeV1},Lock{assignmen...
+     | ^^^^^^^^^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `HumanCommand` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `backup::_::_serde::Deserialize<'de>`:
+               &'a JsonRawValue
+               &'a [u8]
+               &'a std::path::Path
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+             and 324 others
+note: required by a bound in `next_value`
+    --> /home/skldghk/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/de/mod.rs:1916:12
+     |
+1837 | pub trait MapAccess<'de> {
+...
+1914 |     fn next_value<V>(&mut self) -> Result<V, Self::Error>
+1915 |     where
+1916 |         V: Deserialize<'de>,
+     |            ^^^^^^^^^^^^^^^^ required by this bound in `MapAccess::next_value`
+     = note: the full name for the type has been written to '/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/target/debug/build/oie/25867bd7d1eaad42/out/oie-25867bd7d1eaad42.long-type-16021995475612090487.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+error[E0277]: the trait bound `HumanCommand: serde::Deserialize<'de>` is not satisfied
+  --> crates/oie/src/evaluation/human_workflow.rs:12:28
+   |
+12 | #[derive(Clone, Serialize, Deserialize)]
+   |                            ^^^^^^^^^^^ unsatisfied trait bound
+   |
+help: the trait `backup::_::_serde::Deserialize<'_>` is not implemented for `HumanCommand`
+  --> crates/oie/src/evaluation/human_workflow.rs:11:1
+   |
+11 | pub enum HumanCommand {SaveDraft{annotation:HumanAnnotationEnvelopeV1},Submit{annotation:HumanAnnotationEnvelopeV1},Lock{assignment_...
+   | ^^^^^^^^^^^^^^^^^^^^^
+   = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `HumanCommand` type
+   = note: for types from other crates check whether the crate offers a `serde` feature flag
+   = help: the following other types implement trait `backup::_::_serde::Deserialize<'de>`:
+             &'a JsonRawValue
+             &'a [u8]
+             &'a std::path::Path
+             &'a str
+             ()
+             (T,)
+             (T0, T1)
+             (T0, T1, T2)
+           and 324 others
+note: required by a bound in `backup::_::_serde::__private229::de::missing_field`
+  --> /home/skldghk/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:26:8
+   |
+24 | pub fn missing_field<'de, V, E>(field: &'static str) -> Result<V, E>
+25 | where
+26 |     V: Deserialize<'de>,
+   |        ^^^^^^^^^^^^^^^^ required by this bound in `missing_field`
+   = note: the full name for the type has been written to '/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/target/debug/build/oie/25867bd7d1eaad42/out/oie-25867bd7d1eaad42.long-type-16021995475612090487.txt'
+   = note: consider using `--verbose` to print the full type name to the console
+   = note: this error originates in the derive macro `Deserialize` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+For more information about this error, try `rustc --explain E0277`.
+warning: `oie` (lib) generated 2 warnings
+error: could not compile `oie` (lib) due to 5 previous errors; 2 warnings emitted

@@ -1,0 +1,2 @@
+    Checking oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.95s

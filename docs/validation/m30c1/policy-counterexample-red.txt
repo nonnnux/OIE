@@ -1,0 +1,68 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+warning: unused import: `protocol_v2::*`
+ --> crates/oie/src/evaluation/human_workflow.rs:3:69
+  |
+3 |     dataset::DatasetManifestV2, human_policy::*, human_protocol::*, protocol_v2::*, scoring::*,
+  |                                                                     ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `BTreeSet`
+ --> crates/oie/src/evaluation/human_workflow.rs:6:34
+  |
+6 | use std::collections::{BTreeMap, BTreeSet};
+  |                                  ^^^^^^^^
+
+warning: `oie` (lib) generated 2 warnings (run `cargo fix --lib -p oie` to apply 2 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.23s
+     Running tests/human_evaluation.rs (target/debug/build/oie/a1ceef0696716031/out/human_evaluation-a1ceef0696716031)
+
+running 32 tests
+test another_principal_assignment_is_denied ... ok
+test flat_roles_never_grant_a_custodian_or_owner_universal_access ... ok
+test exposure_permanently_blocks_independent_resubmission ... ok
+test blind_packet_unknown_and_prediction_fields_are_rejected ... ok
+test legacy_null_identity_is_not_nil ... ok
+test legacy_contracts_and_auto_promotion_remain_unchanged ... ok
+test not_representable_is_not_a_v2_gold_candidate ... ok
+test forged_quote_is_rejected ... ok
+test explicit_abstention_and_unrepresentable_attempts_stay_distinct ... ok
+test authoritative_manifest_and_all_source_attributions_bind_the_input ... ok
+test annotation_author_cannot_adjudicate_same_case ... ok
+test modality_stack_order_is_preserved ... ok
+test foreign_document_or_evidence_is_rejected ... ok
+test nested_unknown_fields_and_errors_never_echo_sensitive_input ... ok
+test canonical_unordered_inputs_preserve_head ... ok
+test different_study_or_round_assignments_do_not_mix ... ok
+test authenticated_author_and_provenance_cannot_be_spoofed ... ok
+test adjudication_rejects_stale_inputs_and_keeps_decisions_after_reopen ... ok
+test packet_serialization_and_debug_do_not_leak_forbidden_channels ... ok
+test canonical_label_and_conjunction_order_is_idempotent_but_modal_order_is_not ... ok
+test partial_and_undetermined_identity_are_distinct ... ok
+test utf8_mid_byte_is_rejected ... ok
+test other_author_revision_is_denied_before_independent_submission ... ok
+test stale_predecessor_is_rejected ... ok
+test uncertain_category_does_not_become_a_fake_v2_label ... ok
+test same_command_is_idempotent_and_changed_payload_conflicts ... ok
+test frozen_instruction_kb_context_hashes_must_match ... ok
+test not_attempted_and_explicit_empty_annotation_are_distinct ... ok
+test reopen_and_withdraw_keep_old_history ... ok
+test two_accounts_of_same_participant_are_not_independent ... ok
+test synthetic_adjudication_cannot_seal_human_gold_or_pass_research ... ok
+test peer_reads_require_exposure_and_only_return_locked_submitted_revisions ... FAILED
+
+failures:
+
+---- peer_reads_require_exposure_and_only_return_locked_submitted_revisions stdout ----
+
+thread 'peer_reads_require_exposure_and_only_return_locked_submitted_revisions' (703) panicked at crates/oie/tests/human_evaluation.rs:703:5:
+assertion failed: w.read_annotation(&alice, "bob", 0).is_err()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    peer_reads_require_exposure_and_only_return_locked_submitted_revisions
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `--test human_evaluation`

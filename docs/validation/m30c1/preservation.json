@@ -1,0 +1,41 @@
+{
+  "head": "15c9991b60661bee8530b532a34964d7c2ee702f",
+  "existing_files_checked": 556,
+  "changed_existing_files": {
+    "crates/oie/src/evaluation.rs": {
+      "before": "cf980bae49adfdd8e6580891a28021c14d7464495385c7b36e50034b48b70353",
+      "after": "45cfe73b7f3df505b75b0eb043c01f1deb86961e8ae8d8c7d36ee85d58d7a847"
+    }
+  },
+  "missing_existing_files": [],
+  "all_migrations_preserved": true,
+  "migrations": {
+    "crates/oie/migrations/0001_initial.sql": "d095d25664b6ee0373be013287b6f31c58b2ecdb5c23cba507cbd740d797d55b",
+    "crates/oie/migrations/0002_coordination.sql": "4d0bcc390196df59c145d1cf93d7938c2cb8d680a15ce88ba7026d9921be683d",
+    "crates/oie/migrations/0003_explicit_schedule_activation.sql": "6fdb6a2eb031dcb4963cef36090a7efd9d7fc61ae011ffdd91ccdc747b5cb302",
+    "crates/oie/migrations/0004_resilience.sql": "54082283332a4083cd719eac4888543da51b0725123b41e6f61e7840db4ca7cb",
+    "crates/oie/migrations/0005_temporal_graph.sql": "4f5119917de86bdd8bd24671f0f42c8c03ac8866edf6d4413d3929c7dea2c820",
+    "crates/oie/migrations/0006_semantics.sql": "aa4fd63d39d7b2910faf77985d31c7ea34f04c7d8a8e5e968e7c1558ea458650",
+    "crates/oie/migrations/0007_evaluation.sql": "45acf70d4710be901c1c3119b2ac432aa4b61d06af8b6ade97f2a2854c211f26",
+    "crates/oie/migrations/0008_discovery.sql": "bdd07da025408ae02b8bdaf25a4dca0646a3ed1788ca833dfcbe36d3cfec8ecd",
+    "crates/oie/migrations/0009_evaluation_replay_v2.sql": "43e168f95b95bb6b8f44ee909a2df3200f578f39b5d1552d80b7d2702f02795b"
+  },
+  "phase275_preexisting_comparison": {
+    "crates/oie/src/semantic_general.rs": true,
+    "crates/oie/src/semantic/extract.rs": true,
+    "crates/oie/src/semantic/mod.rs": true,
+    "crates/oie/src/semantic/read.rs": true,
+    "crates/oie/src/semantic/resolve.rs": true,
+    "crates/oie/src/semantic/store.rs": true,
+    "crates/oie/src/discovery/mod.rs": true,
+    "crates/oie/src/discovery/parse.rs": true,
+    "crates/oie/src/discovery/store.rs": true,
+    "crates/oie/src/discovery/worker.rs": true,
+    "config/semantics.example.json": true,
+    "config/semantics.research.json": true,
+    "crates/oie/examples/research_probe.rs": true,
+    "crates/oie/src/evaluation.rs": false,
+    "docs/validation/phase275/PROTOCOL.md": true
+  },
+  "note": "Only evaluation.rs gained three module exports; all other pre-existing tracked bytes preserved. Frozen-manifest evaluation.rs mismatch already existed at fetched main. Python bytecode test side effects restored to exact preflight bytes."
+}
