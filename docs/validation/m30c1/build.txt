@@ -1,0 +1,15 @@
+   Compiling tokio v1.54.1
+   Compiling hyper v1.12.0
+   Compiling tower v0.5.3
+   Compiling tokio-stream v0.1.19
+   Compiling tokio-rustls v0.26.6
+   Compiling sqlx-core v0.9.0
+   Compiling tower-http v0.6.11
+   Compiling hyper-util v0.1.21
+   Compiling hyper-rustls v0.27.10
+   Compiling axum v0.8.9
+   Compiling reqwest v0.13.5
+   Compiling sqlx-postgres v0.9.0
+   Compiling sqlx v0.9.0
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 20.98s

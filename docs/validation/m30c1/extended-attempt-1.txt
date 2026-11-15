@@ -1,0 +1,9 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+error[E0425]: cannot find value `value` in this scope
+   --> crates/oie/src/evaluation/human_protocol.rs:401:21
+    |
+401 |     require(strict(&value), HumanError::InvalidJson)?;
+    |                     ^^^^^ not found in this scope
+
+For more information about this error, try `rustc --explain E0425`.
+error: could not compile `oie` (lib) due to 1 previous error

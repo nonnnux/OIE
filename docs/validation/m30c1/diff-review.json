@@ -1,0 +1,84 @@
+{
+  "base_head": "15c9991b60661bee8530b532a34964d7c2ee702f",
+  "branch": "phase3/m30c1-human-kernel",
+  "existing_modified": [
+    "crates/oie/src/evaluation.rs"
+  ],
+  "new_files": [
+    "crates/oie/src/evaluation/human_policy.rs",
+    "crates/oie/src/evaluation/human_protocol.rs",
+    "crates/oie/src/evaluation/human_workflow.rs",
+    "crates/oie/tests/human_evaluation.rs",
+    "docs/EVALUATION_HUMAN.md",
+    "docs/validation/m30c1/REPORT.md",
+    "docs/validation/m30c1/build.txt",
+    "docs/validation/m30c1/clippy-attempt-1.txt",
+    "docs/validation/m30c1/clippy-attempt-2.txt",
+    "docs/validation/m30c1/clippy-attempt-3.txt",
+    "docs/validation/m30c1/clippy.txt",
+    "docs/validation/m30c1/environment.json",
+    "docs/validation/m30c1/extended-attempt-1.txt",
+    "docs/validation/m30c1/fmt.txt",
+    "docs/validation/m30c1/green-attempt-1.txt",
+    "docs/validation/m30c1/green-attempt-2.txt",
+    "docs/validation/m30c1/human-observer-tests.txt",
+    "docs/validation/m30c1/human-tests.txt",
+    "docs/validation/m30c1/policy-counterexample-green.txt",
+    "docs/validation/m30c1/policy-counterexample-red.txt",
+    "docs/validation/m30c1/preflight.json",
+    "docs/validation/m30c1/preservation.json",
+    "docs/validation/m30c1/python-tests.txt",
+    "docs/validation/m30c1/rust-tests-sandbox.txt",
+    "docs/validation/m30c1/rust-tests.txt",
+    "docs/validation/m30c1/tdd-red.txt"
+  ],
+  "source_and_document_whitespace_errors": [],
+  "human_module_external_io_clock_rng_scan_hits": [],
+  "review": {
+    "existing_module_exports_only": "3\t0\tcrates/oie/src/evaluation.rs",
+    "new_contracts": "Reviewed allowlist DTOs, strict decoding, actor/participant binding, frozen hashes, v2 validation and redacted errors/Debug.",
+    "policy": "Reviewed flat roles, denied author gold/predictions, active locked peer revision only, explicit exposure receipts and author/adjudicator conflicts.",
+    "workflow": "Reviewed predecessor/idempotency/logical time, append-only revisions/locks/exposures/decisions, imported prior-round exposures and no sealed-human-gold API."
+  },
+  "code_sha256": {
+    "crates/oie/src/evaluation.rs": "45cfe73b7f3df505b75b0eb043c01f1deb86961e8ae8d8c7d36ee85d58d7a847",
+    "crates/oie/src/evaluation/human_policy.rs": "d3e625b696940ec4ce9abaa6673cd740c28bd2d1c27d97a7e2421c9bba75e4b0",
+    "crates/oie/src/evaluation/human_protocol.rs": "40688e1bcd9c990890b6583966246cc736d17b5e836e0aed93d43ab7dcd9e5fc",
+    "crates/oie/src/evaluation/human_workflow.rs": "b7ddc8d5ac368408e3f3947423e896c4cf009f717f5171637113e29b01a33f63",
+    "crates/oie/tests/human_evaluation.rs": "d9433ea90d8153b1613aa754e369e0e354935892e95315c23dc53371ce68350a"
+  },
+  "verification": {
+    "fmt": {
+      "exit_code": 0,
+      "log": "fmt.txt"
+    },
+    "clippy": {
+      "exit_code": 0,
+      "log": "clippy.txt"
+    },
+    "rust": {
+      "exit_code": 0,
+      "pass": 144,
+      "fail": 0,
+      "ignored": 38,
+      "human_tests": 41,
+      "log": "rust-tests.txt",
+      "sandbox_initial_exit_code": 101,
+      "host_loopback_rerun": true
+    },
+    "build": {
+      "exit_code": 0,
+      "log": "build.txt"
+    },
+    "python": {
+      "exit_code": 0,
+      "pass": 3,
+      "log": "python-tests.txt"
+    },
+    "optional_database": {
+      "status": "SKIP",
+      "count": 38,
+      "reason": "No configured dedicated TEST_DATABASE_URL or Neo4j credentials in this session; clients are present."
+    }
+  }
+}

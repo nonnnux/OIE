@@ -1,5 +1,8 @@
 //! Blinded, document-grouped evaluation workflow; reviewer claims are not verified human identity.
 pub mod dataset;
+pub mod human_policy;
+pub mod human_protocol;
+pub mod human_workflow;
 pub mod protocol_v2;
 pub mod replay;
 pub mod replay_store;

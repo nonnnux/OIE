@@ -1,0 +1,47 @@
+   Compiling oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.78s
+     Running tests/human_evaluation.rs (target/debug/build/oie/a1ceef0696716031/out/human_evaluation-a1ceef0696716031)
+
+running 39 tests
+test another_principal_assignment_is_denied ... ok
+test flat_roles_never_grant_a_custodian_or_owner_universal_access ... ok
+test blind_packet_unknown_and_prediction_fields_are_rejected ... ok
+test exposure_permanently_blocks_independent_resubmission ... ok
+test explicit_abstention_and_unrepresentable_attempts_stay_distinct ... ok
+test authoritative_manifest_and_all_source_attributions_bind_the_input ... ok
+test forged_quote_is_rejected ... ok
+test command_input_time_actor_and_transition_checks_leave_state_unchanged ... ok
+test different_study_or_round_assignments_do_not_mix ... ok
+test canonical_unordered_inputs_preserve_head ... ok
+test foreign_document_or_evidence_is_rejected ... ok
+test not_representable_is_not_a_v2_gold_candidate ... ok
+test annotation_author_cannot_adjudicate_same_case ... ok
+test exposure_ledger_survives_new_round_and_account_aliases ... ok
+test legacy_contracts_and_auto_promotion_remain_unchanged ... ok
+test modality_stack_order_is_preserved ... ok
+test nested_unknown_fields_and_errors_never_echo_sensitive_input ... ok
+test adjudication_rejects_stale_inputs_and_keeps_decisions_after_reopen ... ok
+test authenticated_author_and_provenance_cannot_be_spoofed ... ok
+test packet_serialization_and_debug_do_not_leak_forbidden_channels ... ok
+test legacy_null_identity_is_not_nil ... ok
+test canonical_label_and_conjunction_order_is_idempotent_but_modal_order_is_not ... ok
+test input_regions_and_context_order_are_canonical_but_forged_context_is_rejected ... ok
+test other_author_revision_is_denied_before_independent_submission ... ok
+test partial_and_undetermined_identity_are_distinct ... ok
+test uncertain_category_does_not_become_a_fake_v2_label ... ok
+test utf8_mid_byte_is_rejected ... ok
+test stale_predecessor_is_rejected ... ok
+test frozen_instruction_kb_context_hashes_must_match ... ok
+test not_attempted_and_explicit_empty_annotation_are_distinct ... ok
+test external_identity_aliases_and_proof_rotation_do_not_count_as_two_humans ... ok
+test same_command_is_idempotent_and_changed_payload_conflicts ... ok
+test reopen_and_withdraw_keep_old_history ... ok
+test peer_reads_require_exposure_and_only_return_locked_submitted_revisions ... ok
+test known_nil_and_not_entity_keep_v2_meanings_and_frozen_snapshot_binding ... ok
+test two_accounts_of_same_participant_are_not_independent ... ok
+test representable_synthetic_candidate_is_only_a_candidate_and_retains_lock_history ... ok
+test synthetic_adjudication_cannot_seal_human_gold_or_pass_research ... ok
+test forced_v2_adjudication_of_unrepresentable_or_category_pending_input_is_rejected ... ok
+
+test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

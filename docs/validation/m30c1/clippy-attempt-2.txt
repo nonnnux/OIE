@@ -1,0 +1,10 @@
+    Checking oie v0.1.0 (/home/skldghk/projects/oie-restore/OIE/.oie/worktrees/m30c1-human-kernel/crates/oie)
+error[E0599]: no associated function or constant named `default` found for struct `oie::semantic::Scope` in the current scope
+   --> crates/oie/tests/human_evaluation.rs:893:46
+    |
+893 |                 scope: oie::semantic::Scope::default(),
+    |                                              ^^^^^^^ associated function or constant not found in `oie::semantic::Scope`
+
+For more information about this error, try `rustc --explain E0599`.
+error: could not compile `oie` (test "human_evaluation") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
